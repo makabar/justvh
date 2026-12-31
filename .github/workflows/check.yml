@@ -14,7 +14,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
-      - run: bash build.sh debug
-      - run: bash gradlew --max-workers=3 :app:assembleRelease :app:bundleRelease
-      - run: bash scripts/check-release.sh
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Install Android SDK packages
+        run: sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
+      - name: Build and verify debug
+        run: bash build.sh debug
+      - name: Build release APK and bundle
+        run: bash gradlew --max-workers=3 :app:assembleRelease :app:bundleRelease
+      - name: Check release
+        run: bash scripts/check-release.sh
