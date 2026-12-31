@@ -2,7 +2,8 @@
 
 Deutsch · Quellcode für Android TV und Google TV ab Android 8 (ARMv7 und ARM64). Zum Bauen im Projekt `./build.sh debug` ausführen. Die Anleitung in `docs/BUILD.md` beschreibt die Einrichtung mit JDK 17 und Android SDK 36. Du brauchst einen eigenen TVHeadend-Server. Das Node-RED-Modul ist optional.
 
-- Unter „Über JusTVH“ gibt es Datenschutzhinweise in acht Sprachen.\n- Build 63 schützt sensible Einrichtungsansichten und begrenzt die Dauer einzelner QR-Anfragen. Popup-Updates behalten die bisherige Bestätigung bei, wenn keine Änderung angefordert wird.
+- Unter „Über JusTVH“ gibt es Datenschutzhinweise in acht Sprachen.
+- Build 63 schützt sensible Einrichtungsansichten und begrenzt die Dauer einzelner QR-Anfragen. Popup-Updates behalten die bisherige Bestätigung bei, wenn keine Änderung angefordert wird.
 - 56 Laufzeitarchive werden vor dem Verpacken mit den hinterlegten SHA-256-Werten abgeglichen. Die Freigabe zur Binärweitergabe ist offen.
 - Ziel-API 36 und angepasste Zurück-Navigation auf Android 16.
 - Überarbeiteter Senderwechsel für Mi TV und LibVLC, aktualisierte Tonspurauswahl und ARTE-Suche.
@@ -12,11 +13,14 @@ Deutsch · Quellcode für Android TV und Google TV ab Android 8 (ARMv7 und ARM64
 
 Bitte beim Testen Gerät, Player und Videoformat angeben. Besonders hilfreich sind schnelle Wechsel mehrerer 1080i-Sender, ARTE beim Sendungswechsel und das Schließen von Popups mit Zurück. Verfügbare Mediathekeninhalte hängen von Anbieter, Region und Sendung ab. Die Galerie zeigt simulierte Szenen. Das Projekt enthält Quellcode zum Selbstbauen.
 
+**Zidoo – experimentelle Unterstützung:** Die Unterstützung von Zidoo-Geräten (getestet mit dem Z9X) ist derzeit experimentell. Insbesondere bei 1080i-Sendern in Verbindung mit Audio-Passthrough können Bild-Ton-Asynchronitäten auftreten. An der Behebung wird weiterhin gearbeitet.
+
 ## English
 
 Source release for Android TV and Google TV, API 26+ on ARMv7 or ARM64. Set up JDK 17 and Android SDK 36 as described in `docs/BUILD.md`. Run `./build.sh debug` and connect your own TVHeadend server. Node-RED integration is optional.
 
-- The About menu now includes a privacy summary in eight languages.\n- Build 63 protects setup screens, limits request duration and preserves confirmation when an update omits it. Runtime archives are checked against 56 pinned hashes. Native component licensing remains under review.
+- The About menu now includes a privacy summary in eight languages.
+- Build 63 protects setup screens, limits request duration and preserves confirmation when an update omits it. Runtime archives are checked against 56 pinned hashes. Native component licensing remains under review.
 - Android 16 targeting and system back handling.
 - Revised Mi TV channel switching and LibVLC lifecycle, audio track selection and ARTE lookups.
 - Matching guide and list logos without changing guide row height. Programme details sit slightly lower on a shaded background.
