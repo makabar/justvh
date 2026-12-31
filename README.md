@@ -39,6 +39,8 @@ No APK or AAB is distributed. The integrated checks build locally or on disposab
 | Smart Home | Optionaler HTTP-Empfänger, Text, Symbole, Warnstufen, Fotos, Kamera mit Tonoption, Position, Breite, Seitenverhältnis und Dauer, maximal drei Aktionen, Aktualisieren und Schließen, Tokenwechsel und gezielte Basic Auth, eigenes Layout für Waschmaschinenmeldungen |
 | Sprachen | Deutsch, Englisch, Französisch, Spanisch, Polnisch, Tschechisch, Slowakisch und Russisch. Vom Absender gelieferte Texte bleiben in dessen Sprache |
 
+**Zidoo – experimentelle Unterstützung:** Die Unterstützung von Zidoo-Geräten (getestet mit dem Z9X) ist derzeit experimentell. Insbesondere bei 1080i-Sendern in Verbindung mit Audio-Passthrough können Bild-Ton-Asynchronitäten auftreten. An der Behebung wird weiterhin gearbeitet.
+
 ## Features at a glance
 
 - Remote-first live TV, direct tuning, previous and recent channels, TVHeadend groups, logos, sidebar and full channel list.
@@ -58,6 +60,8 @@ No APK or AAB is distributed. The integrated checks build locally or on disposab
 ![Klingel mit Aktion](docs/images/03-Popup-Tor.jpg)
 
 The [gallery](docs/GALLERY.md) uses simulated broadcasts and fictitious data. These images illustrate the layouts using simulated TV scenes. The Android package keeps the identifier `de.tvprobe.playerlab` for compatibility.
+
+**Zidoo – experimental support:** Support for Zidoo devices (tested on the Z9X) is currently experimental. Audio/video synchronization issues may occur, particularly with 1080i channels when using audio passthrough. Work on resolving these issues is ongoing.
 
 ## Scope and licence
 

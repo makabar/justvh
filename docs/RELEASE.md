@@ -24,3 +24,5 @@ Source release for Android TV and Google TV, API 26+ on ARMv7 or ARM64. Set up J
 - More space for laundry notifications, with existing `laundry` messages supported.
 
 Please report device, player and video format for rapid 1080i switching, ARTE programme changes or Back behaviour in overlays. Catch-up depends on the broadcaster and region. Gallery scenes are illustrative. No APK or bundle is distributed.
+
+**Zidoo – experimental support:** Support for Zidoo devices (tested on the Z9X) is currently experimental. Audio/video synchronization issues may occur, particularly with 1080i channels when using audio passthrough. Work on resolving these issues is ongoing.
