@@ -1,0 +1,507 @@
+<resources>
+    <string name="ui_restart_unavailable_0" formatted="false">"Restart unavailable."</string>
+    <string name="ui_more_digits_1" formatted="false">"More digits …"</string>
+    <string name="ui_no_matching_number_2" formatted="false">"No matching number"</string>
+    <string name="ui_channel_3" formatted="false">"Channel "</string>
+    <string name="ui_is_not_assigned_4" formatted="false">" is not assigned."</string>
+    <string name="ui_min_5" formatted="false">" min"</string>
+    <string name="ui_no_programme_information_6" formatted="false">"No programme information"</string>
+    <string name="ui_recording_7" formatted="false">"  Recording"</string>
+    <string name="ui_scheduled_8" formatted="false">"  Scheduled"</string>
+    <string name="ui_no_description_available_11" formatted="false">"No description available."</string>
+    <string name="ui_no_further_programme_available_12" formatted="false">"No further programme available."</string>
+    <string name="ui_programme_start_no_longer_available_13" formatted="false">"Programme start no longer available."</string>
+    <string name="ui_loading_14" formatted="false">"Loading "</string>
+    <string name="ui_online_stream_unavailable_15" formatted="false">"Online stream unavailable"</string>
+    <string name="ui_previous_programme_16" formatted="false">"Previous programme"</string>
+    <string name="ui_close_17" formatted="false">"Close"</string>
+    <string name="ui_start_over_18" formatted="false">"Start over"</string>
+    <string name="ui_next_programme_19" formatted="false">"Next programme"</string>
+    <string name="ui_loading_guide_20" formatted="false">"Loading guide …"</string>
+    <string name="ui_starts_on_21" formatted="false">"Starts on "</string>
+    <string name="ui_at_22" formatted="false">" at "</string>
+    <string name="ui__23" formatted="false">""</string>
+    <string name="ui_programme_information_unavailable_24" formatted="false">"Programme information unavailable"</string>
+    <string name="ui_up_next_25" formatted="false">"Up next"</string>
+    <string name="ui_no_further_information_27" formatted="false">"No further information"</string>
+    <string name="ui_tune_in_28" formatted="false">"Tune in"</string>
+    <string name="ui_channels_29" formatted="false">" channels"</string>
+    <string name="ui_select_bouquet_30" formatted="false">"Select group"</string>
+    <string name="ui_back_31" formatted="false">"Back"</string>
+    <string name="ui_remaining_32" formatted="false">"Remaining "</string>
+    <string name="ui_epg_unavailable_check_web_access_per_33" formatted="false">"EPG unavailable. Check web access permissions."</string>
+    <string name="ui_recording_started_34" formatted="false">"Recording started"</string>
+    <string name="ui_recording_finished_35" formatted="false">"Recording finished"</string>
+    <string name="ui_now_37" formatted="false">"Now"</string>
+    <string name="ui_prime_time_20_15_38" formatted="false">"Prime time   ·   20:15"</string>
+    <string name="ui_search_guide_39" formatted="false">"Search guide"</string>
+    <string name="ui_guide_timeline_40" formatted="false">"Guide timeline   ·   "</string>
+    <string name="ui_loading_data_from_tvheadend_41" formatted="false">"Loading data from TVHeadend …"</string>
+    <string name="ui_guide_42" formatted="false">"   ·   Guide"</string>
+    <string name="ui_previous_channel_43" formatted="false">"Previous channel"</string>
+    <string name="ui_details_recording_44" formatted="false">"Details &amp; recording"</string>
+    <string name="ui_next_channel_45" formatted="false">"Next channel"</string>
+    <string name="ui_no_entries_46" formatted="false">"No entries"</string>
+    <string name="ui_loading_recordings_47" formatted="false">"Loading recordings …"</string>
+    <string name="ui_up_48" formatted="false">"Up"</string>
+    <string name="ui_down_49" formatted="false">"Down"</string>
+    <string name="ui_back_to_list_50" formatted="false">"Back to list"</string>
+    <string name="ui_playback_details_51" formatted="false">"Playback &amp; details"</string>
+    <string name="ui_schedule_details_52" formatted="false">"Schedule &amp; details"</string>
+    <string name="ui_scroll_text_53" formatted="false">"Scroll text"</string>
+    <string name="ui_play_54" formatted="false">"Play"</string>
+    <string name="ui_recording_55" formatted="false">" recording"</string>
+    <string name="ui_recordings_56" formatted="false">" recordings"</string>
+    <string name="ui_resume_at_58" formatted="false">"Resume at "</string>
+    <string name="ui_completed_59" formatted="false">"Completed"</string>
+    <string name="ui_start_padding_60" formatted="false">"Start padding "</string>
+    <string name="ui_recorded_on_64" formatted="false">"Recorded on "</string>
+    <string name="ui_select_65" formatted="false">"Select"</string>
+    <string name="ui_resume_at_66" formatted="false">"▶   Resume at "</string>
+    <string name="ui_play_67" formatted="false">"▶   Play"</string>
+    <string name="ui_start_over_68" formatted="false">"Clear saved position"</string>
+    <string name="ui_clear_position_69" formatted="false">"Clear position"</string>
+    <string name="ui_guide_timeline_70" formatted="false">"Guide timeline"</string>
+    <string name="ui_hours_71" formatted="false">" hours"</string>
+    <string name="ui_all_genres_72" formatted="false">"All genres"</string>
+    <string name="ui_film_drama_73" formatted="false">"Film / drama"</string>
+    <string name="ui_news_74" formatted="false">"News"</string>
+    <string name="ui_sports_75" formatted="false">"Sports"</string>
+    <string name="ui_children_76" formatted="false">"Children"</string>
+    <string name="ui_music_77" formatted="false">"Music"</string>
+    <string name="ui_arts_78" formatted="false">"Arts"</string>
+    <string name="ui_society_79" formatted="false">"Society"</string>
+    <string name="ui_education_80" formatted="false">"Education"</string>
+    <string name="ui_leisure_81" formatted="false">"Leisure"</string>
+    <string name="ui_all_channels_title_and_description_82" formatted="false">"All channels · Title and description"</string>
+    <string name="ui_search_term_83" formatted="false">"Search term"</string>
+    <string name="ui_enter_a_search_term_or_select_a_genr_84" formatted="false">"Enter a search term or select a genre."</string>
+    <string name="ui_search_85" formatted="false">"Search"</string>
+    <string name="ui_reset_86" formatted="false">"Reset"</string>
+    <string name="ui_no_results_edit_search_87" formatted="false">"No results · Edit search"</string>
+    <string name="ui_previous_page_88" formatted="false">"Previous page"</string>
+    <string name="ui_more_results_89" formatted="false">"More results"</string>
+    <string name="ui_remove_reminder_90" formatted="false">"Remove reminder"</string>
+    <string name="ui_remind_me_one_minute_before_91" formatted="false">"Remind me one minute before"</string>
+    <string name="ui_record_series_92" formatted="false">"Record series"</string>
+    <string name="ui_all_programmes_with_this_exact_title_93" formatted="false">"All programmes with this exact title on this channel, including repeats. TVHeadend manages the schedule."</string>
+    <string name="ui_cancel_94" formatted="false">"Cancel"</string>
+    <string name="ui_create_series_rule_95" formatted="false">"Create series rule"</string>
+    <string name="ui_series_rules_96" formatted="false">"Series rules"</string>
+    <string name="ui_on_97" formatted="false">"On"</string>
+    <string name="ui_off_98" formatted="false">"Off"</string>
+    <string name="ui_no_justvh_series_rules_99" formatted="false">"No JusTVH series rules."</string>
+    <string name="ui_active_100" formatted="false">"Active"</string>
+    <string name="ui_inactive_101" formatted="false">"Inactive"</string>
+    <string name="ui_pause_rule_102" formatted="false">"Pause rule"</string>
+    <string name="ui_enable_rule_103" formatted="false">"Enable rule"</string>
+    <string name="ui_delete_rule_104" formatted="false">"Delete rule"</string>
+    <string name="ui_this_also_removes_all_pending_timers_105" formatted="false">"This also removes all pending timers for this rule."</string>
+    <string name="ui_tvheadend_will_recalculate_the_sched_106" formatted="false">"TVHeadend will recalculate the schedule."</string>
+    <string name="ui_checking_series_rule_107" formatted="false">"Checking series rule …"</string>
+    <string name="ui_change_confirmed_108" formatted="false">"Change confirmed"</string>
+    <string name="ui_change_not_confirmed_109" formatted="false">"Change not confirmed"</string>
+    <string name="ui_check_series_rules_110" formatted="false">"Check series rules"</string>
+    <string name="ui_could_not_save_111" formatted="false">"Could not save."</string>
+    <string name="ui_no_previous_channel_112" formatted="false">"No previous channel."</string>
+    <string name="ui_recent_channels_113" formatted="false">"Recent channels"</string>
+    <string name="ui_programme_already_started_114" formatted="false">"Programme already started."</string>
+    <string name="ui_timer_list_full_115" formatted="false">"Timer list full."</string>
+    <string name="ui_time_conflict_remove_the_existing_ti_116" formatted="false">"Time conflict. Remove the existing timer first."</string>
+    <string name="ui_switch_timer_117" formatted="false">"Switch timer"</string>
+    <string name="ui_reminder_118" formatted="false">"Reminder"</string>
+    <string name="ui_channel_change_skipped_119" formatted="false">"Channel change skipped."</string>
+    <string name="ui_timers_reminders_120" formatted="false">"Channel switches &amp; reminders"</string>
+    <string name="ui_only_while_the_app_is_open_fixed_sta_121" formatted="false">"Only while the app is open. Start times are fixed."</string>
+    <string name="ui_delete_122" formatted="false">"Delete"</string>
+    <string name="ui_no_timers_or_reminders_123" formatted="false">"No timers or reminders."</string>
+    <string name="ui_no_programme_available_124" formatted="false">"No programme available."</string>
+    <string name="ui_recording_in_progress_125" formatted="false">"●  Recording in progress"</string>
+    <string name="ui_cancel_recording_126" formatted="false">"Cancel recording"</string>
+    <string name="ui_edit_schedule_127" formatted="false">"Edit recording"</string>
+    <string name="ui_record_now_128" formatted="false">"Record now"</string>
+    <string name="ui_schedule_recording_129" formatted="false">"Schedule recording"</string>
+    <string name="ui_remove_switch_timer_130" formatted="false">"Remove switch timer"</string>
+    <string name="ui_more_131" formatted="false">"More …"</string>
+    <string name="ui_watch_live_132" formatted="false">"Watch live"</string>
+    <string name="ui_very_high_133" formatted="false">"Very high"</string>
+    <string name="ui_high_134" formatted="false">"High"</string>
+    <string name="ui_low_135" formatted="false">"Low"</string>
+    <string name="ui_very_low_136" formatted="false">"Very low"</string>
+    <string name="ui_not_set_137" formatted="false">"Not set"</string>
+    <string name="ui_server_default_138" formatted="false">"Server default"</string>
+    <string name="ui_current_profile_139" formatted="false">"Current profile"</string>
+    <string name="ui_0_min_uses_the_server_default_140" formatted="false">"0 min uses the server default"</string>
+    <string name="ui_start_padding_141" formatted="false">"Start padding"</string>
+    <string name="ui_end_padding_142" formatted="false">"End padding"</string>
+    <string name="ui_priority_143" formatted="false">"Priority"</string>
+    <string name="ui_recording_profile_144" formatted="false">"Recording profile"</string>
+    <string name="ui_schedule_recording_145" formatted="false">"Schedule recording …"</string>
+    <string name="ui_apply_changes_146" formatted="false">"Apply changes …"</string>
+    <string name="ui_cancel_this_recording_147" formatted="false">"Cancel this recording"</string>
+    <string name="ui_only_this_timer_will_be_removed_any__148" formatted="false">"Only this timer will be removed. Any associated rule will remain."</string>
+    <string name="ui_min_end_padding_149" formatted="false">" min   ·   End padding "</string>
+    <string name="ui_min_150" formatted="false">" min   ·   "</string>
+    <string name="ui_on_tvheadend_151" formatted="false">" on TVHeadend"</string>
+    <string name="ui_checking_timer_152" formatted="false">"Checking timer …"</string>
+    <string name="ui_check_scheduled_recordings_153" formatted="false">"Check scheduled recordings"</string>
+    <string name="ui_could_not_read_saved_data_it_will_be_154" formatted="false">"Could not read saved data. It will be kept until you save."</string>
+    <string name="ui_scan_with_your_phone_press_back_to_c_155" formatted="false">"Scan with your phone. Press Back to close."</string>
+    <string name="ui_justvh_access_token_156" formatted="false">"JusTVH · Access token"</string>
+    <string name="ui_token_copied_157" formatted="false">"Token copied"</string>
+    <string name="ui_generate_a_new_token_158" formatted="false">"Generate a new token?"</string>
+    <string name="ui_the_old_token_will_stop_working_upda_159" formatted="false">"The old token will stop working. Update Node-RED."</string>
+    <string name="ui_generate_new_token_160" formatted="false">"Generate new token"</string>
+    <string name="ui_previous_161" formatted="false">"Previous"</string>
+    <string name="ui_next_162" formatted="false">"Next"</string>
+    <string name="ui_test_output_163" formatted="false">"Test output"</string>
+    <string name="ui_select_edit_164" formatted="false">"Select / edit"</string>
+    <string name="ui_server_sign_in_165" formatted="false">"Server &amp; sign-in"</string>
+    <string name="ui_justvh_0_4_2_use_http_only_on_a_trus_166" formatted="false">"Use HTTP only on a trusted home network"</string>
+    <string name="ui_server_url_host_or_ip_optional_port__167" formatted="false">"Server URL   ·   Host or IP, optional port and path"</string>
+    <string name="ui_web_port_port_in_url_takes_precedenc_168" formatted="false">"Web port   ·   Port in URL takes precedence"</string>
+    <string name="ui_htsp_port_connectivity_test_169" formatted="false">"HTSP port   ·   Connectivity test"</string>
+    <string name="ui_username_170" formatted="false">"Username"</string>
+    <string name="ui_password_171" formatted="false">"Password"</string>
+    <string name="ui_connection_name_172" formatted="false">"Connection name"</string>
+    <string name="ui_living_room_173" formatted="false">"Living room"</string>
+    <string name="ui_connection_timeout_in_seconds_2_to_4_174" formatted="false">"Connection timeout (2–45 sec)"</string>
+    <string name="ui_test_connection_175" formatted="false">"Test connection     ›"</string>
+    <string name="ui_check_url_timeout_and_both_ports_176" formatted="false">"Check URL, timeout and both ports."</string>
+    <string name="ui_forget_connection_on_this_device_177" formatted="false">"Forget connection on this device …"</string>
+    <string name="ui_forget_connection_178" formatted="false">"Forget connection?"</string>
+    <string name="ui_this_removes_only_locally_stored_set_179" formatted="false">"This removes only locally stored settings."</string>
+    <string name="ui_remove_local_connection_180" formatted="false">"Remove local connection"</string>
+    <string name="ui_tls_connection_failed_check_certific_181" formatted="false">"TLS connection failed. Check certificate and host."</string>
+    <string name="ui_host_not_found_try_the_ip_address_182" formatted="false">"Host not found. Try the IP address."</string>
+    <string name="ui_connection_interrupted_183" formatted="false">"Connection interrupted."</string>
+    <string name="ui_server_request_timed_out_184" formatted="false">"Server request timed out."</string>
+    <string name="ui_check_server_or_response_185" formatted="false">"Check server or response ("</string>
+    <string name="ui_checking_sign_in_and_channel_list_186" formatted="false">"Checking sign-in and channel list …"</string>
+    <string name="ui_back_to_settings_187" formatted="false">"Back to settings"</string>
+    <string name="ui_connection_streaming_188" formatted="false">"Connection &amp; streaming"</string>
+    <string name="ui_channels_189" formatted="false">" channels   ·   "</string>
+    <string name="ui_streaming_profile_190" formatted="false">"Streaming profile    ·    "</string>
+    <string name="ui_live_tv_uses_the_web_port_191" formatted="false">"Live TV uses the web port."</string>
+    <string name="ui_save_and_start_live_tv_192" formatted="false">"Save and start live TV"</string>
+    <string name="ui_connection_193" formatted="false">"Connection"</string>
+    <string name="ui_saving_settings_194" formatted="false">"Saving settings …"</string>
+    <string name="ui_could_not_apply_profile_195" formatted="false">"Could not apply profile."</string>
+    <string name="ui_could_not_save_encrypted_connection__196" formatted="false">"Could not save encrypted connection details."</string>
+    <string name="ui_could_not_save_profile_197" formatted="false">"Could not save profile."</string>
+    <string name="ui_edit_credentials_198" formatted="false">"Edit credentials"</string>
+    <string name="ui_sleep_timer_enabled_199" formatted="false">"Sleep timer enabled"</string>
+    <string name="ui_sleep_timer_disabled_200" formatted="false">"Sleep timer disabled"</string>
+    <string name="ui_sleep_timer_201" formatted="false">"Sleep timer"</string>
+    <string name="ui_stop_playback_automatically_202" formatted="false">"Stop playback automatically"</string>
+    <string name="ui_30_minutes_203" formatted="false">"30 minutes"</string>
+    <string name="ui_at_programme_end_204" formatted="false">"At programme end · "</string>
+    <string name="ui_minutes_205" formatted="false">" minutes"</string>
+    <string name="ui_disabled_206" formatted="false">"Disabled"</string>
+    <string name="ui_loading_channel_207" formatted="false">"Loading channel …"</string>
+    <string name="ui_loading_stream_via_media3_208" formatted="false">"Loading stream via Media3 …"</string>
+    <string name="ui_loading_new_streaming_ticket_209" formatted="false">"Loading new streaming ticket …"</string>
+    <string name="ui_channel_210" formatted="false">"channel …"</string>
+    <string name="ui_recording_211" formatted="false">"recording …"</string>
+    <string name="ui_no_picture_after_25_seconds_212" formatted="false">"No picture after 25 seconds."</string>
+    <string name="ui_after_213" formatted="false">" after "</string>
+    <string name="ui_online_stream_unavailable_returning__214" formatted="false">"Online stream unavailable. Returning to live TV."</string>
+    <string name="ui_retrying_stream_215" formatted="false">"Retrying stream …"</string>
+    <string name="ui_playback_failed_218" formatted="false">"Playback failed"</string>
+    <string name="ui_retries_219" formatted="false">" retries"</string>
+    <string name="ui_try_again_220" formatted="false">"Try again"</string>
+    <string name="ui_change_video_output_221" formatted="false">"Change video output"</string>
+    <string name="ui_test_with_222" formatted="false">"Test with "</string>
+    <string name="ui__223" formatted="false">""</string>
+    <string name="ui_channel_list_224" formatted="false">"Channel list"</string>
+    <string name="ui_recordings_225" formatted="false">"Recordings"</string>
+    <string name="ui_stream_ended_226" formatted="false">"Stream ended"</string>
+    <string name="ui_ticket_rejected_trying_media3_for_th_227" formatted="false">"Ticket rejected. Trying Media3 for this stream."</string>
+    <string name="ui_time_window_expired_228" formatted="false">"Time window expired"</string>
+    <string name="ui_first_frame_229" formatted="false">"First frame"</string>
+    <string name="ui_check_stream_access_230" formatted="false">" · Check stream access"</string>
+    <string name="ui_video_output_active_231" formatted="false">"Video output active"</string>
+    <string name="ui_libvlc_stream_unavailable_check_chan_232" formatted="false">"LibVLC · Stream unavailable. Check channel, profile and permissions."</string>
+    <string name="ui_time_shifted_233" formatted="false">" · time-shifted"</string>
+    <string name="ui_paused_234" formatted="false">"Paused"</string>
+    <string name="ui_duration_from_epg_235" formatted="false">"Duration from EPG"</string>
+    <string name="ui_page_up_236" formatted="false">"Page up"</string>
+    <string name="ui_page_down_237" formatted="false">"Page down"</string>
+    <string name="ui_continue_238" formatted="false">"Continue"</string>
+    <string name="ui_execute_239" formatted="false">"Execute"</string>
+    <string name="ui_exit_controls_240" formatted="false">"Exit controls"</string>
+    <string name="ui_controls_241" formatted="false">"Controls"</string>
+    <string name="ui_rewind_242" formatted="false">"Rewind"</string>
+    <string name="ui_fast_forward_243" formatted="false">"Fast forward"</string>
+    <string name="ui_compare_video_output_244" formatted="false">"Compare video output"</string>
+    <string name="ui_for_colour_problems_compare_android__245" formatted="false">"For colour problems, compare Android direct and OpenGL ES hardware first. Software uses more processing power."</string>
+    <string name="ui_live_tv_246" formatted="false">"Live TV"</string>
+    <string name="ui_guide_247" formatted="false">"Guide"</string>
+    <string name="ui_settings_248" formatted="false">"Settings"</string>
+    <string name="ui_open_249" formatted="false">"Open"</string>
+    <string name="ui_now_and_next_250" formatted="false">"Programme guide (EPG)"</string>
+    <string name="ui_channel_schedule_251" formatted="false">"This channel’s schedule"</string>
+    <string name="ui_playback_252" formatted="false">"Playback"</string>
+    <string name="ui_interface_253" formatted="false">"Interface"</string>
+    <string name="ui_channels_bouquets_254" formatted="false">"Channels &amp; groups"</string>
+    <string name="ui_guide_catch_up_255" formatted="false">"Guide &amp; catch-up"</string>
+    <string name="ui_recording_schedule_256" formatted="false">"Recording defaults"</string>
+    <string name="ui_remote_control_257" formatted="false">"Remote control"</string>
+    <string name="ui_about_justvh_258" formatted="false">"About JusTVH"</string>
+    <string name="ui_justvh_settings_259" formatted="false">"JusTVH   Settings"</string>
+    <string name="ui_output_changes_apply_to_the_next_str_260" formatted="false">"Output changes apply when the next stream starts"</string>
+    <string name="ui_start_over_in_live_tv_261" formatted="false">"Start over in live TV"</string>
+    <string name="ui_no_bouquet_available_all_channels_re_262" formatted="false">"No channel groups available. All channels remain visible."</string>
+    <string name="ui_later_263" formatted="false">" later"</string>
+    <string name="ui_earlier_264" formatted="false">" earlier"</string>
+    <string name="ui_server_and_sign_in_265" formatted="false">"Server and sign-in   ·   "</string>
+    <string name="ui_streaming_profile_266" formatted="false">"Streaming profile   ·   "</string>
+    <string name="ui_compare_video_output_media3_libvlc_267" formatted="false">"Compare video outputs"</string>
+    <string name="ui_libvlc_video_output_268" formatted="false">"LibVLC   ·   Video output"</string>
+    <string name="ui_libvlc_network_buffer_269" formatted="false">"LibVLC   ·   Network buffer"</string>
+    <string name="ui_libvlc_audio_output_270" formatted="false">"LibVLC   ·   Audio output"</string>
+    <string name="ui_automatic_271" formatted="false">"Automatic"</string>
+    <string name="ui_libvlc_audio_video_sync_272" formatted="false">"LibVLC · Audio delay"</string>
+    <string name="ui_audio_language_273" formatted="false">"Audio language"</string>
+    <string name="ui_subtitle_language_274" formatted="false">"Subtitle language"</string>
+    <string name="ui_subtitles_275" formatted="false">"Subtitles"</string>
+    <string name="ui_show_start_time_and_player_276" formatted="false">"Show tuning time and player"</string>
+    <string name="ui_restart_with_these_settings_277" formatted="false">"Restart playback with these settings"</string>
+    <string name="ui_language_278" formatted="false">"Language"</string>
+    <string name="ui_colour_scheme_279" formatted="false">"Colour scheme"</string>
+    <string name="ui_dark_280" formatted="false">"Dark"</string>
+    <string name="ui_light_281" formatted="false">"Light"</string>
+    <string name="ui_interface_transparency_282" formatted="false">"Interface transparency"</string>
+    <string name="ui_animations_283" formatted="false">"Animations"</string>
+    <string name="ui_automatic_scrolling_284" formatted="false">"Auto-scroll long text"</string>
+    <string name="ui_start_scrolling_after_285" formatted="false">"Start scrolling after"</string>
+    <string name="ui_sec_286" formatted="false">" sec"</string>
+    <string name="ui_scroll_speed_287" formatted="false">"Scroll speed"</string>
+    <string name="ui_slow_288" formatted="false">"Slow"</string>
+    <string name="ui_medium_289" formatted="false">"Medium"</string>
+    <string name="ui_fast_290" formatted="false">"Fast"</string>
+    <string name="ui_info_bar_291" formatted="false">"Hide info bar after"</string>
+    <string name="ui_fade_duration_292" formatted="false">"Fade-out duration"</string>
+    <string name="hide_menu_after" formatted="false">"Hide menu after"</string>
+    <string name="hide_epg_after" formatted="false">"Hide EPG after"</string>
+    <string name="ui_hide_channel_list_after_293" formatted="false">"Hide channel list after"</string>
+    <string name="ui_channel_logos_294" formatted="false">"Channel logos"</string>
+    <string name="ui_short_name_295" formatted="false">"Initials"</string>
+    <string name="ui_logo_background_296" formatted="false">"Logo background"</string>
+    <string name="ui_clear_logo_cache_297" formatted="false">"Clear logo cache"</string>
+    <string name="ui_logo_cache_cleared_298" formatted="false">"Logo cache cleared"</string>
+    <string name="all_channels" formatted="false">"All channels"</string>
+    <string name="ui_side_panel_like_tvos_300" formatted="false">"Right side"</string>
+    <string name="ui_visible_channels_301" formatted="false">"Channels per page"</string>
+    <string name="ui_show_channel_count_in_bouquet_302" formatted="false">"Show channel count"</string>
+    <string name="ui_channel_numbers_303" formatted="false">"Channel numbers"</string>
+    <string name="ui_at_end_of_bouquet_304" formatted="false">"At end of channel group"</string>
+    <string name="ui_stay_in_bouquet_305" formatted="false">"Stay in group"</string>
+    <string name="ui_switch_bouquet_306" formatted="false">"Switch groups"</string>
+    <string name="ui_digit_entry_timeout_307" formatted="false">"Wait for more digits"</string>
+    <string name="ui_the_full_list_stays_available_withou_308" formatted="false">"TVHeadend has no channel groups. The full channel list stays visible."</string>
+    <string name="ui_tvh_links_only_309" formatted="false">"TVHeadend links only"</string>
+    <string name="ui_tvh_catch_up_310" formatted="false">"TVH + catch-up"</string>
+    <string name="ui_individual_videos_only_311" formatted="false">"Individual videos only"</string>
+    <string name="ui_the_configured_playback_action_resta_312" formatted="false">"Use the playback button to restart the current programme. In programme details, press ↓ and OK at the end of the text."</string>
+    <string name="ui_late_matches_appear_at_the_top_left__313" formatted="false">"Late matches appear in the top left for four seconds."</string>
+    <string name="ui_search_sends_channel_title_and_any_e_314" formatted="false">"Catch-up search sends the channel, title and any episode title to MediathekViewWeb. “TVH + catch-up” can fall back to the time-shifted live stream."</string>
+    <string name="ui_refresh_guide_315" formatted="false">"Refresh guide every"</string>
+    <string name="ui_days_316" formatted="false">" days"</string>
+    <string name="ui_with_play_button_317" formatted="false">"Play/Pause"</string>
+    <string name="ui_no_play_button_red_318" formatted="false">"Red button"</string>
+    <string name="ui_no_play_button_hold_right_319" formatted="false">"Hold Right"</string>
+    <string name="ui_last_channel_key_0_320" formatted="false">"Previous channel with 0"</string>
+    <string name="ui_last_channel_alternative_key_321" formatted="false">"Previous channel without digits"</string>
+    <string name="ui_hold_down_322" formatted="false">"Hold Down"</string>
+    <string name="ui_press_up_or_down_to_change_channels__323" formatted="false">"Press ↑ or ↓ to change channel. If enabled, hold ↓ for half a second to return to the previous channel."</string>
+    <string name="ui_press_red_or_hold_right_for_playback_324" formatted="false">"The playback button restarts available programmes or pauses recordings. Tap → in live TV to open the guide."</string>
+    <string name="ui_smart_home_events_325" formatted="false">"Smart home notifications"</string>
+    <string name="ui_maximum_display_time_326" formatted="false">"Maximum display time"</string>
+    <string name="ui_display_327" formatted="false">"Notification content"</string>
+    <string name="ui_automatic_live_photo_text_328" formatted="false">"Video, photo or text"</string>
+    <string name="ui_text_only_329" formatted="false">"Text only"</string>
+    <string name="ui_photo_text_330" formatted="false">"Photo or text"</string>
+    <string name="ui_top_right_331" formatted="false">"Top right"</string>
+    <string name="ui_top_left_332" formatted="false">"Top left"</string>
+    <string name="ui_bottom_right_333" formatted="false">"Bottom right"</string>
+    <string name="ui_bottom_left_334" formatted="false">"Bottom left"</string>
+    <string name="ui_window_width_335" formatted="false">"Popup width"</string>
+    <string name="ui_camera_aspect_ratio_336" formatted="false">"Camera aspect ratio"</string>
+    <string name="ui_camera_audio_337" formatted="false">"Camera audio"</string>
+    <string name="ui_http_post_event_port_8765_trusted_la_338" formatted="false">"HTTP POST /event · Port 8765 · trusted LAN only"</string>
+    <string name="ui_access_token_339" formatted="false">"Access token · "</string>
+    <string name="ui_characters_340" formatted="false">" characters"</string>
+    <string name="ui_show_qr_code_341" formatted="false">"Show QR code"</string>
+    <string name="ui_copy_token_342" formatted="false">"Copy token"</string>
+    <string name="ui_generate_new_token_343" formatted="false">"Generate new token"</string>
+    <string name="ui_credits_and_project_information_344" formatted="false">"Project &amp; credits"</string>
+    <string name="ui_open_source_licences_345" formatted="false">"Open-source licences"</string>
+    <string name="ui_tvheadend_client_for_android_tv_and__346" formatted="false">"TVHeadend client for Android TV and Google TV"</string>
+    <string name="ui_licence_inventory_unavailable_this_a_347" formatted="false">"Licence inventory unavailable. This APK is not approved for public distribution."</string>
+    <string name="programme_caption">"%1$s  ·  %2$s"</string>
+    <string name="about_project" formatted="false">"TVHeadend client for Android TV and Google TV.\n\nDesign, development and testing by the JusTVH project.\n\nThanks to the TVHeadend project, the VideoLAN and AndroidX teams, open-source developers and community testers.\n\nJusTVH is not an official product of these projects.\n\nThis preview is for testing. A full licence and provenance review is pending."</string>
+    <string name="ui_start_over_is_only_available_for_the_349" formatted="false">"Start over is only available for the current programme."</string>
+    <string name="ui_enable_in_settings_guide_catch_up_350" formatted="false">"Enable in Settings → Guide &amp; catch-up."</string>
+    <string name="ui_still_checking_availability_351" formatted="false">"Still checking availability."</string>
+    <string name="ui_start_over_is_unavailable_for_this_p_352" formatted="false">"Start over is unavailable for this programme."</string>
+    <string name="ui_check_credentials_and_permissions_353" formatted="false">" · Check credentials and permissions"</string>
+    <string name="ui_check_server_path_354" formatted="false">" · Check server path"</string>
+    <string name="ui_tvheadend_response_too_large_narrow__355" formatted="false">"TVHeadend response too large. Narrow the channel or EPG selection."</string>
+    <string name="ui_no_authorised_channels_found_356" formatted="false">"No authorised channels found."</string>
+    <string name="ui_profiles_357" formatted="false">" profiles"</string>
+    <string name="ui_profiles_unavailable_358" formatted="false">"Profiles unavailable"</string>
+    <string name="ui_htsp_port_reachable_359" formatted="false">"   ·   HTSP port reachable"</string>
+    <string name="ui_htsp_port_unreachable_360" formatted="false">"   ·   HTSP port unreachable"</string>
+    <string name="ui_no_playback_ticket_check_streaming_p_361" formatted="false">"No playback ticket. Check streaming permissions."</string>
+    <string name="ui_check_server_and_permissions_362" formatted="false">" · Check server and permissions."</string>
+    <string name="ui_unexpected_server_response_363" formatted="false">"Unexpected server response."</string>
+    <string name="ui_no_recording_ticket_check_dvr_and_st_364" formatted="false">"No recording ticket. Check DVR and streaming permissions."</string>
+    <string name="ui_programme_expired_or_already_schedul_365" formatted="false">"Programme expired or already scheduled. Please reopen."</string>
+    <string name="ui_programme_no_longer_available_366" formatted="false">"Programme no longer available."</string>
+    <string name="ui_programme_changed_or_already_schedul_367" formatted="false">"Programme changed or already scheduled. Refresh the guide."</string>
+    <string name="ui_timer_changed_already_started_or_no__368" formatted="false">"Timer changed, already started or no longer available."</string>
+    <string name="ui_timer_still_present_please_check_369" formatted="false">"Timer still present. Please check."</string>
+    <string name="ui_schedule_removed_370" formatted="false">"Schedule removed"</string>
+    <string name="ui_timer_not_confirmed_check_recordings_371" formatted="false">"Timer not confirmed. Check Recordings."</string>
+    <string name="ui_timer_present_check_server_parameter_372" formatted="false">"Timer present · Check server parameters"</string>
+    <string name="ui_recording_scheduled_373" formatted="false">"Recording scheduled"</string>
+    <string name="ui_changes_saved_374" formatted="false">"Changes saved"</string>
+    <string name="ui_too_many_series_rules_check_tvheaden_375" formatted="false">"Too many series rules. Check TVHeadend."</string>
+    <string name="ui_invalid_title_or_programme_expired_376" formatted="false">"Invalid title or programme expired."</string>
+    <string name="ui_series_rule_already_exists_check_the_377" formatted="false">"Series rule already exists. Check the list."</string>
+    <string name="ui_series_rule_not_confirmed_check_tvhe_378" formatted="false">"Series rule not confirmed. Check TVHeadend before retrying."</string>
+    <string name="ui_rule_changed_or_no_longer_present_379" formatted="false">"Rule changed or no longer present."</string>
+    <string name="ui_change_not_confirmed_check_tvheadend_380" formatted="false">"Change not confirmed. Check TVHeadend."</string>
+    <string name="ui_detailed_programme_info_381" formatted="false">"Detailed programme info"</string>
+    <string name="ui_hold_ok_382" formatted="false">"Hold OK"</string>
+    <string name="ui_left_383" formatted="false">"Left"</string>
+    <string name="ui_right_384" formatted="false">"Right"</string>
+    <string name="ui_down_385" formatted="false">"Down"</string>
+    <string name="ui_red_386" formatted="false">"Red"</string>
+    <string name="ui_hold_right_387" formatted="false">"Hold Right"</string>
+    <string name="ui_recording_388" formatted="false">"Recording"</string>
+    <string name="ui_start_over_389" formatted="false">" · Start over"</string>
+    <string name="ui_stream_destination_not_allowed_390" formatted="false">"Stream destination not allowed"</string>
+    <string name="ui_of_392" formatted="false">" of "</string>
+    <string name="ui_completed_recordings_393" formatted="false">"Completed recordings"</string>
+    <string name="ui_scheduled_recordings_394" formatted="false">"Scheduled recordings"</string>
+    <string name="ui_active_recordings_395" formatted="false">"Active recordings"</string>
+    <string name="ui_no_completed_recordings_396" formatted="false">"No completed recordings"</string>
+    <string name="ui_no_scheduled_recordings_397" formatted="false">"No scheduled recordings"</string>
+    <string name="ui_no_active_recordings_398" formatted="false">"No active recordings"</string>
+    <string name="ui_android_direct_399" formatted="false">"Android direct"</string>
+    <string name="ui_opengl_es_hardware_400" formatted="false">"OpenGL ES · Hardware"</string>
+    <string name="ui_opengl_es_software_401" formatted="false">"OpenGL ES · Software"</string>
+    <string name="ui_as_in_0_1_0_402" formatted="false">"Classic (0.1.0)"</string>
+    <string name="ui_player_default_403" formatted="false">"Player default"</string>
+    <string name="ui_yadif_2_404" formatted="false">"Yadif 2×"</string>
+    <string name="ui_yadif_405" formatted="false">"Yadif"</string>
+    <string name="ui_bob_406" formatted="false">"Bob"</string>
+    <string name="ui_linear_407" formatted="false">"Linear"</string>
+    <string name="ui_blend_408" formatted="false">"Blend"</string>
+    <string name="ui_from_tvheadend_409" formatted="false">"From TVHeadend"</string>
+    <string name="ui_sequential_from_1_410" formatted="false">"Sequential from 1"</string>
+    <string name="ui_hide_411" formatted="false">"Hide"</string>
+    <string name="ui_channel_stream_412" formatted="false">"Channel stream"</string>
+    <string name="ui_catch_up_413" formatted="false">"Catch-up"</string>
+    <string name="ui_up_414" formatted="false">"Up"</string>
+    <string name="edit_rule_title" formatted="false">"Change rule title"</string>
+    <string name="exact_title" formatted="false">"Exact programme title"</string>
+    <string name="review_rule" formatted="false">"Review changes"</string>
+    <string name="save_rule" formatted="false">"Save changes"</string>
+    <string name="group_title" formatted="false">"Channel groups"</string>
+    <string name="group_short" formatted="false">"Groups"</string>
+    <string name="group_only" formatted="false">"Groups only"</string>
+    <string name="group_all" formatted="false">"Include “All channels”"</string>
+    <string name="group_help" formatted="false">"Channel groups come from TVHeadend, e.g. Favourites or Sports. “All channels” adds a list of every channel."</string>
+    <string name="list_layout" formatted="false">"Channel list layout"</string>
+    <string name="layout_centre" formatted="false">"With programme details"</string>
+    <string name="play_button" formatted="false">"Playback button"</string>
+    <string name="guide_days" formatted="false">"Schedule per channel"</string>
+    <string name="guide_span" formatted="false">"Time shown in guide"</string>
+    <string name="reuse_player" formatted="false">"Reuse player (test)"</string>
+    <string name="zap_help" formatted="false">"Only for live channel changes. Turn off if you have picture or sound issues."</string>
+    <string name="sound_track" formatted="false">"Audio track"</string>
+    <string name="sound_description" formatted="false">"Audio description"</string>
+    <string name="sound_clean" formatted="false">"Clean audio"</string>
+    <string name="sound_hearing" formatted="false">"For the hard of hearing"</string>
+    <string name="sound_original" formatted="false">"Original audio"</string>
+    <string name="sound_dub" formatted="false">"Dubbed version"</string>
+    <string name="sound_commentary" formatted="false">"Commentary"</string>
+    <string name="sound_unavailable" formatted="false">"No other audio track available."</string>
+    <string name="sound_changed" formatted="false">"Could not switch audio. Reopen the track list."</string>
+    <string name="sound_pause" formatted="false">"Pause"</string>
+    <string name="sound_help" formatted="false">"Audio tracks · Press Yellow or hold ← in live TV. For recordings, press ↓ and select Audio track."</string>
+    <string name="language_system" formatted="false">"System"</string>
+    <string name="label_details" formatted="false">"Details"</string>
+    <string name="label_normal" formatted="false">"Normal"</string>
+    <string name="label_smart" formatted="false">"Smart home"</string>
+    <string name="label_show" formatted="false">"Entertainment"</string>
+    <string name="label_position" formatted="false">"Position"</string>
+    <string name="label_transparent" formatted="false">"Transparent"</string>
+    <string name="label_player" formatted="false">"Player"</string>
+    <string name="label_passthrough" formatted="false">"Passthrough"</string>
+    <string name="label_deinterlace" formatted="false">"LibVLC · Deinterlacing"</string>
+    <string name="sound_yellow" formatted="false">"Yellow button"</string>
+    <string name="boot_start">Automatic start at boot</string>
+    <string name="boot_permission_missing">Allow display over other apps for automatic start, then enable automatic start again.</string>
+    <string name="boot_wait_network">Waiting for network connection</string>
+    <string name="phone_open" formatted="false">"Smartphone · QR code"</string>
+    <string name="phone_manual" formatted="false">"Set up with remote"</string>
+    <string name="phone_scan" formatted="false">"Scan on the same home network. Valid for 10 minutes. Self-signed certificate. Verify the address and fingerprint before entering data."</string>
+    <string name="phone_network" formatted="false">"Use Wi-Fi or Ethernet with a private IPv4 address."</string>
+    <string name="phone_review" formatted="false">"Check changes before saving"</string>
+    <string name="phone_closed" formatted="false">"Session closed. Scan a new code."</string>
+    <string name="phone_invalid" formatted="false">"Check settings, file or backup password."</string>
+    <string name="phone_backup" formatted="false">"Back up settings"</string>
+    <string name="phone_download" formatted="false">"Download JSON"</string>
+    <string name="phone_upload" formatted="false">"Import JSON file"</string>
+    <string name="phone_protect" formatted="false">"Backup password · 12+ characters"</string>
+    <string name="phone_secure" formatted="false">"Encrypt and download"</string>
+    <string name="phone_help" formatted="false">"JSON includes the server and username. The encrypted backup also includes the TVH password entered here."</string>
+    <string name="phone_keep" formatted="false">"Keep the password stored on the TV"</string>
+    <string name="phone_send" formatted="false">"Send to TV"</string>
+    <string name="phone_sent" formatted="false">"Check and confirm on the TV."</string>
+    <string name="phone_loaded" formatted="false">"File loaded. Review the settings before sending them to the TV."</string>
+    <string name="phone_retry" formatted="false">"Check the error on the TV, correct the settings and send again."</string>
+    <string name="phone_finish" formatted="false">"Session ended. Check the result on the TV."</string>
+    <string name="phone_again" formatted="false">"Repeat backup password"</string>
+    <string name="phone_need" formatted="false">"Re-enter the TVH password to include it in the encrypted file."</string>
+    <string name="zidoo_help">"Zidoo handles picture, audio and remote control. Back returns to JusTVH. Pop-ups appear only in JusTVH."</string>
+    <string name="zidoo_missing">"The Zidoo system player is unavailable. Check the firmware and Gallery app."</string>
+    <string name="z9x_hold_left">"Hold left"</string>
+    <string name="z9x_audio_help">"Hold ← in live TV to change audio. For recordings, press ↓ and select the audio track."</string>
+    <string name="z9x_delay">"Audio delay"</string>
+    <string name="z9x_trim">"Trim"</string>
+    <string name="start_retry">"Retrying in"</string>
+    <string name="smart_action_confirm">Press OK again to execute</string>
+    <string name="smart_action_sending">Sending command…</string>
+    <string name="smart_action_test">Test only · no command executed</string>
+    <string name="smart_action_uncertain">No reply · do not retry blindly</string>
+    <string name="smart_action_rejected">Command rejected or expired</string>
+    <string name="phone_unlock_import">Decrypt</string>
+    <string name="phone_cancel_import">Cancel</string>
+    <string name="sound_unsupported" formatted="false">"Unsupported by this player"</string>
+    <string name="app_name">"JusTVH"</string>
+    <string name="live_time">"%1$s    ·    %2$s – %3$s"</string>
+    <string name="live_subtitle">"%1$s    ·    %2$s – %3$s    ·    %4$s"</string>
+    <string name="minutes_elapsed">"%1$d min elapsed"</string>
+    <string name="minutes_left">"%1$d min remaining"</string>
+    <string name="show_timing">"%1$s   ·   %2$s   ·   %3$d min"</string>
+    <string name="record_before">"Start padding %1$d min"</string>
+    <string name="record_after">"End padding %1$d min"</string>
+    <string name="record_since">"Since %1$d min"</string>
+    <string name="record_until">"Until %1$s"</string>
+    <string name="seconds_left">"%1$d s"</string>
+    <string name="action_failure">"%1$s (HTTP %2$d)"</string>
+    <string name="profile_setting">"Streaming profile    ·    %1$s"</string>
+    <string name="player_setting">"Player    ·    %1$s"</string>
+    <string name="sync_status">"%1$s   ·   %2$s %3$d ms   ·   LibVLC %4$s"</string>
+    <string name="percentage">"%1$d %%"</string>
+    <string name="event_bind_failed" formatted="false">"Event receiver could not start on port 8765."</string>
+    <string name="node_lan_required">Enter a private IPv4 address.</string>
+    <string name="node_account_required">Enter a username without a colon and a password.</string>
+    <string name="privacy_title" formatted="false">"Privacy"</string>
+    <string name="privacy_text" formatted="false">"JusTVH stores settings, history and playback positions on the TV. Credentials are encrypted locally. Your TVHeadend server receives channel, programme and recording requests.\n\nOptional catch-up searches send channel names and titles to MediathekViewWeb. ARTE may receive programme requests. Media providers see the IP address. The Zidoo player may receive titles and stream tickets.\n\nQR setup displays the server and username on the phone. HTTP transfers data without encryption, including Smart Home messages and tokens. Use a trusted network.\n\nClear app data on the TV to remove local records. Delete exported backups and server data separately. This version has no advertising or analytics SDKs."</string>
+</resources>

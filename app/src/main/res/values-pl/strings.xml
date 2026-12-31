@@ -1,0 +1,507 @@
+<resources>
+    <string name="ui_restart_unavailable_0" formatted="false">"Odtwarzanie od początku jest niedostępne."</string>
+    <string name="ui_more_digits_1" formatted="false">"Kolejne cyfry …"</string>
+    <string name="ui_no_matching_number_2" formatted="false">"Brak pasującego numeru"</string>
+    <string name="ui_channel_3" formatted="false">"Kanał "</string>
+    <string name="ui_is_not_assigned_4" formatted="false">" nie jest przypisany."</string>
+    <string name="ui_min_5" formatted="false">" min"</string>
+    <string name="ui_no_programme_information_6" formatted="false">"Brak informacji o programie"</string>
+    <string name="ui_recording_7" formatted="false">"  Nagrywanie"</string>
+    <string name="ui_scheduled_8" formatted="false">"  Zaplanowano"</string>
+    <string name="ui_no_description_available_11" formatted="false">"Brak opisu."</string>
+    <string name="ui_no_further_programme_available_12" formatted="false">"Brak kolejnych programów."</string>
+    <string name="ui_programme_start_no_longer_available_13" formatted="false">"Początek programu nie jest już dostępny."</string>
+    <string name="ui_loading_14" formatted="false">"Wczytywanie · "</string>
+    <string name="ui_online_stream_unavailable_15" formatted="false">"Transmisja internetowa niedostępna"</string>
+    <string name="ui_previous_programme_16" formatted="false">"Poprzedni program"</string>
+    <string name="ui_close_17" formatted="false">"Zamknij"</string>
+    <string name="ui_start_over_18" formatted="false">"Od początku"</string>
+    <string name="ui_next_programme_19" formatted="false">"Następny program"</string>
+    <string name="ui_loading_guide_20" formatted="false">"Wczytywanie programu TV …"</string>
+    <string name="ui_starts_on_21" formatted="false">"Początek "</string>
+    <string name="ui_at_22" formatted="false">" o "</string>
+    <string name="ui__23" formatted="false">""</string>
+    <string name="ui_programme_information_unavailable_24" formatted="false">"Informacje o programie niedostępne"</string>
+    <string name="ui_up_next_25" formatted="false">"Następnie"</string>
+    <string name="ui_no_further_information_27" formatted="false">"Brak dalszych informacji"</string>
+    <string name="ui_tune_in_28" formatted="false">"Przełącz"</string>
+    <string name="ui_channels_29" formatted="false">" kan."</string>
+    <string name="ui_select_bouquet_30" formatted="false">"Wybierz grupę"</string>
+    <string name="ui_back_31" formatted="false">"Wstecz"</string>
+    <string name="ui_remaining_32" formatted="false">"Pozostało "</string>
+    <string name="ui_epg_unavailable_check_web_access_per_33" formatted="false">"EPG niedostępny. Sprawdź uprawnienia do interfejsu WWW."</string>
+    <string name="ui_recording_started_34" formatted="false">"Rozpoczęto nagrywanie"</string>
+    <string name="ui_recording_finished_35" formatted="false">"Zakończono nagrywanie"</string>
+    <string name="ui_now_37" formatted="false">"Teraz"</string>
+    <string name="ui_prime_time_20_15_38" formatted="false">"Wieczór · 20:15"</string>
+    <string name="ui_search_guide_39" formatted="false">"Szukaj w programie TV"</string>
+    <string name="ui_guide_timeline_40" formatted="false">"Oś czasu ·   "</string>
+    <string name="ui_loading_data_from_tvheadend_41" formatted="false">"Wczytywanie danych z TVHeadend …"</string>
+    <string name="ui_guide_42" formatted="false">"   · Program"</string>
+    <string name="ui_previous_channel_43" formatted="false">"Poprzedni kanał"</string>
+    <string name="ui_details_recording_44" formatted="false">"Szczegóły i nagrywanie"</string>
+    <string name="ui_next_channel_45" formatted="false">"Następny kanał"</string>
+    <string name="ui_no_entries_46" formatted="false">"Brak pozycji"</string>
+    <string name="ui_loading_recordings_47" formatted="false">"Wczytywanie nagrań …"</string>
+    <string name="ui_up_48" formatted="false">"W górę"</string>
+    <string name="ui_down_49" formatted="false">"W dół"</string>
+    <string name="ui_back_to_list_50" formatted="false">"Wróć do listy"</string>
+    <string name="ui_playback_details_51" formatted="false">"Odtwarzanie i szczegóły"</string>
+    <string name="ui_schedule_details_52" formatted="false">"Plan i szczegóły"</string>
+    <string name="ui_scroll_text_53" formatted="false">"Przewiń tekst"</string>
+    <string name="ui_play_54" formatted="false">"Odtwórz"</string>
+    <string name="ui_recording_55" formatted="false">" nagranie"</string>
+    <string name="ui_recordings_56" formatted="false">" nagr."</string>
+    <string name="ui_resume_at_58" formatted="false">"Wznów od "</string>
+    <string name="ui_completed_59" formatted="false">"Zakończono"</string>
+    <string name="ui_start_padding_60" formatted="false">"Przed początkiem "</string>
+    <string name="ui_recorded_on_64" formatted="false">"Nagrano "</string>
+    <string name="ui_select_65" formatted="false">"Wybierz"</string>
+    <string name="ui_resume_at_66" formatted="false">"▶   Wznów od "</string>
+    <string name="ui_play_67" formatted="false">"▶   Odtwórz"</string>
+    <string name="ui_start_over_68" formatted="false">"Usuń zapisaną pozycję"</string>
+    <string name="ui_clear_position_69" formatted="false">"Usuń pozycję"</string>
+    <string name="ui_guide_timeline_70" formatted="false">"Oś czasu"</string>
+    <string name="ui_hours_71" formatted="false">" godz."</string>
+    <string name="ui_all_genres_72" formatted="false">"Wszystkie gatunki"</string>
+    <string name="ui_film_drama_73" formatted="false">"Film i serial"</string>
+    <string name="ui_news_74" formatted="false">"Wiadomości"</string>
+    <string name="ui_sports_75" formatted="false">"Sport"</string>
+    <string name="ui_children_76" formatted="false">"Dla dzieci"</string>
+    <string name="ui_music_77" formatted="false">"Muzyka"</string>
+    <string name="ui_arts_78" formatted="false">"Sztuka"</string>
+    <string name="ui_society_79" formatted="false">"Społeczeństwo"</string>
+    <string name="ui_education_80" formatted="false">"Edukacja"</string>
+    <string name="ui_leisure_81" formatted="false">"Wypoczynek"</string>
+    <string name="ui_all_channels_title_and_description_82" formatted="false">"Wszystkie kanały · Tytuł i opis"</string>
+    <string name="ui_search_term_83" formatted="false">"Szukana fraza"</string>
+    <string name="ui_enter_a_search_term_or_select_a_genr_84" formatted="false">"Wpisz szukaną frazę lub wybierz gatunek."</string>
+    <string name="ui_search_85" formatted="false">"Szukaj"</string>
+    <string name="ui_reset_86" formatted="false">"Resetuj"</string>
+    <string name="ui_no_results_edit_search_87" formatted="false">"Brak wyników · Zmień wyszukiwanie"</string>
+    <string name="ui_previous_page_88" formatted="false">"Poprzednia strona"</string>
+    <string name="ui_more_results_89" formatted="false">"Więcej wyników"</string>
+    <string name="ui_remove_reminder_90" formatted="false">"Usuń przypomnienie"</string>
+    <string name="ui_remind_me_one_minute_before_91" formatted="false">"Przypomnij minutę wcześniej"</string>
+    <string name="ui_record_series_92" formatted="false">"Nagrywaj serię"</string>
+    <string name="ui_all_programmes_with_this_exact_title_93" formatted="false">"Wszystkie programy na tym kanale o dokładnie tym tytule, w tym powtórki. Harmonogramem zarządza TVHeadend."</string>
+    <string name="ui_cancel_94" formatted="false">"Anuluj"</string>
+    <string name="ui_create_series_rule_95" formatted="false">"Utwórz regułę serii"</string>
+    <string name="ui_series_rules_96" formatted="false">"Reguły serii"</string>
+    <string name="ui_on_97" formatted="false">"Wł."</string>
+    <string name="ui_off_98" formatted="false">"Wył."</string>
+    <string name="ui_no_justvh_series_rules_99" formatted="false">"Brak reguł serii JusTVH."</string>
+    <string name="ui_active_100" formatted="false">"Aktywna"</string>
+    <string name="ui_inactive_101" formatted="false">"Nieaktywna"</string>
+    <string name="ui_pause_rule_102" formatted="false">"Wstrzymaj regułę"</string>
+    <string name="ui_enable_rule_103" formatted="false">"Włącz regułę"</string>
+    <string name="ui_delete_rule_104" formatted="false">"Usuń regułę"</string>
+    <string name="ui_this_also_removes_all_pending_timers_105" formatted="false">"Usunięte zostaną też wszystkie oczekujące timery tej reguły."</string>
+    <string name="ui_tvheadend_will_recalculate_the_sched_106" formatted="false">"TVHeadend ponownie wyznaczy harmonogram."</string>
+    <string name="ui_checking_series_rule_107" formatted="false">"Sprawdzanie reguły serii …"</string>
+    <string name="ui_change_confirmed_108" formatted="false">"Potwierdzono zmianę"</string>
+    <string name="ui_change_not_confirmed_109" formatted="false">"Nie potwierdzono zmiany"</string>
+    <string name="ui_check_series_rules_110" formatted="false">"Sprawdź reguły serii"</string>
+    <string name="ui_could_not_save_111" formatted="false">"Nie udało się zapisać."</string>
+    <string name="ui_no_previous_channel_112" formatted="false">"Brak poprzedniego kanału."</string>
+    <string name="ui_recent_channels_113" formatted="false">"Ostatnie kanały"</string>
+    <string name="ui_programme_already_started_114" formatted="false">"Program już się rozpoczął."</string>
+    <string name="ui_timer_list_full_115" formatted="false">"Lista timerów jest pełna."</string>
+    <string name="ui_time_conflict_remove_the_existing_ti_116" formatted="false">"Konflikt godzin. Najpierw usuń istniejący timer."</string>
+    <string name="ui_switch_timer_117" formatted="false">"Timer przełączania"</string>
+    <string name="ui_reminder_118" formatted="false">"Przypomnienie"</string>
+    <string name="ui_channel_change_skipped_119" formatted="false">"Pominięto zmianę kanału."</string>
+    <string name="ui_timers_reminders_120" formatted="false">"Przełączanie i przypomnienia"</string>
+    <string name="ui_only_while_the_app_is_open_fixed_sta_121" formatted="false">"Tylko w otwartej aplikacji. Godziny rozpoczęcia są stałe."</string>
+    <string name="ui_delete_122" formatted="false">"Usuń"</string>
+    <string name="ui_no_timers_or_reminders_123" formatted="false">"Brak timerów i przypomnień."</string>
+    <string name="ui_no_programme_available_124" formatted="false">"Brak dostępnych programów."</string>
+    <string name="ui_recording_in_progress_125" formatted="false">"●  Trwa nagrywanie"</string>
+    <string name="ui_cancel_recording_126" formatted="false">"Anuluj nagrywanie"</string>
+    <string name="ui_edit_schedule_127" formatted="false">"Edytuj nagranie"</string>
+    <string name="ui_record_now_128" formatted="false">"Nagraj teraz"</string>
+    <string name="ui_schedule_recording_129" formatted="false">"Zaplanuj nagranie"</string>
+    <string name="ui_remove_switch_timer_130" formatted="false">"Usuń timer przełączania"</string>
+    <string name="ui_more_131" formatted="false">"Więcej …"</string>
+    <string name="ui_watch_live_132" formatted="false">"Oglądaj na żywo"</string>
+    <string name="ui_very_high_133" formatted="false">"Bardzo wysoki"</string>
+    <string name="ui_high_134" formatted="false">"Wysoki"</string>
+    <string name="ui_low_135" formatted="false">"Niski"</string>
+    <string name="ui_very_low_136" formatted="false">"Bardzo niski"</string>
+    <string name="ui_not_set_137" formatted="false">"Nie ustawiono"</string>
+    <string name="ui_server_default_138" formatted="false">"Domyślny serwera"</string>
+    <string name="ui_current_profile_139" formatted="false">"Bieżący profil"</string>
+    <string name="ui_0_min_uses_the_server_default_140" formatted="false">"0 min oznacza ustawienia serwera"</string>
+    <string name="ui_start_padding_141" formatted="false">"Przed początkiem"</string>
+    <string name="ui_end_padding_142" formatted="false">"Po zakończeniu"</string>
+    <string name="ui_priority_143" formatted="false">"Priorytet"</string>
+    <string name="ui_recording_profile_144" formatted="false">"Profil nagrywania"</string>
+    <string name="ui_schedule_recording_145" formatted="false">"Zaplanuj nagranie …"</string>
+    <string name="ui_apply_changes_146" formatted="false">"Zastosuj zmiany …"</string>
+    <string name="ui_cancel_this_recording_147" formatted="false">"Anuluj to nagranie"</string>
+    <string name="ui_only_this_timer_will_be_removed_any__148" formatted="false">"Usunięty zostanie tylko ten timer. Powiązana reguła pozostanie."</string>
+    <string name="ui_min_end_padding_149" formatted="false">" min · Po zakończeniu "</string>
+    <string name="ui_min_150" formatted="false">" min ·   "</string>
+    <string name="ui_on_tvheadend_151" formatted="false">" w TVHeadend"</string>
+    <string name="ui_checking_timer_152" formatted="false">"Sprawdzanie timera …"</string>
+    <string name="ui_check_scheduled_recordings_153" formatted="false">"Sprawdź zaplanowane nagrania"</string>
+    <string name="ui_could_not_read_saved_data_it_will_be_154" formatted="false">"Nie można odczytać danych. Pozostaną zachowane do następnego zapisu."</string>
+    <string name="ui_scan_with_your_phone_press_back_to_c_155" formatted="false">"Zeskanuj telefonem. Naciśnij Wstecz, by zamknąć."</string>
+    <string name="ui_justvh_access_token_156" formatted="false">"JusTVH · Token dostępu"</string>
+    <string name="ui_token_copied_157" formatted="false">"Skopiowano token"</string>
+    <string name="ui_generate_a_new_token_158" formatted="false">"Wygenerować nowy token?"</string>
+    <string name="ui_the_old_token_will_stop_working_upda_159" formatted="false">"Stary token przestanie działać. Zaktualizuj go w Node-RED."</string>
+    <string name="ui_generate_new_token_160" formatted="false">"Utwórz nowy token"</string>
+    <string name="ui_previous_161" formatted="false">"Poprzedni"</string>
+    <string name="ui_next_162" formatted="false">"Następny"</string>
+    <string name="ui_test_output_163" formatted="false">"Testuj wyjście"</string>
+    <string name="ui_select_edit_164" formatted="false">"Wybierz / edytuj"</string>
+    <string name="ui_server_sign_in_165" formatted="false">"Serwer i logowanie"</string>
+    <string name="ui_justvh_0_4_2_use_http_only_on_a_trus_166" formatted="false">"Używaj HTTP tylko w zaufanej sieci domowej"</string>
+    <string name="ui_server_url_host_or_ip_optional_port__167" formatted="false">"URL serwera · Host lub IP, opcjonalnie port i ścieżka"</string>
+    <string name="ui_web_port_port_in_url_takes_precedenc_168" formatted="false">"Port WWW · Pierwszeństwo ma port z URL"</string>
+    <string name="ui_htsp_port_connectivity_test_169" formatted="false">"Port HTSP · Test połączenia"</string>
+    <string name="ui_username_170" formatted="false">"Użytkownik"</string>
+    <string name="ui_password_171" formatted="false">"Hasło"</string>
+    <string name="ui_connection_name_172" formatted="false">"Nazwa połączenia"</string>
+    <string name="ui_living_room_173" formatted="false">"Salon"</string>
+    <string name="ui_connection_timeout_in_seconds_2_to_4_174" formatted="false">"Limit czasu połączenia (2–45 s)"</string>
+    <string name="ui_test_connection_175" formatted="false">"Testuj połączenie  ›"</string>
+    <string name="ui_check_url_timeout_and_both_ports_176" formatted="false">"Sprawdź URL, limit czasu i oba porty."</string>
+    <string name="ui_forget_connection_on_this_device_177" formatted="false">"Zapomnij połączenie na tym urządzeniu …"</string>
+    <string name="ui_forget_connection_178" formatted="false">"Zapomnieć połączenie?"</string>
+    <string name="ui_this_removes_only_locally_stored_set_179" formatted="false">"Usunięte zostaną tylko lokalne ustawienia."</string>
+    <string name="ui_remove_local_connection_180" formatted="false">"Usuń połączenie lokalne"</string>
+    <string name="ui_tls_connection_failed_check_certific_181" formatted="false">"Błąd TLS. Sprawdź certyfikat i host."</string>
+    <string name="ui_host_not_found_try_the_ip_address_182" formatted="false">"Nie znaleziono hosta. Spróbuj podać adres IP."</string>
+    <string name="ui_connection_interrupted_183" formatted="false">"Połączenie przerwane."</string>
+    <string name="ui_server_request_timed_out_184" formatted="false">"Upłynął limit czasu żądania."</string>
+    <string name="ui_check_server_or_response_185" formatted="false">"Sprawdź serwer lub odpowiedź ("</string>
+    <string name="ui_checking_sign_in_and_channel_list_186" formatted="false">"Sprawdzanie logowania i listy kanałów …"</string>
+    <string name="ui_back_to_settings_187" formatted="false">"Wróć do ustawień"</string>
+    <string name="ui_connection_streaming_188" formatted="false">"Połączenie i transmisja"</string>
+    <string name="ui_channels_189" formatted="false">" kan. ·   "</string>
+    <string name="ui_streaming_profile_190" formatted="false">"Profil transmisji ·    "</string>
+    <string name="ui_live_tv_uses_the_web_port_191" formatted="false">"Telewizja na żywo korzysta z portu WWW."</string>
+    <string name="ui_save_and_start_live_tv_192" formatted="false">"Zapisz i włącz TV na żywo"</string>
+    <string name="ui_connection_193" formatted="false">"Połączenie"</string>
+    <string name="ui_saving_settings_194" formatted="false">"Zapisywanie ustawień …"</string>
+    <string name="ui_could_not_apply_profile_195" formatted="false">"Nie można zastosować profilu."</string>
+    <string name="ui_could_not_save_encrypted_connection__196" formatted="false">"Nie można zapisać zaszyfrowanych danych połączenia."</string>
+    <string name="ui_could_not_save_profile_197" formatted="false">"Nie można zapisać profilu."</string>
+    <string name="ui_edit_credentials_198" formatted="false">"Zmień dane logowania"</string>
+    <string name="ui_sleep_timer_enabled_199" formatted="false">"Włączono wyłącznik czasowy"</string>
+    <string name="ui_sleep_timer_disabled_200" formatted="false">"Wyłączono wyłącznik czasowy"</string>
+    <string name="ui_sleep_timer_201" formatted="false">"Wyłącznik czasowy"</string>
+    <string name="ui_stop_playback_automatically_202" formatted="false">"Automatycznie zatrzymaj odtwarzanie"</string>
+    <string name="ui_30_minutes_203" formatted="false">"30 minut"</string>
+    <string name="ui_at_programme_end_204" formatted="false">"Na końcu programu · "</string>
+    <string name="ui_minutes_205" formatted="false">" min"</string>
+    <string name="ui_disabled_206" formatted="false">"Wyłączony"</string>
+    <string name="ui_loading_channel_207" formatted="false">"Wczytywanie kanału …"</string>
+    <string name="ui_loading_stream_via_media3_208" formatted="false">"Wczytywanie strumienia przez Media3 …"</string>
+    <string name="ui_loading_new_streaming_ticket_209" formatted="false">"Pobieranie nowego biletu transmisji …"</string>
+    <string name="ui_channel_210" formatted="false">"kanał …"</string>
+    <string name="ui_recording_211" formatted="false">"nagranie …"</string>
+    <string name="ui_no_picture_after_25_seconds_212" formatted="false">"Brak obrazu po 25 sekundach."</string>
+    <string name="ui_after_213" formatted="false">" po "</string>
+    <string name="ui_online_stream_unavailable_returning__214" formatted="false">"Transmisja internetowa niedostępna. Powrót do TV na żywo."</string>
+    <string name="ui_retrying_stream_215" formatted="false">"Ponowne łączenie …"</string>
+    <string name="ui_playback_failed_218" formatted="false">"Błąd odtwarzania"</string>
+    <string name="ui_retries_219" formatted="false">" ponowienia"</string>
+    <string name="ui_try_again_220" formatted="false">"Spróbuj ponownie"</string>
+    <string name="ui_change_video_output_221" formatted="false">"Zmień wyjście wideo"</string>
+    <string name="ui_test_with_222" formatted="false">"Testuj z "</string>
+    <string name="ui__223" formatted="false">""</string>
+    <string name="ui_channel_list_224" formatted="false">"Lista kanałów"</string>
+    <string name="ui_recordings_225" formatted="false">"Nagrania"</string>
+    <string name="ui_stream_ended_226" formatted="false">"Koniec transmisji"</string>
+    <string name="ui_ticket_rejected_trying_media3_for_th_227" formatted="false">"Bilet odrzucony. Próba odtworzenia przez Media3."</string>
+    <string name="ui_time_window_expired_228" formatted="false">"Minął czas dostępności"</string>
+    <string name="ui_first_frame_229" formatted="false">"Pierwsza klatka"</string>
+    <string name="ui_check_stream_access_230" formatted="false">" · Sprawdź dostęp do strumienia"</string>
+    <string name="ui_video_output_active_231" formatted="false">"Wyjście wideo aktywne"</string>
+    <string name="ui_libvlc_stream_unavailable_check_chan_232" formatted="false">"LibVLC · Strumień niedostępny. Sprawdź kanał, profil i uprawnienia."</string>
+    <string name="ui_time_shifted_233" formatted="false">" · z przesunięciem"</string>
+    <string name="ui_paused_234" formatted="false">"Wstrzymano"</string>
+    <string name="ui_duration_from_epg_235" formatted="false">"Czas według EPG"</string>
+    <string name="ui_page_up_236" formatted="false">"Strona w górę"</string>
+    <string name="ui_page_down_237" formatted="false">"Strona w dół"</string>
+    <string name="ui_continue_238" formatted="false">"Kontynuuj"</string>
+    <string name="ui_execute_239" formatted="false">"Wykonaj"</string>
+    <string name="ui_exit_controls_240" formatted="false">"Zamknij sterowanie"</string>
+    <string name="ui_controls_241" formatted="false">"Sterowanie"</string>
+    <string name="ui_rewind_242" formatted="false">"Przewiń wstecz"</string>
+    <string name="ui_fast_forward_243" formatted="false">"Przewiń do przodu"</string>
+    <string name="ui_compare_video_output_244" formatted="false">"Porównaj wyjścia wideo"</string>
+    <string name="ui_for_colour_problems_compare_android__245" formatted="false">"Przy problemach z kolorami porównaj wyjście bezpośrednie Androida ze sprzętowym OpenGL ES. Tryb programowy bardziej obciąża procesor."</string>
+    <string name="ui_live_tv_246" formatted="false">"TV na żywo"</string>
+    <string name="ui_guide_247" formatted="false">"Program TV"</string>
+    <string name="ui_settings_248" formatted="false">"Ustawienia"</string>
+    <string name="ui_open_249" formatted="false">"Otwórz"</string>
+    <string name="ui_now_and_next_250" formatted="false">"Program telewizyjny (EPG)"</string>
+    <string name="ui_channel_schedule_251" formatted="false">"Program tego kanału"</string>
+    <string name="ui_playback_252" formatted="false">"Odtwarzanie"</string>
+    <string name="ui_interface_253" formatted="false">"Interfejs"</string>
+    <string name="ui_channels_bouquets_254" formatted="false">"Kanały i grupy"</string>
+    <string name="ui_guide_catch_up_255" formatted="false">"Program i archiwum"</string>
+    <string name="ui_recording_schedule_256" formatted="false">"Ustawienia nagrywania"</string>
+    <string name="ui_remote_control_257" formatted="false">"Pilot"</string>
+    <string name="ui_about_justvh_258" formatted="false">"O JusTVH"</string>
+    <string name="ui_justvh_settings_259" formatted="false">"JusTVH   Ustawienia"</string>
+    <string name="ui_output_changes_apply_to_the_next_str_260" formatted="false">"Zmiany wyjścia zostaną zastosowane przy następnym strumieniu"</string>
+    <string name="ui_start_over_in_live_tv_261" formatted="false">"Od początku w TV na żywo"</string>
+    <string name="ui_no_bouquet_available_all_channels_re_262" formatted="false">"Brak grup. Wszystkie kanały pozostaną widoczne."</string>
+    <string name="ui_later_263" formatted="false">" później"</string>
+    <string name="ui_earlier_264" formatted="false">" wcześniej"</string>
+    <string name="ui_server_and_sign_in_265" formatted="false">"Serwer i logowanie ·   "</string>
+    <string name="ui_streaming_profile_266" formatted="false">"Profil transmisji ·   "</string>
+    <string name="ui_compare_video_output_media3_libvlc_267" formatted="false">"Porównaj wyjścia wideo"</string>
+    <string name="ui_libvlc_video_output_268" formatted="false">"LibVLC · Wyjście wideo"</string>
+    <string name="ui_libvlc_network_buffer_269" formatted="false">"LibVLC · Bufor sieciowy"</string>
+    <string name="ui_libvlc_audio_output_270" formatted="false">"LibVLC · Wyjście audio"</string>
+    <string name="ui_automatic_271" formatted="false">"Automatycznie"</string>
+    <string name="ui_libvlc_audio_video_sync_272" formatted="false">"LibVLC · Opóźnienie dźwięku"</string>
+    <string name="ui_audio_language_273" formatted="false">"Język dźwięku"</string>
+    <string name="ui_subtitle_language_274" formatted="false">"Język napisów"</string>
+    <string name="ui_subtitles_275" formatted="false">"Napisy"</string>
+    <string name="ui_show_start_time_and_player_276" formatted="false">"Pokaż czas przełączania i odtwarzacz"</string>
+    <string name="ui_restart_with_these_settings_277" formatted="false">"Uruchom odtwarzanie z tymi ustawieniami"</string>
+    <string name="ui_language_278" formatted="false">"Język"</string>
+    <string name="ui_colour_scheme_279" formatted="false">"Motyw"</string>
+    <string name="ui_dark_280" formatted="false">"Ciemny"</string>
+    <string name="ui_light_281" formatted="false">"Jasny"</string>
+    <string name="ui_interface_transparency_282" formatted="false">"Przezroczystość interfejsu"</string>
+    <string name="ui_animations_283" formatted="false">"Animacje"</string>
+    <string name="ui_automatic_scrolling_284" formatted="false">"Automatyczne przewijanie tekstu"</string>
+    <string name="ui_start_scrolling_after_285" formatted="false">"Zacznij przewijanie po"</string>
+    <string name="ui_sec_286" formatted="false">" s"</string>
+    <string name="ui_scroll_speed_287" formatted="false">"Szybkość przewijania"</string>
+    <string name="ui_slow_288" formatted="false">"Wolna"</string>
+    <string name="ui_medium_289" formatted="false">"Średnia"</string>
+    <string name="ui_fast_290" formatted="false">"Szybka"</string>
+    <string name="ui_info_bar_291" formatted="false">"Ukryj pasek informacji po"</string>
+    <string name="ui_fade_duration_292" formatted="false">"Czas zanikania"</string>
+    <string name="hide_menu_after" formatted="false">"Ukryj menu po"</string>
+    <string name="hide_epg_after" formatted="false">"Ukryj EPG po"</string>
+    <string name="ui_hide_channel_list_after_293" formatted="false">"Ukryj listę kanałów po"</string>
+    <string name="ui_channel_logos_294" formatted="false">"Logo kanałów"</string>
+    <string name="ui_short_name_295" formatted="false">"Inicjały"</string>
+    <string name="ui_logo_background_296" formatted="false">"Tło logo"</string>
+    <string name="ui_clear_logo_cache_297" formatted="false">"Wyczyść pamięć podręczną logo"</string>
+    <string name="ui_logo_cache_cleared_298" formatted="false">"Wyczyszczono pamięć logo"</string>
+    <string name="all_channels" formatted="false">"Wszystkie kanały"</string>
+    <string name="ui_side_panel_like_tvos_300" formatted="false">"Po prawej"</string>
+    <string name="ui_visible_channels_301" formatted="false">"Kanały na stronie"</string>
+    <string name="ui_show_channel_count_in_bouquet_302" formatted="false">"Pokaż liczbę kanałów"</string>
+    <string name="ui_channel_numbers_303" formatted="false">"Numery kanałów"</string>
+    <string name="ui_at_end_of_bouquet_304" formatted="false">"Na końcu grupy"</string>
+    <string name="ui_stay_in_bouquet_305" formatted="false">"Zostań w grupie"</string>
+    <string name="ui_switch_bouquet_306" formatted="false">"Zmień grupę"</string>
+    <string name="ui_digit_entry_timeout_307" formatted="false">"Czekaj na kolejne cyfry"</string>
+    <string name="ui_the_full_list_stays_available_withou_308" formatted="false">"Brak grup w TVHeadend. Pełna lista kanałów pozostanie widoczna."</string>
+    <string name="ui_tvh_links_only_309" formatted="false">"Tylko linki TVHeadend"</string>
+    <string name="ui_tvh_catch_up_310" formatted="false">"TVH + archiwum"</string>
+    <string name="ui_individual_videos_only_311" formatted="false">"Tylko osobne filmy"</string>
+    <string name="ui_the_configured_playback_action_resta_312" formatted="false">"Przycisk odtwarzania uruchamia program od początku. Na końcu opisu naciśnij ↓ i OK."</string>
+    <string name="ui_late_matches_appear_at_the_top_left__313" formatted="false">"Późniejsze wyniki pojawią się w lewym górnym rogu na cztery sekundy."</string>
+    <string name="ui_search_sends_channel_title_and_any_e_314" formatted="false">"Wyszukiwanie przekazuje do MediathekViewWeb kanał, tytuł programu i ewentualny tytuł odcinka. Tryb „TVH + archiwum” może użyć transmisji z przesunięciem."</string>
+    <string name="ui_refresh_guide_315" formatted="false">"Odświeżaj program co"</string>
+    <string name="ui_days_316" formatted="false">" dni"</string>
+    <string name="ui_with_play_button_317" formatted="false">"Odtwórz/Pauza"</string>
+    <string name="ui_no_play_button_red_318" formatted="false">"Czerwony przycisk"</string>
+    <string name="ui_no_play_button_hold_right_319" formatted="false">"Przytrzymaj →"</string>
+    <string name="ui_last_channel_key_0_320" formatted="false">"Poprzedni kanał przyciskiem 0"</string>
+    <string name="ui_last_channel_alternative_key_321" formatted="false">"Poprzedni kanał bez cyfr"</string>
+    <string name="ui_hold_down_322" formatted="false">"Przytrzymaj ↓"</string>
+    <string name="ui_press_up_or_down_to_change_channels__323" formatted="false">"Zmieniaj kanały przyciskami ↑ i ↓. Jeśli opcja jest aktywna, przytrzymaj ↓ przez pół sekundy, aby wrócić do poprzedniego kanału."</string>
+    <string name="ui_press_red_or_hold_right_for_playback_324" formatted="false">"Przycisk odtwarzania uruchamia dostępny program od początku lub wstrzymuje odtwarzanie nagrania. W TV na żywo naciśnij →, by otworzyć program."</string>
+    <string name="ui_smart_home_events_325" formatted="false">"Powiadomienia z inteligentnego domu"</string>
+    <string name="ui_maximum_display_time_326" formatted="false">"Maksymalny czas wyświetlania"</string>
+    <string name="ui_display_327" formatted="false">"Treść powiadomienia"</string>
+    <string name="ui_automatic_live_photo_text_328" formatted="false">"Wideo, zdjęcie lub tekst"</string>
+    <string name="ui_text_only_329" formatted="false">"Tylko tekst"</string>
+    <string name="ui_photo_text_330" formatted="false">"Zdjęcie lub tekst"</string>
+    <string name="ui_top_right_331" formatted="false">"Prawy górny róg"</string>
+    <string name="ui_top_left_332" formatted="false">"Lewy górny róg"</string>
+    <string name="ui_bottom_right_333" formatted="false">"Prawy dolny róg"</string>
+    <string name="ui_bottom_left_334" formatted="false">"Lewy dolny róg"</string>
+    <string name="ui_window_width_335" formatted="false">"Szerokość okna"</string>
+    <string name="ui_camera_aspect_ratio_336" formatted="false">"Proporcje obrazu kamery"</string>
+    <string name="ui_camera_audio_337" formatted="false">"Dźwięk z kamery"</string>
+    <string name="ui_http_post_event_port_8765_trusted_la_338" formatted="false">"HTTP POST /event · Port 8765 · Tylko w zaufanej sieci lokalnej"</string>
+    <string name="ui_access_token_339" formatted="false">"Token dostępu · "</string>
+    <string name="ui_characters_340" formatted="false">" znaków"</string>
+    <string name="ui_show_qr_code_341" formatted="false">"Pokaż kod QR"</string>
+    <string name="ui_copy_token_342" formatted="false">"Kopiuj token"</string>
+    <string name="ui_generate_new_token_343" formatted="false">"Utwórz nowy token"</string>
+    <string name="ui_credits_and_project_information_344" formatted="false">"Projekt i autorzy"</string>
+    <string name="ui_open_source_licences_345" formatted="false">"Licencje open source"</string>
+    <string name="ui_tvheadend_client_for_android_tv_and__346" formatted="false">"Klient TVHeadend na Android TV i Google TV"</string>
+    <string name="ui_licence_inventory_unavailable_this_a_347" formatted="false">"Lista licencji jest niedostępna. Ten plik APK nie został zatwierdzony do publicznego rozpowszechniania."</string>
+    <string name="programme_caption">"%1$s  ·  %2$s"</string>
+    <string name="about_project" formatted="false">"Klient TVHeadend na Android TV i Google TV.\n\nZa projekt, rozwój i testy odpowiada zespół JusTVH.\n\nDziękujemy projektowi TVHeadend, zespołom VideoLAN i AndroidX, twórcom otwartego oprogramowania i testerom ze społeczności.\n\nJusTVH nie jest oficjalnym produktem tych projektów.\n\nWersja do testów. Pełna weryfikacja licencji i pochodzenia kodu pozostaje do wykonania."</string>
+    <string name="ui_start_over_is_only_available_for_the_349" formatted="false">"Od początku można odtworzyć tylko bieżący program."</string>
+    <string name="ui_enable_in_settings_guide_catch_up_350" formatted="false">"Włącz w Ustawienia → Program i archiwum."</string>
+    <string name="ui_still_checking_availability_351" formatted="false">"Trwa sprawdzanie dostępności."</string>
+    <string name="ui_start_over_is_unavailable_for_this_p_352" formatted="false">"Nie można odtworzyć tego programu od początku."</string>
+    <string name="ui_check_credentials_and_permissions_353" formatted="false">" · Sprawdź dane logowania i uprawnienia"</string>
+    <string name="ui_check_server_path_354" formatted="false">" · Sprawdź ścieżkę serwera"</string>
+    <string name="ui_tvheadend_response_too_large_narrow__355" formatted="false">"Odpowiedź TVHeadend jest za duża. Ogranicz liczbę kanałów lub zakres EPG."</string>
+    <string name="ui_no_authorised_channels_found_356" formatted="false">"Brak kanałów z uprawnieniami."</string>
+    <string name="ui_profiles_357" formatted="false">" prof."</string>
+    <string name="ui_profiles_unavailable_358" formatted="false">"Profile niedostępne"</string>
+    <string name="ui_htsp_port_reachable_359" formatted="false">"   · Port HTSP dostępny"</string>
+    <string name="ui_htsp_port_unreachable_360" formatted="false">"   · Port HTSP niedostępny"</string>
+    <string name="ui_no_playback_ticket_check_streaming_p_361" formatted="false">"Brak biletu odtwarzania. Sprawdź uprawnienia do transmisji."</string>
+    <string name="ui_check_server_and_permissions_362" formatted="false">" · Sprawdź serwer i uprawnienia."</string>
+    <string name="ui_unexpected_server_response_363" formatted="false">"Nieoczekiwana odpowiedź serwera."</string>
+    <string name="ui_no_recording_ticket_check_dvr_and_st_364" formatted="false">"Brak biletu nagrania. Sprawdź uprawnienia DVR i transmisji."</string>
+    <string name="ui_programme_expired_or_already_schedul_365" formatted="false">"Program się zakończył lub już go zaplanowano. Otwórz ponownie."</string>
+    <string name="ui_programme_no_longer_available_366" formatted="false">"Program nie jest już dostępny."</string>
+    <string name="ui_programme_changed_or_already_schedul_367" formatted="false">"Program zmienił się lub jest już zaplanowany. Odśwież EPG."</string>
+    <string name="ui_timer_changed_already_started_or_no__368" formatted="false">"Timer został zmieniony, uruchomiony lub usunięty."</string>
+    <string name="ui_timer_still_present_please_check_369" formatted="false">"Timer nadal istnieje. Sprawdź go."</string>
+    <string name="ui_schedule_removed_370" formatted="false">"Usunięto z harmonogramu"</string>
+    <string name="ui_timer_not_confirmed_check_recordings_371" formatted="false">"Timer niepotwierdzony. Sprawdź nagrania."</string>
+    <string name="ui_timer_present_check_server_parameter_372" formatted="false">"Timer istnieje · Sprawdź ustawienia serwera"</string>
+    <string name="ui_recording_scheduled_373" formatted="false">"Zaplanowano nagranie"</string>
+    <string name="ui_changes_saved_374" formatted="false">"Zapisano zmiany"</string>
+    <string name="ui_too_many_series_rules_check_tvheaden_375" formatted="false">"Za dużo reguł serii. Sprawdź TVHeadend."</string>
+    <string name="ui_invalid_title_or_programme_expired_376" formatted="false">"Nieprawidłowy tytuł lub program się zakończył."</string>
+    <string name="ui_series_rule_already_exists_check_the_377" formatted="false">"Reguła serii już istnieje. Sprawdź listę."</string>
+    <string name="ui_series_rule_not_confirmed_check_tvhe_378" formatted="false">"Reguła niepotwierdzona. Przed kolejną próbą sprawdź TVHeadend."</string>
+    <string name="ui_rule_changed_or_no_longer_present_379" formatted="false">"Reguła została zmieniona lub usunięta."</string>
+    <string name="ui_change_not_confirmed_check_tvheadend_380" formatted="false">"Zmiana niepotwierdzona. Sprawdź TVHeadend."</string>
+    <string name="ui_detailed_programme_info_381" formatted="false">"Szczegóły programu"</string>
+    <string name="ui_hold_ok_382" formatted="false">"Przytrzymaj OK"</string>
+    <string name="ui_left_383" formatted="false">"W lewo"</string>
+    <string name="ui_right_384" formatted="false">"W prawo"</string>
+    <string name="ui_down_385" formatted="false">"W dół"</string>
+    <string name="ui_red_386" formatted="false">"Czerwony"</string>
+    <string name="ui_hold_right_387" formatted="false">"Przytrzymaj →"</string>
+    <string name="ui_recording_388" formatted="false">"Nagrywanie"</string>
+    <string name="ui_start_over_389" formatted="false">" · Od początku"</string>
+    <string name="ui_stream_destination_not_allowed_390" formatted="false">"Niedozwolony adres strumienia"</string>
+    <string name="ui_of_392" formatted="false">" z "</string>
+    <string name="ui_completed_recordings_393" formatted="false">"Zakończone nagrania"</string>
+    <string name="ui_scheduled_recordings_394" formatted="false">"Zaplanowane nagrania"</string>
+    <string name="ui_active_recordings_395" formatted="false">"Trwające nagrania"</string>
+    <string name="ui_no_completed_recordings_396" formatted="false">"Brak zakończonych nagrań"</string>
+    <string name="ui_no_scheduled_recordings_397" formatted="false">"Brak zaplanowanych nagrań"</string>
+    <string name="ui_no_active_recordings_398" formatted="false">"Brak trwających nagrań"</string>
+    <string name="ui_android_direct_399" formatted="false">"Android bezpośrednio"</string>
+    <string name="ui_opengl_es_hardware_400" formatted="false">"OpenGL ES · Sprzętowo"</string>
+    <string name="ui_opengl_es_software_401" formatted="false">"OpenGL ES · Programowo"</string>
+    <string name="ui_as_in_0_1_0_402" formatted="false">"Klasyczny (0.1.0)"</string>
+    <string name="ui_player_default_403" formatted="false">"Domyślny odtwarzacza"</string>
+    <string name="ui_yadif_2_404" formatted="false">"Yadif 2×"</string>
+    <string name="ui_yadif_405" formatted="false">"Yadif"</string>
+    <string name="ui_bob_406" formatted="false">"Bob"</string>
+    <string name="ui_linear_407" formatted="false">"Liniowy"</string>
+    <string name="ui_blend_408" formatted="false">"Mieszanie"</string>
+    <string name="ui_from_tvheadend_409" formatted="false">"Z TVHeadend"</string>
+    <string name="ui_sequential_from_1_410" formatted="false">"Kolejno od 1"</string>
+    <string name="ui_hide_411" formatted="false">"Ukryj"</string>
+    <string name="ui_channel_stream_412" formatted="false">"Strumień kanału"</string>
+    <string name="ui_catch_up_413" formatted="false">"Archiwum"</string>
+    <string name="ui_up_414" formatted="false">"W górę"</string>
+    <string name="edit_rule_title" formatted="false">"Zmień tytuł reguły"</string>
+    <string name="exact_title" formatted="false">"Dokładny tytuł programu"</string>
+    <string name="review_rule" formatted="false">"Sprawdź zmiany"</string>
+    <string name="save_rule" formatted="false">"Zapisz zmiany"</string>
+    <string name="group_title" formatted="false">"Grupy kanałów"</string>
+    <string name="group_short" formatted="false">"Grupy"</string>
+    <string name="group_only" formatted="false">"Tylko grupy"</string>
+    <string name="group_all" formatted="false">"Z grupą „Wszystkie kanały”"</string>
+    <string name="group_help" formatted="false">"Grupy, np. Ulubione lub Sport, pochodzą z TVHeadend. „Wszystkie kanały” dodaje pełną listę."</string>
+    <string name="list_layout" formatted="false">"Układ listy kanałów"</string>
+    <string name="layout_centre" formatted="false">"Ze szczegółami programu"</string>
+    <string name="play_button" formatted="false">"Przycisk odtwarzania"</string>
+    <string name="guide_days" formatted="false">"Program na kanał"</string>
+    <string name="guide_span" formatted="false">"Zakres programu"</string>
+    <string name="reuse_player" formatted="false">"Użyj odtwarzacza ponownie (test)"</string>
+    <string name="zap_help" formatted="false">"Tylko przy zmianie kanału na żywo. Wyłącz w razie problemów z obrazem lub dźwiękiem."</string>
+    <string name="sound_track" formatted="false">"Ścieżka audio"</string>
+    <string name="sound_description" formatted="false">"Audiodeskrypcja"</string>
+    <string name="sound_clean" formatted="false">"Wyraźna mowa"</string>
+    <string name="sound_hearing" formatted="false">"Dla słabosłyszących"</string>
+    <string name="sound_original" formatted="false">"Oryginalna ścieżka"</string>
+    <string name="sound_dub" formatted="false">"Dubbing"</string>
+    <string name="sound_commentary" formatted="false">"Komentarz"</string>
+    <string name="sound_unavailable" formatted="false">"Brak innej dostępnej ścieżki audio."</string>
+    <string name="sound_changed" formatted="false">"Nie udało się zmienić ścieżki. Otwórz listę ponownie."</string>
+    <string name="sound_pause" formatted="false">"Pauza"</string>
+    <string name="sound_help" formatted="false">"Dźwięk · Naciśnij żółty przycisk lub przytrzymaj ← w telewizji na żywo. W nagraniach naciśnij ↓ i wybierz „Ścieżka audio”."</string>
+    <string name="language_system" formatted="false">"Systemowy"</string>
+    <string name="label_details" formatted="false">"Szczegóły"</string>
+    <string name="label_normal" formatted="false">"Normalny"</string>
+    <string name="label_smart" formatted="false">"Inteligentny dom"</string>
+    <string name="label_show" formatted="false">"Rozrywka"</string>
+    <string name="label_position" formatted="false">"Położenie"</string>
+    <string name="label_transparent" formatted="false">"Przezroczyste"</string>
+    <string name="label_player" formatted="false">"Odtwarzacz"</string>
+    <string name="label_passthrough" formatted="false">"Bez dekodowania"</string>
+    <string name="label_deinterlace" formatted="false">"LibVLC · Usuwanie przeplotu"</string>
+    <string name="sound_yellow" formatted="false">"Żółty przycisk"</string>
+    <string name="boot_start">Automatyczne uruchamianie po włączeniu</string>
+    <string name="boot_permission_missing">Zezwól na wyświetlanie nad innymi aplikacjami i ponownie włącz automatyczne uruchamianie.</string>
+    <string name="boot_wait_network">Oczekiwanie na połączenie sieciowe</string>
+    <string name="phone_open" formatted="false">"Konfiguracja telefonem · QR"</string>
+    <string name="phone_manual" formatted="false">"Konfiguracja pilotem"</string>
+    <string name="phone_scan" formatted="false">"Zeskanuj w tej samej sieci domowej. Kod ważny 10 minut. Certyfikat z podpisem własnym. Sprawdź adres i odcisk przed wpisaniem danych."</string>
+    <string name="phone_network" formatted="false">"Użyj Wi-Fi lub Ethernetu z prywatnym IPv4."</string>
+    <string name="phone_review" formatted="false">"Sprawdź zmiany przed zapisaniem"</string>
+    <string name="phone_closed" formatted="false">"Sesja zakończona. Zeskanuj nowy kod."</string>
+    <string name="phone_invalid" formatted="false">"Sprawdź ustawienia, plik lub hasło kopii."</string>
+    <string name="phone_backup" formatted="false">"Zapisz ustawienia"</string>
+    <string name="phone_download" formatted="false">"Pobierz JSON"</string>
+    <string name="phone_upload" formatted="false">"Importuj plik JSON"</string>
+    <string name="phone_protect" formatted="false">"Hasło kopii · min. 12 znaków"</string>
+    <string name="phone_secure" formatted="false">"Zaszyfruj i pobierz"</string>
+    <string name="phone_help" formatted="false">"JSON zawiera serwer i nazwę użytkownika. Zaszyfrowana kopia zawiera też podane tutaj hasło TVH."</string>
+    <string name="phone_keep" formatted="false">"Zachowaj hasło w TV"</string>
+    <string name="phone_send" formatted="false">"Wyślij do TV"</string>
+    <string name="phone_sent" formatted="false">"Sprawdź i potwierdź na TV."</string>
+    <string name="phone_loaded" formatted="false">"Wczytano plik. Przed wysłaniem do telewizora sprawdź ustawienia."</string>
+    <string name="phone_retry" formatted="false">"Sprawdź błąd na TV, popraw i wyślij ponownie."</string>
+    <string name="phone_finish" formatted="false">"Sesja zakończona. Sprawdź wynik na TV."</string>
+    <string name="phone_again" formatted="false">"Powtórz hasło kopii"</string>
+    <string name="phone_need" formatted="false">"Wpisz ponownie hasło TVH do szyfrowania."</string>
+    <string name="zidoo_help">"Zidoo obsługuje obraz, dźwięk i pilota. Wstecz wraca do JusTVH. Powiadomienia tylko w JusTVH."</string>
+    <string name="zidoo_missing">"Odtwarzacz Zidoo jest niedostępny. Sprawdź oprogramowanie i galerię."</string>
+    <string name="z9x_hold_left">"Przytrzymaj w lewo"</string>
+    <string name="z9x_audio_help">"Przytrzymaj ←, aby zmienić dźwięk na żywo. W nagraniach naciśnij ↓ i wybierz ścieżkę audio."</string>
+    <string name="z9x_delay">"Opóźnienie dźwięku"</string>
+    <string name="z9x_trim">"Korekta"</string>
+    <string name="start_retry">"Kolejna próba za"</string>
+    <string name="smart_action_confirm">Naciśnij ponownie OK, aby wykonać</string>
+    <string name="smart_action_sending">Wysyłanie polecenia…</string>
+    <string name="smart_action_test">Test · polecenia nie wykonano</string>
+    <string name="smart_action_uncertain">Brak odpowiedzi · nie ponawiaj w ciemno</string>
+    <string name="smart_action_rejected">Polecenie odrzucone lub wygasło</string>
+    <string name="phone_unlock_import">Odszyfruj</string>
+    <string name="phone_cancel_import">Anuluj</string>
+    <string name="sound_unsupported" formatted="false">"Nieobsługiwana przez odtwarzacz"</string>
+    <string name="app_name">"JusTVH"</string>
+    <string name="live_time">"%1$s    ·    %2$s – %3$s"</string>
+    <string name="live_subtitle">"%1$s    ·    %2$s – %3$s    ·    %4$s"</string>
+    <string name="minutes_elapsed">"%1$d min od początku"</string>
+    <string name="minutes_left">"%1$d min do końca"</string>
+    <string name="show_timing">"%1$s   ·   %2$s   ·   %3$d min"</string>
+    <string name="record_before">"Przed początkiem %1$d min"</string>
+    <string name="record_after">"Po zakończeniu %1$d min"</string>
+    <string name="record_since">"Od %1$d min"</string>
+    <string name="record_until">"Do %1$s"</string>
+    <string name="seconds_left">"%1$d s"</string>
+    <string name="action_failure">"%1$s (HTTP %2$d)"</string>
+    <string name="profile_setting">"Profil transmisji ·    %1$s"</string>
+    <string name="player_setting">"Odtwarzacz    ·    %1$s"</string>
+    <string name="sync_status">"%1$s   ·   %2$s %3$d ms   ·   LibVLC %4$s"</string>
+    <string name="percentage">"%1$d %%"</string>
+    <string name="event_bind_failed" formatted="false">"Nie udało się uruchomić odbioru zdarzeń na porcie 8765."</string>
+    <string name="node_lan_required">Wpisz prywatny adres IPv4.</string>
+    <string name="node_account_required">Podaj nazwę użytkownika bez dwukropka i hasło.</string>
+    <string name="privacy_title" formatted="false">"Prywatność"</string>
+    <string name="privacy_text" formatted="false">"JusTVH zapisuje ustawienia, historię i pozycje odtwarzania na telewizorze. Dane logowania są szyfrowane lokalnie. Serwer TVHeadend otrzymuje zapytania o kanały, programy i nagrania.\n\nOpcjonalne wyszukiwanie powtórek wysyła nazwy kanałów i tytuły do MediathekViewWeb. ARTE może otrzymywać zapytania o program. Dostawcy widzą adres IP. Odtwarzacz Zidoo może otrzymać tytuł i bilet dostępu do strumienia.\n\nKonfiguracja QR wyświetla serwer i nazwę użytkownika na telefonie. HTTP przesyła dane bez szyfrowania, również wiadomości i tokeny inteligentnego domu. Korzystaj z zaufanej sieci.\n\nWyczyść dane aplikacji na telewizorze. Osobno usuń wyeksportowane kopie i dane na serwerze. Brak pakietów SDK do reklam i analityki."</string>
+</resources>

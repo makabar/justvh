@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JusTVH</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f2f6;--panel:white;--fg:#1a1b20;--hint:#595d68;--line:#dfe0e7;--fill:#eceef3;--accent:#165ec2;--error:#ac2429}
+@media(prefers-color-scheme:dark){:root{--bg:#101114;--panel:#1d1e23;--fg:#f7f8fc;--hint:#b3b6c1;--line:#33363f;--fill:#2c2d34;--accent:#408bfa;--error:#ff9898}}
+*{box-sizing:border-box}body{margin:0 auto;max-width:680px;background:var(--bg);color:var(--fg);font:16px/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:24px 16px 180px}
+h1{font-size:28px;letter-spacing:-1px;margin:0}header{display:flex;align-items:center;gap:14px;margin:4px 2px 22px}
+header svg{width:44px;flex-shrink:0}p,small{font-size:14px;color:var(--hint);margin:4px 0 12px;overflow-wrap:anywhere}
+header p{margin:0}details{background:var(--panel);border-radius:18px;margin:10px 0;overflow:hidden}
+summary{font-size:17px;font-weight:600;cursor:pointer;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary{border-radius:16px}summary::-webkit-details-marker{display:none}summary:after{content:"";width:8px;height:8px;transform:rotate(45deg);border-right:2px solid var(--hint);border-bottom:2px solid var(--hint);margin-right:5px}
+details[open] summary:after{transform:rotate(225deg)}details[open] summary{border-bottom:1px solid var(--line)}
+section{padding:10px 16px 16px}label{display:block;color:var(--hint);font-size:14px;padding:8px 0 6px}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border:0;border-radius:13px;width:100%;min-width:0;background:var(--fill);color:var(--fg);padding:10px 12px}
+input,select{margin-top:5px}input[type=checkbox]{min-height:0;width:20px;height:20px;margin:0 10px 0 0;vertical-align:middle}
+button{font-weight:600;cursor:pointer;margin-top:8px}button:disabled,select:disabled{opacity:.55}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--bg);padding:10px 16px calc(15px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+footer>*{max-width:648px;display:block;margin:auto}footer button{border-radius:24px;background:var(--accent);color:white;min-height:48px}
+#status{font-size:15px;text-align:center;padding:0 0 8px}#status:empty{display:none}#status.bad{color:var(--error)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pair label{min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+input:focus,select:focus,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.restore{margin:0 0 16px}.restore>button{margin:0;background:var(--panel);color:var(--accent);border:1.5px solid currentColor;min-height:48px;border-radius:14px}
+.restore>button:before{content:"↑";font-size:20px;line-height:1;margin-right:8px}.restore>div{margin-top:8px;padding:14px 16px;border-radius:14px;background:var(--panel)}
+.restore .pair button:last-child{background:#175cb9;color:#fff}.restore p{margin:0}.restore>button:disabled{display:none}
+[hidden]{display:none!important}
+</style></head>
+<body>
+<header><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><rect x="3" y="7" width="42" height="29" rx="7"/><path d="M17 42h14M21 16l9 5.5-9 5.5z" stroke-linejoin="round"/></svg><div><h1>JusTVH</h1><p id="subtitle">TVHeadend</p></div></header>
+<main id="root"></main>
+<footer><div role="status" id="status">…</div><button hidden id="send"></button></footer>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const ticket=location.hash.slice(1);
+// Keep the session secret in memory only. Re-scan on a page reload.
+if(ticket)try{history.replaceState(null,'',location.pathname)}catch(e){}
+let client=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+try{client=sessionStorage.getItem('client')||client;sessionStorage.setItem('client',client)}catch(e){}
+function put(parent,tag,text){const el=document.createElement(tag);if(text!=null)el.textContent=text;parent.append(el);return el}
+function statusText(text='',bad=false){by('status').textContent=text;by('status').className=bad?'bad':''}
+async function request(path,data=''){
+ const cancel=new AbortController(),timeout=setTimeout(()=>cancel.abort(),10000);
+ try{
+  const r=await fetch('/'+path,{method:'POST',credentials:'omit',cache:'no-store',signal:cancel.signal,
+   headers:{Authorization:'Bearer '+ticket,'X-Client':client,'Content-Type':'application/json'},body:data});
+  if(!r.ok)throw Error();return await r.text();
+ }finally{clearTimeout(timeout)}
+}
+function section(name,open=false){
+ const details=put(by('root'),'details');details.open=open;put(details,'summary',name);return put(details,'section');
+}
+function entry(parent,label,type,id){
+ const el=put(put(parent,'label',label),'input');el.id=id;el.type=type;el.autocomplete='off';el.autocapitalize='none';el.spellcheck=false;return el;
+}
+const encode=s=>new TextEncoder().encode(s),base64=data=>btoa(String.fromCharCode(...new Uint8Array(data)));
+function decode(s){return Uint8Array.from(atob(s),x=>x.charCodeAt(0))}
+async function fileKey(secret,salt){
+ const key=await crypto.subtle.importKey('raw',encode(secret),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+function start(model){
+ const L=model.labels,fields=model.fields,root=by('root'),send=by('send');
+ document.documentElement.lang=model.lang;by('subtitle').textContent=L.open;
+ statusText();send.hidden=false;send.textContent=L.send;
+ const restore=put(root,'div');restore.className='restore';
+ const files=section(L.backup),groups=model.groups.map((g,i)=>section(g,i===0));
+ if(model.zidooDevice&&!model.zidoo)put(groups[1],'strong','Zidoo Z9X · LibVLC / MediaCodec');
+ if(model.zidoo){put(groups[1],'strong','Zidoo Z9X');put(groups[1],'p',model.zidooHelp)}
+ const controls=new Map(),initial=Object.fromEntries(fields.map(f=>[f.key,f.value]));
+ let ports,pw,keep;
+ for(const f of fields){
+  let parent=groups[f.group],el;
+  if(f.key==='port'){ports=put(parent,'div');ports.className='pair'}
+  if(['port','htsp'].includes(f.key))parent=ports;
+  if(f.options||f.off||f.key==='dvrConfig'){
+   el=put(put(parent,'label',f.label),'select');el.id=f.key;
+   if(f.off){
+    el.add(new Option(f.off,'0'));
+    for(let n=f.step;n<=f.max;n+=f.step)el.add(new Option(n+' '+f.unit,String(n)));
+   }else if(f.options)f.options.forEach((v,i)=>{if(!model.zidooDevice||f.key!=='simpleRemote'||i!==1)el.add(new Option(v,String(i)))});
+   else{el.add(new Option(L.profileDefault,''));for(const [id,title] of Object.entries(model.configs))el.add(new Option(title,id))}
+  }else{
+   el=entry(parent,f.label+(f.unit?' ('+f.unit+')':''),f.len?'text':'number',f.key);
+   if(f.len)el.maxLength=f.len;
+   else{el.min=f.min;el.max=f.max;el.step=f.step;el.required=true}
+   if(['port','htsp','timeout'].includes(f.key)){el.inputMode='numeric';el.pattern='[0-9]+'}
+   if(['url','htsp','timeout'].includes(f.key))el.required=true;
+   if(f.key==='url')el.placeholder='http://192.168.1.10';
+   if(f.key==='profile'){
+    el.placeholder=L.profileDefault;const list=put(parent,'datalist');list.id='profiles';el.setAttribute('list',list.id);
+    for(const profile of model.profiles)put(list,'option').value=profile;
+   }
+  }
+  if(f.key==='user'){
+   pw=entry(parent,L.password,'password','pw');pw.maxLength=512;pw.autocomplete='new-password';
+   keep=entry(parent,'','checkbox','keep');keep.parentElement.append(L.keep);
+   keep.parentElement.hidden=!model.hasPassword;
+   keep.onchange=()=>{pw.disabled=keep.checked;if(keep.checked)pw.value=''};
+  }
+  if(f.key==='bootStart'&&!model.boot){el.disabled=true;put(parent,'p',L.bootHelp)}
+  if(model.zidooDevice&&f.group===1&&(model.zidoo||f.key==='engine'||f.key==='pictureMode')){el.disabled=true;el.parentElement.hidden=true}
+  if(f.key==='engine'&&model.playing)put(parent,'p',model.playing);
+  controls.set(f.key,el);
+ }
+ const same=()=>['user','url','port'].every(k=>by(k).value.trim()===initial[k]);
+ for(const k of ['user','url','port'])by(k).oninput=()=>{
+  keep.checked=false;keep.disabled=!same();pw.value='';keep.onchange();
+ };
+ function check(obj){
+  if(!obj||typeof obj!=='object'||Array.isArray(obj)||Object.keys(obj).length!==fields.length)throw Error();
+  for(const f of fields){
+   const v=obj[f.key];
+   if(f.len){
+    if(typeof v!=='string'||v.length>f.len||/[\u0000-\u001f\u007f]/.test(v))throw Error();
+    if(f.key==='dvrConfig'&&v&&!/^[a-f0-9]{32}$/i.test(v))throw Error();
+   }else if(!Number.isInteger(v)||v<f.min||v>f.max||(v-f.min)%f.step)throw Error();
+  }
+ }
+ function syncPlayer(){
+  if(model.miTv)by('reuseLive').parentElement.hidden=Number(by('engine').value)===1;
+ }
+ by('engine').addEventListener('change',syncPlayer);
+ function load(values,password){
+  if(!model.miTv&&values&&values.engine===2)values={...values,engine:initial.engine};
+  check(values);
+  if(values!==initial){
+   if(!values.url.trim()||values.url.includes('@')||!/^\d+$/.test(values.timeout)||+values.timeout<2||+values.timeout>45)throw Error();
+   for(const port of [values.htsp,values.port||'1'])if(!/^\d+$/.test(port)||+port<1||+port>65535)throw Error();
+  }
+  for(const f of fields){
+   const el=controls.get(f.key),v=values[f.key];
+   if(f.key==='dvrConfig'&&v&&![...el.options].some(o=>o.value===v))el.add(new Option(v,v));
+   el.value=model.zidooDevice&&f.key==='simpleRemote'&&v===1?2:f.key==='bootStart'&&!model.boot?0:v;
+  }
+  keep.disabled=!same();keep.checked=!!(same()&&model.hasPassword&&password===undefined);
+  syncPlayer();
+  pw.value=password||'';keep.onchange();
+ }
+ load(initial);
+ function values(){
+  const obj={};
+  for(const f of fields){
+   const el=controls.get(f.key);
+   if(!el.checkValidity()){el.closest('details').open=true;el.reportValidity();throw Error()}
+   obj[f.key]=f.len?el.value.trim():Number(el.value);
+  }
+  check(obj);
+  if(!obj.url||obj.url.includes('@')||Number(obj.timeout)<2||Number(obj.timeout)>45||Number(obj.htsp)<1||Number(obj.htsp)>65535||
+    (obj.port&&(Number(obj.port)<1||Number(obj.port)>65535)))throw Error();
+  return obj;
+ }
+ put(files,'p',L.help);
+ const normal=put(files,'button',L.download);
+ const secret=entry(files,L.protect,'password','secret'),repeat=entry(files,L.again,'password','repeat');
+ secret.autocomplete=repeat.autocomplete='new-password';secret.maxLength=repeat.maxLength=256;
+ const secure=put(files,'button',L.secure);
+ function save(data,suffix){
+  const link=put(files,'a');link.download='JusTVH-'+new Date().toISOString().slice(0,10)+suffix+'.json';
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+  link.click();setTimeout(()=>{URL.revokeObjectURL(link.href);link.remove()},30000);
+ }
+ normal.onclick=()=>{try{save({format:'JusTVH',version:1,settings:values()},'');statusText()}catch(e){statusText(L.invalid,true)}};
+ secure.onclick=async()=>{
+  if(keep.checked){statusText(L.need,true);return}
+  secure.disabled=true;
+  try{
+   if(secret.value.length<12||secret.value!==repeat.value)throw Error();
+   const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+   const obj={settings:values(),pw:pw.value};
+   const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await fileKey(secret.value,salt),encode(JSON.stringify(obj)));
+   save({format:'JusTVH-AES256-GCM',version:1,salt:base64(salt),iv:base64(iv),data:base64(data)},'-AES');
+   statusText();secret.value=repeat.value='';
+  }catch(e){statusText(L.invalid,true)}finally{secure.disabled=false}
+ };
+ // Detect format locally. Importing never submits a draft to the TV.
+ const upload=put(restore,'button',L.upload),picker=put(restore,'input');
+ upload.id='import-json';upload.type='button';
+ picker.type='file';picker.hidden=true;picker.accept='.json,application/json';
+ const unlock=put(restore,'div');unlock.hidden=true;
+ const filename=put(unlock,'p'),key=entry(unlock,L.protect,'password','restore-key');
+ key.maxLength=256;key.autocomplete='off';
+ const pair=put(unlock,'div');pair.className='pair';
+ const cancel=put(pair,'button',L.cancelImport),decrypt=put(pair,'button',L.unlockImport);
+ let pending=null;
+ function resetImport(){
+  pending=null;unlock.hidden=true;filename.textContent='';key.value='';
+  upload.disabled=false;send.disabled=false;cancel.disabled=false;decrypt.disabled=false;
+ }
+ function imported(settings,password){
+  // Backups predating the two timers retain the TV's current values for both.
+  if(settings&&typeof settings==='object'&&!Array.isArray(settings)&&
+     !('menuSec' in settings)&&!('epgSec' in settings)){
+   settings={...settings,menuSec:initial.menuSec,epgSec:initial.epgSec};
+  }
+  load(settings,password);
+  resetImport();secret.value=repeat.value='';files.parentElement.open=false;
+  groups[0].parentElement.open=true;window.scrollTo(0,0);statusText(L.loaded);
+ }
+ cancel.onclick=()=>{resetImport();statusText();upload.focus()};
+ decrypt.onclick=async()=>{
+  if(!pending||decrypt.disabled)return;
+  decrypt.disabled=cancel.disabled=true;
+  try{
+   if(key.value.length<12)throw Error();
+   const {salt,iv,cipher}=pending;
+   const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv},await fileKey(key.value,salt),cipher);
+   const data=JSON.parse(new TextDecoder().decode(raw));
+   if(typeof data.pw!=='string'||data.pw.length>512||/[\u0000-\u001f\u007f]/.test(data.pw))throw Error();
+   imported(data.settings,data.pw);
+  }catch(e){statusText(L.invalid,true);key.select()}finally{decrypt.disabled=cancel.disabled=false}
+ };
+ key.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();decrypt.click()}};
+ upload.onclick=()=>picker.click();
+ picker.onchange=async()=>{
+  const file=picker.files[0];picker.value='';if(!file)return;
+  upload.disabled=true;send.disabled=true;statusText();
+  try{
+   if(file.size>65536)throw Error();
+   const obj=JSON.parse((await file.text()).replace(/^\uFEFF/,''));
+   if(obj.version!==1)throw Error();
+   if(obj.format==='JusTVH'){imported(obj.settings);return}
+   if(obj.format!=='JusTVH-AES256-GCM')throw Error();
+   const salt=decode(obj.salt),iv=decode(obj.iv),cipher=decode(obj.data);
+   if(salt.length!==16||iv.length!==12||cipher.length<16)throw Error();
+   pending={salt,iv,cipher};filename.textContent=file.name;unlock.hidden=false;key.focus();
+  }catch(e){resetImport();statusText(L.invalid,true)}
+ };
+ send.onclick=async()=>{
+  let body;
+  try{body=JSON.stringify({...values(),pw:keep.checked?'':pw.value,keep:keep.checked})}
+  catch(e){statusText(L.invalid,true);return}
+  send.disabled=true;statusText('…');
+  let submitted=false;
+  try{
+   const result=await request('apply',body);
+   if(result==='invalid'){statusText(L.invalid,true);send.disabled=false;return}
+   if(result!=='review'&&result!=='busy')throw Error();
+   submitted=true;statusText(L.sent);
+   root.inert=true;
+   while(true){
+    await new Promise(resolve=>setTimeout(resolve,1500));
+    if(await request('status')==='ready'){root.inert=false;statusText(L.retry,true);send.disabled=false;return}
+   }
+  }catch(e){root.replaceChildren();send.hidden=true;statusText(submitted?L.finish:L.closed)}
+ };
+}
+window.addEventListener('pagehide',()=>{
+ for(const field of document.querySelectorAll('input[type=password]'))field.value='';
+ by('root').replaceChildren();by('send').hidden=true;statusText('JusTVH · QR ↻');
+});
+request('read').then(JSON.parse).then(start).catch(()=>statusText('JusTVH · QR ↻',true));
+</script></body></html>

@@ -1,0 +1,507 @@
+<resources>
+    <string name="ui_restart_unavailable_0" formatted="false">"Просмотр с начала недоступен."</string>
+    <string name="ui_more_digits_1" formatted="false">"Ещё цифры …"</string>
+    <string name="ui_no_matching_number_2" formatted="false">"Нет подходящего номера"</string>
+    <string name="ui_channel_3" formatted="false">"Канал "</string>
+    <string name="ui_is_not_assigned_4" formatted="false">" не назначен."</string>
+    <string name="ui_min_5" formatted="false">" мин"</string>
+    <string name="ui_no_programme_information_6" formatted="false">"Нет информации о передаче"</string>
+    <string name="ui_recording_7" formatted="false">"  Идёт запись"</string>
+    <string name="ui_scheduled_8" formatted="false">"  Запланировано"</string>
+    <string name="ui_no_description_available_11" formatted="false">"Нет описания."</string>
+    <string name="ui_no_further_programme_available_12" formatted="false">"Других передач нет."</string>
+    <string name="ui_programme_start_no_longer_available_13" formatted="false">"Начало передачи больше недоступно."</string>
+    <string name="ui_loading_14" formatted="false">"Загрузка · "</string>
+    <string name="ui_online_stream_unavailable_15" formatted="false">"Онлайн-трансляция недоступна"</string>
+    <string name="ui_previous_programme_16" formatted="false">"Предыдущая передача"</string>
+    <string name="ui_close_17" formatted="false">"Закрыть"</string>
+    <string name="ui_start_over_18" formatted="false">"Смотреть с начала"</string>
+    <string name="ui_next_programme_19" formatted="false">"Следующая передача"</string>
+    <string name="ui_loading_guide_20" formatted="false">"Загрузка телепрограммы …"</string>
+    <string name="ui_starts_on_21" formatted="false">"Начало "</string>
+    <string name="ui_at_22" formatted="false">" в "</string>
+    <string name="ui__23" formatted="false">""</string>
+    <string name="ui_programme_information_unavailable_24" formatted="false">"Сведения о передаче недоступны"</string>
+    <string name="ui_up_next_25" formatted="false">"Далее"</string>
+    <string name="ui_no_further_information_27" formatted="false">"Нет дополнительных сведений"</string>
+    <string name="ui_tune_in_28" formatted="false">"Переключить"</string>
+    <string name="ui_channels_29" formatted="false">" кан."</string>
+    <string name="ui_select_bouquet_30" formatted="false">"Выбрать группу"</string>
+    <string name="ui_back_31" formatted="false">"Назад"</string>
+    <string name="ui_remaining_32" formatted="false">"Осталось "</string>
+    <string name="ui_epg_unavailable_check_web_access_per_33" formatted="false">"Телепрограмма недоступна. Проверьте права веб-доступа."</string>
+    <string name="ui_recording_started_34" formatted="false">"Запись началась"</string>
+    <string name="ui_recording_finished_35" formatted="false">"Запись завершена"</string>
+    <string name="ui_now_37" formatted="false">"Сейчас"</string>
+    <string name="ui_prime_time_20_15_38" formatted="false">"Вечер · 20:15"</string>
+    <string name="ui_search_guide_39" formatted="false">"Поиск по программе"</string>
+    <string name="ui_guide_timeline_40" formatted="false">"Шкала времени ·   "</string>
+    <string name="ui_loading_data_from_tvheadend_41" formatted="false">"Загрузка данных TVHeadend …"</string>
+    <string name="ui_guide_42" formatted="false">"   · Программа"</string>
+    <string name="ui_previous_channel_43" formatted="false">"Предыдущий канал"</string>
+    <string name="ui_details_recording_44" formatted="false">"Сведения и запись"</string>
+    <string name="ui_next_channel_45" formatted="false">"Следующий канал"</string>
+    <string name="ui_no_entries_46" formatted="false">"Нет записей"</string>
+    <string name="ui_loading_recordings_47" formatted="false">"Загрузка записей …"</string>
+    <string name="ui_up_48" formatted="false">"Вверх"</string>
+    <string name="ui_down_49" formatted="false">"Вниз"</string>
+    <string name="ui_back_to_list_50" formatted="false">"К списку"</string>
+    <string name="ui_playback_details_51" formatted="false">"Просмотр и сведения"</string>
+    <string name="ui_schedule_details_52" formatted="false">"Планирование и сведения"</string>
+    <string name="ui_scroll_text_53" formatted="false">"Прокрутить текст"</string>
+    <string name="ui_play_54" formatted="false">"Смотреть"</string>
+    <string name="ui_recording_55" formatted="false">" запись"</string>
+    <string name="ui_recordings_56" formatted="false">" зап."</string>
+    <string name="ui_resume_at_58" formatted="false">"Продолжить с "</string>
+    <string name="ui_completed_59" formatted="false">"Завершено"</string>
+    <string name="ui_start_padding_60" formatted="false">"До начала "</string>
+    <string name="ui_recorded_on_64" formatted="false">"Дата записи "</string>
+    <string name="ui_select_65" formatted="false">"Выбрать"</string>
+    <string name="ui_resume_at_66" formatted="false">"▶   Продолжить с "</string>
+    <string name="ui_play_67" formatted="false">"▶   Смотреть"</string>
+    <string name="ui_start_over_68" formatted="false">"Удалить позицию просмотра"</string>
+    <string name="ui_clear_position_69" formatted="false">"Сбросить позицию"</string>
+    <string name="ui_guide_timeline_70" formatted="false">"Шкала времени"</string>
+    <string name="ui_hours_71" formatted="false">" ч"</string>
+    <string name="ui_all_genres_72" formatted="false">"Все жанры"</string>
+    <string name="ui_film_drama_73" formatted="false">"Кино и сериалы"</string>
+    <string name="ui_news_74" formatted="false">"Новости"</string>
+    <string name="ui_sports_75" formatted="false">"Спорт"</string>
+    <string name="ui_children_76" formatted="false">"Детям"</string>
+    <string name="ui_music_77" formatted="false">"Музыка"</string>
+    <string name="ui_arts_78" formatted="false">"Искусство"</string>
+    <string name="ui_society_79" formatted="false">"Общество"</string>
+    <string name="ui_education_80" formatted="false">"Образование"</string>
+    <string name="ui_leisure_81" formatted="false">"Досуг"</string>
+    <string name="ui_all_channels_title_and_description_82" formatted="false">"Все каналы · Название и описание"</string>
+    <string name="ui_search_term_83" formatted="false">"Поисковый запрос"</string>
+    <string name="ui_enter_a_search_term_or_select_a_genr_84" formatted="false">"Введите запрос или выберите жанр."</string>
+    <string name="ui_search_85" formatted="false">"Найти"</string>
+    <string name="ui_reset_86" formatted="false">"Сбросить"</string>
+    <string name="ui_no_results_edit_search_87" formatted="false">"Ничего не найдено · Изменить запрос"</string>
+    <string name="ui_previous_page_88" formatted="false">"Предыдущая страница"</string>
+    <string name="ui_more_results_89" formatted="false">"Ещё результаты"</string>
+    <string name="ui_remove_reminder_90" formatted="false">"Удалить напоминание"</string>
+    <string name="ui_remind_me_one_minute_before_91" formatted="false">"Напомнить за минуту"</string>
+    <string name="ui_record_series_92" formatted="false">"Записывать серию передач"</string>
+    <string name="ui_all_programmes_with_this_exact_title_93" formatted="false">"Все передачи с этим точным названием на данном канале, включая повторы. Расписанием управляет TVHeadend."</string>
+    <string name="ui_cancel_94" formatted="false">"Отмена"</string>
+    <string name="ui_create_series_rule_95" formatted="false">"Создать правило записи серии"</string>
+    <string name="ui_series_rules_96" formatted="false">"Правила записи серий"</string>
+    <string name="ui_on_97" formatted="false">"Вкл."</string>
+    <string name="ui_off_98" formatted="false">"Выкл."</string>
+    <string name="ui_no_justvh_series_rules_99" formatted="false">"Нет правил записи серий JusTVH."</string>
+    <string name="ui_active_100" formatted="false">"Активно"</string>
+    <string name="ui_inactive_101" formatted="false">"Неактивно"</string>
+    <string name="ui_pause_rule_102" formatted="false">"Приостановить правило"</string>
+    <string name="ui_enable_rule_103" formatted="false">"Включить правило"</string>
+    <string name="ui_delete_rule_104" formatted="false">"Удалить правило"</string>
+    <string name="ui_this_also_removes_all_pending_timers_105" formatted="false">"Все будущие таймеры этого правила тоже будут удалены."</string>
+    <string name="ui_tvheadend_will_recalculate_the_sched_106" formatted="false">"TVHeadend обновит расписание."</string>
+    <string name="ui_checking_series_rule_107" formatted="false">"Проверка правила записи …"</string>
+    <string name="ui_change_confirmed_108" formatted="false">"Изменение подтверждено"</string>
+    <string name="ui_change_not_confirmed_109" formatted="false">"Изменение не подтверждено"</string>
+    <string name="ui_check_series_rules_110" formatted="false">"Проверить правила записи серий"</string>
+    <string name="ui_could_not_save_111" formatted="false">"Не удалось сохранить."</string>
+    <string name="ui_no_previous_channel_112" formatted="false">"Нет предыдущего канала."</string>
+    <string name="ui_recent_channels_113" formatted="false">"Недавние каналы"</string>
+    <string name="ui_programme_already_started_114" formatted="false">"Передача уже началась."</string>
+    <string name="ui_timer_list_full_115" formatted="false">"Список таймеров заполнен."</string>
+    <string name="ui_time_conflict_remove_the_existing_ti_116" formatted="false">"Конфликт времени. Сначала удалите существующий таймер."</string>
+    <string name="ui_switch_timer_117" formatted="false">"Таймер переключения"</string>
+    <string name="ui_reminder_118" formatted="false">"Напоминание"</string>
+    <string name="ui_channel_change_skipped_119" formatted="false">"Переключение канала пропущено."</string>
+    <string name="ui_timers_reminders_120" formatted="false">"Переключения и напоминания"</string>
+    <string name="ui_only_while_the_app_is_open_fixed_sta_121" formatted="false">"Только при открытом приложении. Время начала фиксировано."</string>
+    <string name="ui_delete_122" formatted="false">"Удалить"</string>
+    <string name="ui_no_timers_or_reminders_123" formatted="false">"Таймеров и напоминаний нет."</string>
+    <string name="ui_no_programme_available_124" formatted="false">"Нет доступных передач."</string>
+    <string name="ui_recording_in_progress_125" formatted="false">"●  Идёт запись"</string>
+    <string name="ui_cancel_recording_126" formatted="false">"Отменить запись"</string>
+    <string name="ui_edit_schedule_127" formatted="false">"Изменить запись"</string>
+    <string name="ui_record_now_128" formatted="false">"Записать сейчас"</string>
+    <string name="ui_schedule_recording_129" formatted="false">"Запланировать запись"</string>
+    <string name="ui_remove_switch_timer_130" formatted="false">"Удалить таймер переключения"</string>
+    <string name="ui_more_131" formatted="false">"Ещё …"</string>
+    <string name="ui_watch_live_132" formatted="false">"В прямой эфир"</string>
+    <string name="ui_very_high_133" formatted="false">"Очень высокий"</string>
+    <string name="ui_high_134" formatted="false">"Высокий"</string>
+    <string name="ui_low_135" formatted="false">"Низкий"</string>
+    <string name="ui_very_low_136" formatted="false">"Очень низкий"</string>
+    <string name="ui_not_set_137" formatted="false">"Не задан"</string>
+    <string name="ui_server_default_138" formatted="false">"По умолчанию на сервере"</string>
+    <string name="ui_current_profile_139" formatted="false">"Текущий профиль"</string>
+    <string name="ui_0_min_uses_the_server_default_140" formatted="false">"0 мин — настройки сервера"</string>
+    <string name="ui_start_padding_141" formatted="false">"До начала"</string>
+    <string name="ui_end_padding_142" formatted="false">"После окончания"</string>
+    <string name="ui_priority_143" formatted="false">"Приоритет"</string>
+    <string name="ui_recording_profile_144" formatted="false">"Профиль записи"</string>
+    <string name="ui_schedule_recording_145" formatted="false">"Запланировать запись …"</string>
+    <string name="ui_apply_changes_146" formatted="false">"Применить изменения …"</string>
+    <string name="ui_cancel_this_recording_147" formatted="false">"Отменить эту запись"</string>
+    <string name="ui_only_this_timer_will_be_removed_any__148" formatted="false">"Будет удалён только этот таймер. Связанное правило сохранится."</string>
+    <string name="ui_min_end_padding_149" formatted="false">" мин · После окончания "</string>
+    <string name="ui_min_150" formatted="false">" мин ·   "</string>
+    <string name="ui_on_tvheadend_151" formatted="false">" на TVHeadend"</string>
+    <string name="ui_checking_timer_152" formatted="false">"Проверка таймера …"</string>
+    <string name="ui_check_scheduled_recordings_153" formatted="false">"Проверить запланированные записи"</string>
+    <string name="ui_could_not_read_saved_data_it_will_be_154" formatted="false">"Не удалось прочитать данные. Они сохранятся до следующей записи настроек."</string>
+    <string name="ui_scan_with_your_phone_press_back_to_c_155" formatted="false">"Отсканируйте код телефоном. Для выхода нажмите «Назад»."</string>
+    <string name="ui_justvh_access_token_156" formatted="false">"JusTVH · Токен доступа"</string>
+    <string name="ui_token_copied_157" formatted="false">"Токен скопирован"</string>
+    <string name="ui_generate_a_new_token_158" formatted="false">"Создать новый токен?"</string>
+    <string name="ui_the_old_token_will_stop_working_upda_159" formatted="false">"Старый токен перестанет действовать. Обновите Node-RED."</string>
+    <string name="ui_generate_new_token_160" formatted="false">"Создать новый токен"</string>
+    <string name="ui_previous_161" formatted="false">"Назад"</string>
+    <string name="ui_next_162" formatted="false">"Далее"</string>
+    <string name="ui_test_output_163" formatted="false">"Проверить вывод"</string>
+    <string name="ui_select_edit_164" formatted="false">"Выбрать / изменить"</string>
+    <string name="ui_server_sign_in_165" formatted="false">"Сервер и вход"</string>
+    <string name="ui_justvh_0_4_2_use_http_only_on_a_trus_166" formatted="false">"Используйте HTTP только в доверенной домашней сети"</string>
+    <string name="ui_server_url_host_or_ip_optional_port__167" formatted="false">"URL сервера · Хост или IP, при необходимости порт и путь"</string>
+    <string name="ui_web_port_port_in_url_takes_precedenc_168" formatted="false">"Веб-порт · Приоритет у порта в URL"</string>
+    <string name="ui_htsp_port_connectivity_test_169" formatted="false">"Порт HTSP · Проверка соединения"</string>
+    <string name="ui_username_170" formatted="false">"Имя пользователя"</string>
+    <string name="ui_password_171" formatted="false">"Пароль"</string>
+    <string name="ui_connection_name_172" formatted="false">"Имя подключения"</string>
+    <string name="ui_living_room_173" formatted="false">"Гостиная"</string>
+    <string name="ui_connection_timeout_in_seconds_2_to_4_174" formatted="false">"Время ожидания (2–45 с)"</string>
+    <string name="ui_test_connection_175" formatted="false">"Проверить подключение  ›"</string>
+    <string name="ui_check_url_timeout_and_both_ports_176" formatted="false">"Проверьте URL, время ожидания и оба порта."</string>
+    <string name="ui_forget_connection_on_this_device_177" formatted="false">"Удалить подключение на этом устройстве …"</string>
+    <string name="ui_forget_connection_178" formatted="false">"Удалить подключение?"</string>
+    <string name="ui_this_removes_only_locally_stored_set_179" formatted="false">"Будут удалены только локальные настройки."</string>
+    <string name="ui_remove_local_connection_180" formatted="false">"Удалить локальное подключение"</string>
+    <string name="ui_tls_connection_failed_check_certific_181" formatted="false">"Ошибка TLS. Проверьте сертификат и имя хоста."</string>
+    <string name="ui_host_not_found_try_the_ip_address_182" formatted="false">"Хост не найден. Попробуйте IP-адрес."</string>
+    <string name="ui_connection_interrupted_183" formatted="false">"Соединение прервано."</string>
+    <string name="ui_server_request_timed_out_184" formatted="false">"Время ожидания ответа сервера истекло."</string>
+    <string name="ui_check_server_or_response_185" formatted="false">"Проверьте сервер или ответ ("</string>
+    <string name="ui_checking_sign_in_and_channel_list_186" formatted="false">"Проверка входа и списка каналов …"</string>
+    <string name="ui_back_to_settings_187" formatted="false">"Назад к настройкам"</string>
+    <string name="ui_connection_streaming_188" formatted="false">"Подключение и трансляция"</string>
+    <string name="ui_channels_189" formatted="false">" кан. ·   "</string>
+    <string name="ui_streaming_profile_190" formatted="false">"Профиль потока ·    "</string>
+    <string name="ui_live_tv_uses_the_web_port_191" formatted="false">"Прямой эфир использует веб-порт."</string>
+    <string name="ui_save_and_start_live_tv_192" formatted="false">"Сохранить и включить эфир"</string>
+    <string name="ui_connection_193" formatted="false">"Подключение"</string>
+    <string name="ui_saving_settings_194" formatted="false">"Сохранение настроек …"</string>
+    <string name="ui_could_not_apply_profile_195" formatted="false">"Не удалось применить профиль."</string>
+    <string name="ui_could_not_save_encrypted_connection__196" formatted="false">"Не удалось сохранить зашифрованные данные подключения."</string>
+    <string name="ui_could_not_save_profile_197" formatted="false">"Не удалось сохранить профиль."</string>
+    <string name="ui_edit_credentials_198" formatted="false">"Изменить данные входа"</string>
+    <string name="ui_sleep_timer_enabled_199" formatted="false">"Таймер сна включён"</string>
+    <string name="ui_sleep_timer_disabled_200" formatted="false">"Таймер сна выключен"</string>
+    <string name="ui_sleep_timer_201" formatted="false">"Таймер сна"</string>
+    <string name="ui_stop_playback_automatically_202" formatted="false">"Автоматически остановить просмотр"</string>
+    <string name="ui_30_minutes_203" formatted="false">"30 минут"</string>
+    <string name="ui_at_programme_end_204" formatted="false">"В конце передачи · "</string>
+    <string name="ui_minutes_205" formatted="false">" мин"</string>
+    <string name="ui_disabled_206" formatted="false">"Выключен"</string>
+    <string name="ui_loading_channel_207" formatted="false">"Загрузка канала …"</string>
+    <string name="ui_loading_stream_via_media3_208" formatted="false">"Загрузка потока через Media3 …"</string>
+    <string name="ui_loading_new_streaming_ticket_209" formatted="false">"Запрос нового билета доступа к потоку …"</string>
+    <string name="ui_channel_210" formatted="false">"канал …"</string>
+    <string name="ui_recording_211" formatted="false">"запись …"</string>
+    <string name="ui_no_picture_after_25_seconds_212" formatted="false">"Нет изображения через 25 секунд."</string>
+    <string name="ui_after_213" formatted="false">" через "</string>
+    <string name="ui_online_stream_unavailable_returning__214" formatted="false">"Трансляция недоступна. Возврат в прямой эфир."</string>
+    <string name="ui_retrying_stream_215" formatted="false">"Повторное подключение …"</string>
+    <string name="ui_playback_failed_218" formatted="false">"Ошибка воспроизведения"</string>
+    <string name="ui_retries_219" formatted="false">" повт."</string>
+    <string name="ui_try_again_220" formatted="false">"Повторить"</string>
+    <string name="ui_change_video_output_221" formatted="false">"Изменить видеовыход"</string>
+    <string name="ui_test_with_222" formatted="false">"Проверить с "</string>
+    <string name="ui__223" formatted="false">""</string>
+    <string name="ui_channel_list_224" formatted="false">"Список каналов"</string>
+    <string name="ui_recordings_225" formatted="false">"Записи"</string>
+    <string name="ui_stream_ended_226" formatted="false">"Поток завершён"</string>
+    <string name="ui_ticket_rejected_trying_media3_for_th_227" formatted="false">"Билет отклонён. Попытка просмотра через Media3."</string>
+    <string name="ui_time_window_expired_228" formatted="false">"Время истекло"</string>
+    <string name="ui_first_frame_229" formatted="false">"Первый кадр"</string>
+    <string name="ui_check_stream_access_230" formatted="false">" · Проверьте доступ к потоку"</string>
+    <string name="ui_video_output_active_231" formatted="false">"Видеовыход активен"</string>
+    <string name="ui_libvlc_stream_unavailable_check_chan_232" formatted="false">"LibVLC · Поток недоступен. Проверьте канал, профиль и права."</string>
+    <string name="ui_time_shifted_233" formatted="false">" · со сдвигом"</string>
+    <string name="ui_paused_234" formatted="false">"Пауза"</string>
+    <string name="ui_duration_from_epg_235" formatted="false">"Длительность по программе"</string>
+    <string name="ui_page_up_236" formatted="false">"Страница вверх"</string>
+    <string name="ui_page_down_237" formatted="false">"Страница вниз"</string>
+    <string name="ui_continue_238" formatted="false">"Продолжить"</string>
+    <string name="ui_execute_239" formatted="false">"Выполнить"</string>
+    <string name="ui_exit_controls_240" formatted="false">"Скрыть управление"</string>
+    <string name="ui_controls_241" formatted="false">"Управление"</string>
+    <string name="ui_rewind_242" formatted="false">"Назад"</string>
+    <string name="ui_fast_forward_243" formatted="false">"Вперёд"</string>
+    <string name="ui_compare_video_output_244" formatted="false">"Сравнить видеовыходы"</string>
+    <string name="ui_for_colour_problems_compare_android__245" formatted="false">"При проблемах с цветом сначала сравните прямой вывод Android и аппаратный OpenGL ES. Программный режим сильнее нагружает процессор."</string>
+    <string name="ui_live_tv_246" formatted="false">"Прямой эфир"</string>
+    <string name="ui_guide_247" formatted="false">"Программа"</string>
+    <string name="ui_settings_248" formatted="false">"Настройки"</string>
+    <string name="ui_open_249" formatted="false">"Открыть"</string>
+    <string name="ui_now_and_next_250" formatted="false">"Телепрограмма (EPG)"</string>
+    <string name="ui_channel_schedule_251" formatted="false">"Программа канала"</string>
+    <string name="ui_playback_252" formatted="false">"Воспроизведение"</string>
+    <string name="ui_interface_253" formatted="false">"Интерфейс"</string>
+    <string name="ui_channels_bouquets_254" formatted="false">"Каналы и группы"</string>
+    <string name="ui_guide_catch_up_255" formatted="false">"Программа и архив"</string>
+    <string name="ui_recording_schedule_256" formatted="false">"Параметры записи"</string>
+    <string name="ui_remote_control_257" formatted="false">"Пульт"</string>
+    <string name="ui_about_justvh_258" formatted="false">"О JusTVH"</string>
+    <string name="ui_justvh_settings_259" formatted="false">"JusTVH   Настройки"</string>
+    <string name="ui_output_changes_apply_to_the_next_str_260" formatted="false">"Изменения вывода вступят в силу при запуске следующего потока"</string>
+    <string name="ui_start_over_in_live_tv_261" formatted="false">"С начала в прямом эфире"</string>
+    <string name="ui_no_bouquet_available_all_channels_re_262" formatted="false">"Нет групп. Все каналы остаются видимыми."</string>
+    <string name="ui_later_263" formatted="false">" позже"</string>
+    <string name="ui_earlier_264" formatted="false">" раньше"</string>
+    <string name="ui_server_and_sign_in_265" formatted="false">"Сервер и вход ·   "</string>
+    <string name="ui_streaming_profile_266" formatted="false">"Профиль потока ·   "</string>
+    <string name="ui_compare_video_output_media3_libvlc_267" formatted="false">"Сравнить видеовыходы"</string>
+    <string name="ui_libvlc_video_output_268" formatted="false">"LibVLC · Видеовыход"</string>
+    <string name="ui_libvlc_network_buffer_269" formatted="false">"LibVLC · Сетевой буфер"</string>
+    <string name="ui_libvlc_audio_output_270" formatted="false">"LibVLC · Аудиовыход"</string>
+    <string name="ui_automatic_271" formatted="false">"Автоматически"</string>
+    <string name="ui_libvlc_audio_video_sync_272" formatted="false">"LibVLC · Задержка звука"</string>
+    <string name="ui_audio_language_273" formatted="false">"Язык аудио"</string>
+    <string name="ui_subtitle_language_274" formatted="false">"Язык субтитров"</string>
+    <string name="ui_subtitles_275" formatted="false">"Субтитры"</string>
+    <string name="ui_show_start_time_and_player_276" formatted="false">"Время переключения и плеер"</string>
+    <string name="ui_restart_with_these_settings_277" formatted="false">"Перезапустить с этими настройками"</string>
+    <string name="ui_language_278" formatted="false">"Язык"</string>
+    <string name="ui_colour_scheme_279" formatted="false">"Оформление"</string>
+    <string name="ui_dark_280" formatted="false">"Тёмное"</string>
+    <string name="ui_light_281" formatted="false">"Светлое"</string>
+    <string name="ui_interface_transparency_282" formatted="false">"Прозрачность интерфейса"</string>
+    <string name="ui_animations_283" formatted="false">"Анимация"</string>
+    <string name="ui_automatic_scrolling_284" formatted="false">"Автопрокрутка длинного текста"</string>
+    <string name="ui_start_scrolling_after_285" formatted="false">"Прокрутка через"</string>
+    <string name="ui_sec_286" formatted="false">" с"</string>
+    <string name="ui_scroll_speed_287" formatted="false">"Скорость прокрутки"</string>
+    <string name="ui_slow_288" formatted="false">"Низкая"</string>
+    <string name="ui_medium_289" formatted="false">"Средняя"</string>
+    <string name="ui_fast_290" formatted="false">"Высокая"</string>
+    <string name="ui_info_bar_291" formatted="false">"Скрывать инфопанель через"</string>
+    <string name="ui_fade_duration_292" formatted="false">"Длительность затухания"</string>
+    <string name="hide_menu_after" formatted="false">"Скрывать меню через"</string>
+    <string name="hide_epg_after" formatted="false">"Скрывать телегид через"</string>
+    <string name="ui_hide_channel_list_after_293" formatted="false">"Скрывать список каналов через"</string>
+    <string name="ui_channel_logos_294" formatted="false">"Логотипы каналов"</string>
+    <string name="ui_short_name_295" formatted="false">"Инициалы"</string>
+    <string name="ui_logo_background_296" formatted="false">"Фон логотипа"</string>
+    <string name="ui_clear_logo_cache_297" formatted="false">"Очистить кеш логотипов"</string>
+    <string name="ui_logo_cache_cleared_298" formatted="false">"Кеш логотипов очищен"</string>
+    <string name="all_channels" formatted="false">"Все каналы"</string>
+    <string name="ui_side_panel_like_tvos_300" formatted="false">"Справа"</string>
+    <string name="ui_visible_channels_301" formatted="false">"Каналов на странице"</string>
+    <string name="ui_show_channel_count_in_bouquet_302" formatted="false">"Показывать число каналов"</string>
+    <string name="ui_channel_numbers_303" formatted="false">"Номера каналов"</string>
+    <string name="ui_at_end_of_bouquet_304" formatted="false">"В конце группы"</string>
+    <string name="ui_stay_in_bouquet_305" formatted="false">"Остаться в группе"</string>
+    <string name="ui_switch_bouquet_306" formatted="false">"Сменить группу"</string>
+    <string name="ui_digit_entry_timeout_307" formatted="false">"Ожидание следующих цифр"</string>
+    <string name="ui_the_full_list_stays_available_withou_308" formatted="false">"В TVHeadend нет групп. Доступен полный список каналов."</string>
+    <string name="ui_tvh_links_only_309" formatted="false">"Только ссылки TVHeadend"</string>
+    <string name="ui_tvh_catch_up_310" formatted="false">"TVH + архив"</string>
+    <string name="ui_individual_videos_only_311" formatted="false">"Только отдельные видео"</string>
+    <string name="ui_the_configured_playback_action_resta_312" formatted="false">"Нажмите кнопку воспроизведения для просмотра с начала. В конце описания нажмите ↓ и OK."</string>
+    <string name="ui_late_matches_appear_at_the_top_left__313" formatted="false">"Поздние результаты видны слева вверху четыре секунды."</string>
+    <string name="ui_search_sends_channel_title_and_any_e_314" formatted="false">"Поиск передаёт в MediathekViewWeb канал, название передачи и название эпизода, если оно есть. В режиме «TVH + архив» возможен просмотр эфира со сдвигом."</string>
+    <string name="ui_refresh_guide_315" formatted="false">"Обновлять программу каждые"</string>
+    <string name="ui_days_316" formatted="false">" дн."</string>
+    <string name="ui_with_play_button_317" formatted="false">"Пуск/пауза"</string>
+    <string name="ui_no_play_button_red_318" formatted="false">"Красная кнопка"</string>
+    <string name="ui_no_play_button_hold_right_319" formatted="false">"Удерживать →"</string>
+    <string name="ui_last_channel_key_0_320" formatted="false">"Предыдущий канал по 0"</string>
+    <string name="ui_last_channel_alternative_key_321" formatted="false">"Предыдущий канал без цифр"</string>
+    <string name="ui_hold_down_322" formatted="false">"Удерживать ↓"</string>
+    <string name="ui_press_up_or_down_to_change_channels__323" formatted="false">"Меняйте каналы кнопками ↑ и ↓. Если функция включена, удерживайте ↓ полсекунды для возврата на предыдущий канал."</string>
+    <string name="ui_press_red_or_hold_right_for_playback_324" formatted="false">"Кнопка воспроизведения запускает доступную передачу с начала или приостанавливает запись при просмотре. В эфире нажмите → для телепрограммы."</string>
+    <string name="ui_smart_home_events_325" formatted="false">"Уведомления умного дома"</string>
+    <string name="ui_maximum_display_time_326" formatted="false">"Макс. время показа"</string>
+    <string name="ui_display_327" formatted="false">"Содержимое уведомления"</string>
+    <string name="ui_automatic_live_photo_text_328" formatted="false">"Видео, фото или текст"</string>
+    <string name="ui_text_only_329" formatted="false">"Только текст"</string>
+    <string name="ui_photo_text_330" formatted="false">"Фото или текст"</string>
+    <string name="ui_top_right_331" formatted="false">"Справа вверху"</string>
+    <string name="ui_top_left_332" formatted="false">"Слева вверху"</string>
+    <string name="ui_bottom_right_333" formatted="false">"Справа внизу"</string>
+    <string name="ui_bottom_left_334" formatted="false">"Слева внизу"</string>
+    <string name="ui_window_width_335" formatted="false">"Ширина окна"</string>
+    <string name="ui_camera_aspect_ratio_336" formatted="false">"Формат кадра камеры"</string>
+    <string name="ui_camera_audio_337" formatted="false">"Звук камеры"</string>
+    <string name="ui_http_post_event_port_8765_trusted_la_338" formatted="false">"HTTP POST /event · Порт 8765 · Только в доверенной локальной сети"</string>
+    <string name="ui_access_token_339" formatted="false">"Токен доступа · "</string>
+    <string name="ui_characters_340" formatted="false">" симв."</string>
+    <string name="ui_show_qr_code_341" formatted="false">"Показать QR-код"</string>
+    <string name="ui_copy_token_342" formatted="false">"Скопировать токен"</string>
+    <string name="ui_generate_new_token_343" formatted="false">"Создать новый токен"</string>
+    <string name="ui_credits_and_project_information_344" formatted="false">"О проекте и авторах"</string>
+    <string name="ui_open_source_licences_345" formatted="false">"Лицензии открытого ПО"</string>
+    <string name="ui_tvheadend_client_for_android_tv_and__346" formatted="false">"Клиент TVHeadend для Android TV и Google TV"</string>
+    <string name="ui_licence_inventory_unavailable_this_a_347" formatted="false">"Список лицензий недоступен. Этот APK не одобрен для публичного распространения."</string>
+    <string name="programme_caption">"%1$s  ·  %2$s"</string>
+    <string name="about_project" formatted="false">"Клиент TVHeadend для Android TV и Google TV.\n\nДизайн, разработка и тестирование — проект JusTVH.\n\nСпасибо проекту TVHeadend, командам VideoLAN и AndroidX, разработчикам открытого ПО и участникам тестирования.\n\nJusTVH не является официальным продуктом этих проектов.\n\nВерсия для тестирования. Полная проверка лицензий и происхождения кода ещё не завершена."</string>
+    <string name="ui_start_over_is_only_available_for_the_349" formatted="false">"С начала можно смотреть только текущую передачу."</string>
+    <string name="ui_enable_in_settings_guide_catch_up_350" formatted="false">"Включите в разделе «Настройки → Программа и архив»."</string>
+    <string name="ui_still_checking_availability_351" formatted="false">"Идёт проверка доступности."</string>
+    <string name="ui_start_over_is_unavailable_for_this_p_352" formatted="false">"Для этой передачи просмотр с начала недоступен."</string>
+    <string name="ui_check_credentials_and_permissions_353" formatted="false">" · Проверьте данные входа и права"</string>
+    <string name="ui_check_server_path_354" formatted="false">" · Проверьте путь к серверу"</string>
+    <string name="ui_tvheadend_response_too_large_narrow__355" formatted="false">"Слишком большой ответ TVHeadend. Сократите список каналов или диапазон программы."</string>
+    <string name="ui_no_authorised_channels_found_356" formatted="false">"Нет доступных по правам каналов."</string>
+    <string name="ui_profiles_357" formatted="false">" проф."</string>
+    <string name="ui_profiles_unavailable_358" formatted="false">"Профили недоступны"</string>
+    <string name="ui_htsp_port_reachable_359" formatted="false">"   · Порт HTSP доступен"</string>
+    <string name="ui_htsp_port_unreachable_360" formatted="false">"   · Порт HTSP недоступен"</string>
+    <string name="ui_no_playback_ticket_check_streaming_p_361" formatted="false">"Нет билета воспроизведения. Проверьте доступ к трансляции."</string>
+    <string name="ui_check_server_and_permissions_362" formatted="false">" · Проверьте сервер и права."</string>
+    <string name="ui_unexpected_server_response_363" formatted="false">"Неожиданный ответ сервера."</string>
+    <string name="ui_no_recording_ticket_check_dvr_and_st_364" formatted="false">"Нет билета доступа к записи. Проверьте права на запись и просмотр."</string>
+    <string name="ui_programme_expired_or_already_schedul_365" formatted="false">"Передача завершилась или уже запланирована. Откройте её заново."</string>
+    <string name="ui_programme_no_longer_available_366" formatted="false">"Передача больше недоступна."</string>
+    <string name="ui_programme_changed_or_already_schedul_367" formatted="false">"Передача изменилась или уже запланирована. Обновите программу."</string>
+    <string name="ui_timer_changed_already_started_or_no__368" formatted="false">"Таймер изменён, уже запущен или удалён."</string>
+    <string name="ui_timer_still_present_please_check_369" formatted="false">"Таймер всё ещё есть. Проверьте его."</string>
+    <string name="ui_schedule_removed_370" formatted="false">"Запись отменена"</string>
+    <string name="ui_timer_not_confirmed_check_recordings_371" formatted="false">"Таймер не подтверждён. Проверьте записи."</string>
+    <string name="ui_timer_present_check_server_parameter_372" formatted="false">"Таймер создан · Проверьте настройки сервера"</string>
+    <string name="ui_recording_scheduled_373" formatted="false">"Запись запланирована"</string>
+    <string name="ui_changes_saved_374" formatted="false">"Изменения сохранены"</string>
+    <string name="ui_too_many_series_rules_check_tvheaden_375" formatted="false">"Слишком много правил записи. Проверьте TVHeadend."</string>
+    <string name="ui_invalid_title_or_programme_expired_376" formatted="false">"Неверное название или передача завершилась."</string>
+    <string name="ui_series_rule_already_exists_check_the_377" formatted="false">"Правило уже существует. Проверьте список."</string>
+    <string name="ui_series_rule_not_confirmed_check_tvhe_378" formatted="false">"Правило не подтверждено. Перед повтором проверьте TVHeadend."</string>
+    <string name="ui_rule_changed_or_no_longer_present_379" formatted="false">"Правило изменено или удалено."</string>
+    <string name="ui_change_not_confirmed_check_tvheadend_380" formatted="false">"Изменение не подтверждено. Проверьте TVHeadend."</string>
+    <string name="ui_detailed_programme_info_381" formatted="false">"Подробности передачи"</string>
+    <string name="ui_hold_ok_382" formatted="false">"Удерживать OK"</string>
+    <string name="ui_left_383" formatted="false">"Влево"</string>
+    <string name="ui_right_384" formatted="false">"Вправо"</string>
+    <string name="ui_down_385" formatted="false">"Вниз"</string>
+    <string name="ui_red_386" formatted="false">"Красная"</string>
+    <string name="ui_hold_right_387" formatted="false">"Удерживать →"</string>
+    <string name="ui_recording_388" formatted="false">"Запись"</string>
+    <string name="ui_start_over_389" formatted="false">" · С начала"</string>
+    <string name="ui_stream_destination_not_allowed_390" formatted="false">"Адрес потока не разрешён"</string>
+    <string name="ui_of_392" formatted="false">" из "</string>
+    <string name="ui_completed_recordings_393" formatted="false">"Завершённые записи"</string>
+    <string name="ui_scheduled_recordings_394" formatted="false">"Запланированные записи"</string>
+    <string name="ui_active_recordings_395" formatted="false">"Текущие записи"</string>
+    <string name="ui_no_completed_recordings_396" formatted="false">"Нет завершённых записей"</string>
+    <string name="ui_no_scheduled_recordings_397" formatted="false">"Нет запланированных записей"</string>
+    <string name="ui_no_active_recordings_398" formatted="false">"Нет текущих записей"</string>
+    <string name="ui_android_direct_399" formatted="false">"Прямой вывод Android"</string>
+    <string name="ui_opengl_es_hardware_400" formatted="false">"OpenGL ES · Аппаратно"</string>
+    <string name="ui_opengl_es_software_401" formatted="false">"OpenGL ES · Программно"</string>
+    <string name="ui_as_in_0_1_0_402" formatted="false">"Классический (0.1.0)"</string>
+    <string name="ui_player_default_403" formatted="false">"Как в плеере"</string>
+    <string name="ui_yadif_2_404" formatted="false">"Yadif 2×"</string>
+    <string name="ui_yadif_405" formatted="false">"Yadif"</string>
+    <string name="ui_bob_406" formatted="false">"Bob"</string>
+    <string name="ui_linear_407" formatted="false">"Линейный"</string>
+    <string name="ui_blend_408" formatted="false">"Смешивание"</string>
+    <string name="ui_from_tvheadend_409" formatted="false">"Из TVHeadend"</string>
+    <string name="ui_sequential_from_1_410" formatted="false">"По порядку с 1"</string>
+    <string name="ui_hide_411" formatted="false">"Скрыть"</string>
+    <string name="ui_channel_stream_412" formatted="false">"Поток канала"</string>
+    <string name="ui_catch_up_413" formatted="false">"Архив"</string>
+    <string name="ui_up_414" formatted="false">"Вверх"</string>
+    <string name="edit_rule_title" formatted="false">"Изменить название правила"</string>
+    <string name="exact_title" formatted="false">"Точное название передачи"</string>
+    <string name="review_rule" formatted="false">"Проверить изменения"</string>
+    <string name="save_rule" formatted="false">"Сохранить изменения"</string>
+    <string name="group_title" formatted="false">"Группы каналов"</string>
+    <string name="group_short" formatted="false">"Группы"</string>
+    <string name="group_only" formatted="false">"Только группы"</string>
+    <string name="group_all" formatted="false">"Включая «Все каналы»"</string>
+    <string name="group_help" formatted="false">"Группы, например «Избранное» или «Спорт», поступают из TVHeadend. «Все каналы» добавляет полный список."</string>
+    <string name="list_layout" formatted="false">"Вид списка каналов"</string>
+    <string name="layout_centre" formatted="false">"С описанием передачи"</string>
+    <string name="play_button" formatted="false">"Кнопка воспроизведения"</string>
+    <string name="guide_days" formatted="false">"Расписание по каналам"</string>
+    <string name="guide_span" formatted="false">"Диапазон программы"</string>
+    <string name="reuse_player" formatted="false">"Сохранять плеер (тест)"</string>
+    <string name="zap_help" formatted="false">"Только при переключении каналов. При проблемах с изображением или звуком отключите."</string>
+    <string name="sound_track" formatted="false">"Аудиодорожка"</string>
+    <string name="sound_description" formatted="false">"Тифлокомментарий"</string>
+    <string name="sound_clean" formatted="false">"Чёткая речь"</string>
+    <string name="sound_hearing" formatted="false">"Для слабослышащих"</string>
+    <string name="sound_original" formatted="false">"Оригинальная дорожка"</string>
+    <string name="sound_dub" formatted="false">"Дубляж"</string>
+    <string name="sound_commentary" formatted="false">"Комментарий"</string>
+    <string name="sound_unavailable" formatted="false">"Нет других доступных звуковых дорожек."</string>
+    <string name="sound_changed" formatted="false">"Не удалось сменить дорожку. Откройте список заново."</string>
+    <string name="sound_pause" formatted="false">"Пауза"</string>
+    <string name="sound_help" formatted="false">"Звук · Нажмите жёлтую кнопку или удерживайте ← в эфире. В записи нажмите ↓ и выберите «Аудиодорожка»."</string>
+    <string name="language_system" formatted="false">"Системный"</string>
+    <string name="label_details" formatted="false">"Подробнее"</string>
+    <string name="label_normal" formatted="false">"Обычный"</string>
+    <string name="label_smart" formatted="false">"Умный дом"</string>
+    <string name="label_show" formatted="false">"Развлечения"</string>
+    <string name="label_position" formatted="false">"Положение"</string>
+    <string name="label_transparent" formatted="false">"Прозрачный"</string>
+    <string name="label_player" formatted="false">"Плеер"</string>
+    <string name="label_passthrough" formatted="false">"Сквозной вывод"</string>
+    <string name="label_deinterlace" formatted="false">"LibVLC · Устранение чересстрочности"</string>
+    <string name="sound_yellow" formatted="false">"Жёлтая кнопка"</string>
+    <string name="boot_start">Автозапуск при включении</string>
+    <string name="boot_permission_missing">Разрешите отображение поверх других приложений и снова включите автозапуск.</string>
+    <string name="boot_wait_network">Ожидание подключения к сети</string>
+    <string name="phone_open" formatted="false">"Настроить со смартфона · QR"</string>
+    <string name="phone_manual" formatted="false">"Настроить пультом"</string>
+    <string name="phone_scan" formatted="false">"Сканируйте в той же домашней сети. Код действует 10 минут. Сертификат самоподписанный. Сверьте адрес и отпечаток до ввода данных."</string>
+    <string name="phone_network" formatted="false">"Нужна домашняя сеть Wi-Fi или Ethernet с частным IPv4."</string>
+    <string name="phone_review" formatted="false">"Проверьте изменения перед сохранением"</string>
+    <string name="phone_closed" formatted="false">"Сеанс завершён. Сканируйте новый код."</string>
+    <string name="phone_invalid" formatted="false">"Проверьте настройки, файл или пароль копии."</string>
+    <string name="phone_backup" formatted="false">"Сохранить настройки"</string>
+    <string name="phone_download" formatted="false">"Скачать JSON"</string>
+    <string name="phone_upload" formatted="false">"Импортировать файл JSON"</string>
+    <string name="phone_protect" formatted="false">"Пароль копии · от 12 символов"</string>
+    <string name="phone_secure" formatted="false">"Зашифровать и скачать"</string>
+    <string name="phone_help" formatted="false">"JSON содержит сервер и имя пользователя. Зашифрованная копия также содержит введённый здесь пароль TVH."</string>
+    <string name="phone_keep" formatted="false">"Оставить пароль на ТВ"</string>
+    <string name="phone_send" formatted="false">"Отправить на ТВ"</string>
+    <string name="phone_sent" formatted="false">"Проверьте и подтвердите на ТВ."</string>
+    <string name="phone_loaded" formatted="false">"Файл загружен. Проверьте настройки перед отправкой на телевизор."</string>
+    <string name="phone_retry" formatted="false">"Проверьте ошибку на ТВ, исправьте и отправьте снова."</string>
+    <string name="phone_finish" formatted="false">"Сеанс завершён. Проверьте результат на ТВ."</string>
+    <string name="phone_again" formatted="false">"Повторите пароль копии"</string>
+    <string name="phone_need" formatted="false">"Введите пароль TVH заново для шифрования."</string>
+    <string name="zidoo_help">"Zidoo управляет изображением, звуком и пультом. Кнопка «Назад» возвращает в JusTVH. Уведомления только в JusTVH."</string>
+    <string name="zidoo_missing">"Плеер Zidoo недоступен. Проверьте прошивку и приложение «Галерея»."</string>
+    <string name="z9x_hold_left">"Удерживать влево"</string>
+    <string name="z9x_audio_help">"В прямом эфире удерживайте ← для смены звука. При просмотре записи нажмите ↓ и выберите звуковую дорожку."</string>
+    <string name="z9x_delay">"Задержка звука"</string>
+    <string name="z9x_trim">"Поправка"</string>
+    <string name="start_retry">"Повтор через"</string>
+    <string name="smart_action_confirm">Нажмите OK ещё раз для выполнения</string>
+    <string name="smart_action_sending">Отправка команды…</string>
+    <string name="smart_action_test">Тест · команда не выполнена</string>
+    <string name="smart_action_uncertain">Нет ответа · не повторяйте вслепую</string>
+    <string name="smart_action_rejected">Команда отклонена или просрочена</string>
+    <string name="phone_unlock_import">Расшифровать</string>
+    <string name="phone_cancel_import">Отмена</string>
+    <string name="sound_unsupported" formatted="false">"Не поддерживается проигрывателем"</string>
+    <string name="app_name">"JusTVH"</string>
+    <string name="live_time">"%1$s    ·    %2$s – %3$s"</string>
+    <string name="live_subtitle">"%1$s    ·    %2$s – %3$s    ·    %4$s"</string>
+    <string name="minutes_elapsed">"%1$d мин прошло"</string>
+    <string name="minutes_left">"%1$d мин осталось"</string>
+    <string name="show_timing">"%1$s   ·   %2$s   ·   %3$d мин"</string>
+    <string name="record_before">"До начала %1$d мин"</string>
+    <string name="record_after">"После окончания %1$d мин"</string>
+    <string name="record_since">"С %1$d мин"</string>
+    <string name="record_until">"До %1$s"</string>
+    <string name="seconds_left">"%1$d с"</string>
+    <string name="action_failure">"%1$s (HTTP %2$d)"</string>
+    <string name="profile_setting">"Профиль потока ·    %1$s"</string>
+    <string name="player_setting">"Плеер    ·    %1$s"</string>
+    <string name="sync_status">"%1$s   ·   %2$s %3$d ms   ·   LibVLC %4$s"</string>
+    <string name="percentage">"%1$d %%"</string>
+    <string name="event_bind_failed" formatted="false">"Не удалось запустить приём событий на порту 8765."</string>
+    <string name="node_lan_required">Введите частный IPv4-адрес.</string>
+    <string name="node_account_required">Введите имя пользователя без двоеточия и пароль.</string>
+    <string name="privacy_title" formatted="false">"Конфиденциальность"</string>
+    <string name="privacy_text" formatted="false">"JusTVH хранит настройки, историю и позиции воспроизведения на телевизоре. Учётные данные шифруются локально. Ваш сервер TVHeadend получает запросы о каналах, передачах и записях.\n\nПри поиске повторов названия каналов и передач передаются в MediathekViewWeb. Запросы о программе могут отправляться в ARTE. Поставщикам виден IP-адрес. Плеер Zidoo может получить название и билет доступа к потоку.\n\nПри настройке по QR на телефоне отображаются сервер и имя пользователя. HTTP передаёт данные без шифрования, включая сообщения и токены умного дома. Используйте доверенную сеть.\n\nОчистите данные приложения на телевизоре. Отдельно удалите экспортированные резервные копии и данные на сервере. Рекламные и аналитические SDK отсутствуют."</string>
+</resources>

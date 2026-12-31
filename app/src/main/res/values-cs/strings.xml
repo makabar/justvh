@@ -1,0 +1,507 @@
+<resources>
+    <string name="ui_restart_unavailable_0" formatted="false">"Přehrání od začátku není dostupné."</string>
+    <string name="ui_more_digits_1" formatted="false">"Další číslice …"</string>
+    <string name="ui_no_matching_number_2" formatted="false">"Žádné odpovídající číslo"</string>
+    <string name="ui_channel_3" formatted="false">"Kanál "</string>
+    <string name="ui_is_not_assigned_4" formatted="false">" není přiřazen."</string>
+    <string name="ui_min_5" formatted="false">" min"</string>
+    <string name="ui_no_programme_information_6" formatted="false">"Bez informací o pořadu"</string>
+    <string name="ui_recording_7" formatted="false">"  Nahrává se"</string>
+    <string name="ui_scheduled_8" formatted="false">"  Naplánováno"</string>
+    <string name="ui_no_description_available_11" formatted="false">"Popis není k dispozici."</string>
+    <string name="ui_no_further_programme_available_12" formatted="false">"Žádný další pořad."</string>
+    <string name="ui_programme_start_no_longer_available_13" formatted="false">"Začátek pořadu už není dostupný."</string>
+    <string name="ui_loading_14" formatted="false">"Načítání · "</string>
+    <string name="ui_online_stream_unavailable_15" formatted="false">"Online přenos není dostupný"</string>
+    <string name="ui_previous_programme_16" formatted="false">"Předchozí pořad"</string>
+    <string name="ui_close_17" formatted="false">"Zavřít"</string>
+    <string name="ui_start_over_18" formatted="false">"Od začátku"</string>
+    <string name="ui_next_programme_19" formatted="false">"Další pořad"</string>
+    <string name="ui_loading_guide_20" formatted="false">"Načítání programu …"</string>
+    <string name="ui_starts_on_21" formatted="false">"Začíná "</string>
+    <string name="ui_at_22" formatted="false">" v "</string>
+    <string name="ui__23" formatted="false">""</string>
+    <string name="ui_programme_information_unavailable_24" formatted="false">"Informace o pořadu nejsou dostupné"</string>
+    <string name="ui_up_next_25" formatted="false">"Následuje"</string>
+    <string name="ui_no_further_information_27" formatted="false">"Žádné další informace"</string>
+    <string name="ui_tune_in_28" formatted="false">"Přepnout"</string>
+    <string name="ui_channels_29" formatted="false">" kan."</string>
+    <string name="ui_select_bouquet_30" formatted="false">"Vybrat skupinu"</string>
+    <string name="ui_back_31" formatted="false">"Zpět"</string>
+    <string name="ui_remaining_32" formatted="false">"Zbývá "</string>
+    <string name="ui_epg_unavailable_check_web_access_per_33" formatted="false">"EPG není dostupné. Zkontrolujte oprávnění k webovému rozhraní."</string>
+    <string name="ui_recording_started_34" formatted="false">"Nahrávání začalo"</string>
+    <string name="ui_recording_finished_35" formatted="false">"Nahrávání skončilo"</string>
+    <string name="ui_now_37" formatted="false">"Nyní"</string>
+    <string name="ui_prime_time_20_15_38" formatted="false">"Večer · 20:15"</string>
+    <string name="ui_search_guide_39" formatted="false">"Hledat v programu"</string>
+    <string name="ui_guide_timeline_40" formatted="false">"Časová osa ·   "</string>
+    <string name="ui_loading_data_from_tvheadend_41" formatted="false">"Načítání dat z TVHeadend …"</string>
+    <string name="ui_guide_42" formatted="false">"   · Program"</string>
+    <string name="ui_previous_channel_43" formatted="false">"Předchozí kanál"</string>
+    <string name="ui_details_recording_44" formatted="false">"Podrobnosti a nahrávání"</string>
+    <string name="ui_next_channel_45" formatted="false">"Další kanál"</string>
+    <string name="ui_no_entries_46" formatted="false">"Žádné položky"</string>
+    <string name="ui_loading_recordings_47" formatted="false">"Načítání nahrávek …"</string>
+    <string name="ui_up_48" formatted="false">"Nahoru"</string>
+    <string name="ui_down_49" formatted="false">"Dolů"</string>
+    <string name="ui_back_to_list_50" formatted="false">"Zpět na seznam"</string>
+    <string name="ui_playback_details_51" formatted="false">"Přehrát a zobrazit podrobnosti"</string>
+    <string name="ui_schedule_details_52" formatted="false">"Plán a podrobnosti"</string>
+    <string name="ui_scroll_text_53" formatted="false">"Posunout text"</string>
+    <string name="ui_play_54" formatted="false">"Přehrát"</string>
+    <string name="ui_recording_55" formatted="false">" nahrávka"</string>
+    <string name="ui_recordings_56" formatted="false">" nahr."</string>
+    <string name="ui_resume_at_58" formatted="false">"Pokračovat od "</string>
+    <string name="ui_completed_59" formatted="false">"Dokončeno"</string>
+    <string name="ui_start_padding_60" formatted="false">"Před začátkem "</string>
+    <string name="ui_recorded_on_64" formatted="false">"Nahráno "</string>
+    <string name="ui_select_65" formatted="false">"Vybrat"</string>
+    <string name="ui_resume_at_66" formatted="false">"▶   Pokračovat od "</string>
+    <string name="ui_play_67" formatted="false">"▶   Přehrát"</string>
+    <string name="ui_start_over_68" formatted="false">"Vymazat uloženou pozici"</string>
+    <string name="ui_clear_position_69" formatted="false">"Vymazat pozici"</string>
+    <string name="ui_guide_timeline_70" formatted="false">"Časová osa"</string>
+    <string name="ui_hours_71" formatted="false">" h"</string>
+    <string name="ui_all_genres_72" formatted="false">"Všechny žánry"</string>
+    <string name="ui_film_drama_73" formatted="false">"Film a drama"</string>
+    <string name="ui_news_74" formatted="false">"Zprávy"</string>
+    <string name="ui_sports_75" formatted="false">"Sport"</string>
+    <string name="ui_children_76" formatted="false">"Pro děti"</string>
+    <string name="ui_music_77" formatted="false">"Hudba"</string>
+    <string name="ui_arts_78" formatted="false">"Umění"</string>
+    <string name="ui_society_79" formatted="false">"Společnost"</string>
+    <string name="ui_education_80" formatted="false">"Vzdělávání"</string>
+    <string name="ui_leisure_81" formatted="false">"Volný čas"</string>
+    <string name="ui_all_channels_title_and_description_82" formatted="false">"Všechny kanály · Název a popis"</string>
+    <string name="ui_search_term_83" formatted="false">"Hledaný výraz"</string>
+    <string name="ui_enter_a_search_term_or_select_a_genr_84" formatted="false">"Zadejte hledaný výraz nebo vyberte žánr."</string>
+    <string name="ui_search_85" formatted="false">"Hledat"</string>
+    <string name="ui_reset_86" formatted="false">"Obnovit výchozí"</string>
+    <string name="ui_no_results_edit_search_87" formatted="false">"Bez výsledků · Upravit hledání"</string>
+    <string name="ui_previous_page_88" formatted="false">"Předchozí stránka"</string>
+    <string name="ui_more_results_89" formatted="false">"Další výsledky"</string>
+    <string name="ui_remove_reminder_90" formatted="false">"Odstranit připomenutí"</string>
+    <string name="ui_remind_me_one_minute_before_91" formatted="false">"Připomenout minutu předem"</string>
+    <string name="ui_record_series_92" formatted="false">"Nahrávat seriál"</string>
+    <string name="ui_all_programmes_with_this_exact_title_93" formatted="false">"Všechny pořady na tomto kanálu s přesně tímto názvem včetně repríz. Plán spravuje TVHeadend."</string>
+    <string name="ui_cancel_94" formatted="false">"Zrušit"</string>
+    <string name="ui_create_series_rule_95" formatted="false">"Vytvořit pravidlo pro seriál"</string>
+    <string name="ui_series_rules_96" formatted="false">"Pravidla seriálů"</string>
+    <string name="ui_on_97" formatted="false">"Zapnuto"</string>
+    <string name="ui_off_98" formatted="false">"Vypnuto"</string>
+    <string name="ui_no_justvh_series_rules_99" formatted="false">"Žádná pravidla seriálů JusTVH."</string>
+    <string name="ui_active_100" formatted="false">"Aktivní"</string>
+    <string name="ui_inactive_101" formatted="false">"Neaktivní"</string>
+    <string name="ui_pause_rule_102" formatted="false">"Pozastavit pravidlo"</string>
+    <string name="ui_enable_rule_103" formatted="false">"Zapnout pravidlo"</string>
+    <string name="ui_delete_rule_104" formatted="false">"Odstranit pravidlo"</string>
+    <string name="ui_this_also_removes_all_pending_timers_105" formatted="false">"Odstraní se také všechny čekající časovače tohoto pravidla."</string>
+    <string name="ui_tvheadend_will_recalculate_the_sched_106" formatted="false">"TVHeadend přepočítá plán."</string>
+    <string name="ui_checking_series_rule_107" formatted="false">"Kontrola pravidla seriálu …"</string>
+    <string name="ui_change_confirmed_108" formatted="false">"Změna potvrzena"</string>
+    <string name="ui_change_not_confirmed_109" formatted="false">"Změna nepotvrzena"</string>
+    <string name="ui_check_series_rules_110" formatted="false">"Zkontrolovat pravidla seriálů"</string>
+    <string name="ui_could_not_save_111" formatted="false">"Uložení se nezdařilo."</string>
+    <string name="ui_no_previous_channel_112" formatted="false">"Žádný předchozí kanál."</string>
+    <string name="ui_recent_channels_113" formatted="false">"Poslední kanály"</string>
+    <string name="ui_programme_already_started_114" formatted="false">"Pořad už začal."</string>
+    <string name="ui_timer_list_full_115" formatted="false">"Seznam časovačů je plný."</string>
+    <string name="ui_time_conflict_remove_the_existing_ti_116" formatted="false">"Časový konflikt. Nejprve odstraňte stávající časovač."</string>
+    <string name="ui_switch_timer_117" formatted="false">"Časovač přepnutí"</string>
+    <string name="ui_reminder_118" formatted="false">"Připomenutí"</string>
+    <string name="ui_channel_change_skipped_119" formatted="false">"Přepnutí kanálu přeskočeno."</string>
+    <string name="ui_timers_reminders_120" formatted="false">"Přepnutí a připomenutí"</string>
+    <string name="ui_only_while_the_app_is_open_fixed_sta_121" formatted="false">"Jen při otevřené aplikaci. Časy začátků jsou pevné."</string>
+    <string name="ui_delete_122" formatted="false">"Odstranit"</string>
+    <string name="ui_no_timers_or_reminders_123" formatted="false">"Žádné časovače ani připomenutí."</string>
+    <string name="ui_no_programme_available_124" formatted="false">"Žádný dostupný pořad."</string>
+    <string name="ui_recording_in_progress_125" formatted="false">"●  Nahrává se"</string>
+    <string name="ui_cancel_recording_126" formatted="false">"Zrušit nahrávání"</string>
+    <string name="ui_edit_schedule_127" formatted="false">"Upravit nahrávání"</string>
+    <string name="ui_record_now_128" formatted="false">"Nahrát nyní"</string>
+    <string name="ui_schedule_recording_129" formatted="false">"Naplánovat nahrávání"</string>
+    <string name="ui_remove_switch_timer_130" formatted="false">"Zrušit časovač přepnutí"</string>
+    <string name="ui_more_131" formatted="false">"Další …"</string>
+    <string name="ui_watch_live_132" formatted="false">"Sledovat živě"</string>
+    <string name="ui_very_high_133" formatted="false">"Velmi vysoká"</string>
+    <string name="ui_high_134" formatted="false">"Vysoká"</string>
+    <string name="ui_low_135" formatted="false">"Nízká"</string>
+    <string name="ui_very_low_136" formatted="false">"Velmi nízká"</string>
+    <string name="ui_not_set_137" formatted="false">"Nenastaveno"</string>
+    <string name="ui_server_default_138" formatted="false">"Výchozí na serveru"</string>
+    <string name="ui_current_profile_139" formatted="false">"Aktuální profil"</string>
+    <string name="ui_0_min_uses_the_server_default_140" formatted="false">"0 min použije nastavení serveru"</string>
+    <string name="ui_start_padding_141" formatted="false">"Před začátkem"</string>
+    <string name="ui_end_padding_142" formatted="false">"Po skončení"</string>
+    <string name="ui_priority_143" formatted="false">"Priorita"</string>
+    <string name="ui_recording_profile_144" formatted="false">"Profil nahrávání"</string>
+    <string name="ui_schedule_recording_145" formatted="false">"Naplánovat nahrávání …"</string>
+    <string name="ui_apply_changes_146" formatted="false">"Použít změny …"</string>
+    <string name="ui_cancel_this_recording_147" formatted="false">"Zrušit toto nahrávání"</string>
+    <string name="ui_only_this_timer_will_be_removed_any__148" formatted="false">"Odstraní se jen tento časovač. Případné pravidlo zůstane."</string>
+    <string name="ui_min_end_padding_149" formatted="false">" min · Po skončení "</string>
+    <string name="ui_min_150" formatted="false">" min ·   "</string>
+    <string name="ui_on_tvheadend_151" formatted="false">" na TVHeadend"</string>
+    <string name="ui_checking_timer_152" formatted="false">"Kontrola časovače …"</string>
+    <string name="ui_check_scheduled_recordings_153" formatted="false">"Zkontrolovat plánované nahrávky"</string>
+    <string name="ui_could_not_read_saved_data_it_will_be_154" formatted="false">"Uložená data nelze přečíst. Zůstanou zachována do dalšího uložení."</string>
+    <string name="ui_scan_with_your_phone_press_back_to_c_155" formatted="false">"Načtěte kód telefonem. Zavřete tlačítkem Zpět."</string>
+    <string name="ui_justvh_access_token_156" formatted="false">"JusTVH · Přístupový token"</string>
+    <string name="ui_token_copied_157" formatted="false">"Token zkopírován"</string>
+    <string name="ui_generate_a_new_token_158" formatted="false">"Vytvořit nový token?"</string>
+    <string name="ui_the_old_token_will_stop_working_upda_159" formatted="false">"Starý token přestane fungovat. Aktualizujte ho v Node-RED."</string>
+    <string name="ui_generate_new_token_160" formatted="false">"Vytvořit nový token"</string>
+    <string name="ui_previous_161" formatted="false">"Předchozí"</string>
+    <string name="ui_next_162" formatted="false">"Další"</string>
+    <string name="ui_test_output_163" formatted="false">"Otestovat výstup"</string>
+    <string name="ui_select_edit_164" formatted="false">"Vybrat / upravit"</string>
+    <string name="ui_server_sign_in_165" formatted="false">"Server a přihlášení"</string>
+    <string name="ui_justvh_0_4_2_use_http_only_on_a_trus_166" formatted="false">"HTTP používejte jen v důvěryhodné domácí síti"</string>
+    <string name="ui_server_url_host_or_ip_optional_port__167" formatted="false">"URL serveru · Hostitel nebo IP, volitelně port a cesta"</string>
+    <string name="ui_web_port_port_in_url_takes_precedenc_168" formatted="false">"Webový port · Port v URL má přednost"</string>
+    <string name="ui_htsp_port_connectivity_test_169" formatted="false">"Port HTSP · Test spojení"</string>
+    <string name="ui_username_170" formatted="false">"Uživatelské jméno"</string>
+    <string name="ui_password_171" formatted="false">"Heslo"</string>
+    <string name="ui_connection_name_172" formatted="false">"Název připojení"</string>
+    <string name="ui_living_room_173" formatted="false">"Obývací pokoj"</string>
+    <string name="ui_connection_timeout_in_seconds_2_to_4_174" formatted="false">"Časový limit spojení (2–45 s)"</string>
+    <string name="ui_test_connection_175" formatted="false">"Otestovat spojení  ›"</string>
+    <string name="ui_check_url_timeout_and_both_ports_176" formatted="false">"Zkontrolujte URL, časový limit a oba porty."</string>
+    <string name="ui_forget_connection_on_this_device_177" formatted="false">"Zapomenout připojení na tomto zařízení …"</string>
+    <string name="ui_forget_connection_178" formatted="false">"Zapomenout připojení?"</string>
+    <string name="ui_this_removes_only_locally_stored_set_179" formatted="false">"Odstraní se pouze místní nastavení."</string>
+    <string name="ui_remove_local_connection_180" formatted="false">"Odstranit místní připojení"</string>
+    <string name="ui_tls_connection_failed_check_certific_181" formatted="false">"Chyba TLS. Zkontrolujte certifikát a hostitele."</string>
+    <string name="ui_host_not_found_try_the_ip_address_182" formatted="false">"Hostitel nenalezen. Zkuste IP adresu."</string>
+    <string name="ui_connection_interrupted_183" formatted="false">"Spojení přerušeno."</string>
+    <string name="ui_server_request_timed_out_184" formatted="false">"Časový limit požadavku vypršel."</string>
+    <string name="ui_check_server_or_response_185" formatted="false">"Zkontrolujte server nebo odpověď ("</string>
+    <string name="ui_checking_sign_in_and_channel_list_186" formatted="false">"Kontrola přihlášení a seznamu kanálů …"</string>
+    <string name="ui_back_to_settings_187" formatted="false">"Zpět do nastavení"</string>
+    <string name="ui_connection_streaming_188" formatted="false">"Připojení a streamování"</string>
+    <string name="ui_channels_189" formatted="false">" kan. ·   "</string>
+    <string name="ui_streaming_profile_190" formatted="false">"Profil streamování ·    "</string>
+    <string name="ui_live_tv_uses_the_web_port_191" formatted="false">"Živé vysílání používá webový port."</string>
+    <string name="ui_save_and_start_live_tv_192" formatted="false">"Uložit a spustit živé vysílání"</string>
+    <string name="ui_connection_193" formatted="false">"Připojení"</string>
+    <string name="ui_saving_settings_194" formatted="false">"Ukládání nastavení …"</string>
+    <string name="ui_could_not_apply_profile_195" formatted="false">"Profil nelze použít."</string>
+    <string name="ui_could_not_save_encrypted_connection__196" formatted="false">"Šifrované údaje o připojení nelze uložit."</string>
+    <string name="ui_could_not_save_profile_197" formatted="false">"Profil nelze uložit."</string>
+    <string name="ui_edit_credentials_198" formatted="false">"Upravit přihlašovací údaje"</string>
+    <string name="ui_sleep_timer_enabled_199" formatted="false">"Časovač vypnutí zapnut"</string>
+    <string name="ui_sleep_timer_disabled_200" formatted="false">"Časovač vypnutí vypnut"</string>
+    <string name="ui_sleep_timer_201" formatted="false">"Časovač vypnutí"</string>
+    <string name="ui_stop_playback_automatically_202" formatted="false">"Automaticky zastavit přehrávání"</string>
+    <string name="ui_30_minutes_203" formatted="false">"30 minut"</string>
+    <string name="ui_at_programme_end_204" formatted="false">"Na konci pořadu · "</string>
+    <string name="ui_minutes_205" formatted="false">" min"</string>
+    <string name="ui_disabled_206" formatted="false">"Vypnuto"</string>
+    <string name="ui_loading_channel_207" formatted="false">"Načítání kanálu …"</string>
+    <string name="ui_loading_stream_via_media3_208" formatted="false">"Načítání streamu přes Media3 …"</string>
+    <string name="ui_loading_new_streaming_ticket_209" formatted="false">"Získávání nového lístku ke streamu …"</string>
+    <string name="ui_channel_210" formatted="false">"kanál …"</string>
+    <string name="ui_recording_211" formatted="false">"nahrávka …"</string>
+    <string name="ui_no_picture_after_25_seconds_212" formatted="false">"Po 25 sekundách není obraz."</string>
+    <string name="ui_after_213" formatted="false">" za "</string>
+    <string name="ui_online_stream_unavailable_returning__214" formatted="false">"Online přenos není dostupný. Návrat k živému vysílání."</string>
+    <string name="ui_retrying_stream_215" formatted="false">"Nový pokus o připojení …"</string>
+    <string name="ui_playback_failed_218" formatted="false">"Chyba přehrávání"</string>
+    <string name="ui_retries_219" formatted="false">" opak."</string>
+    <string name="ui_try_again_220" formatted="false">"Zkusit znovu"</string>
+    <string name="ui_change_video_output_221" formatted="false">"Změnit výstup videa"</string>
+    <string name="ui_test_with_222" formatted="false">"Vyzkoušet s "</string>
+    <string name="ui__223" formatted="false">""</string>
+    <string name="ui_channel_list_224" formatted="false">"Seznam kanálů"</string>
+    <string name="ui_recordings_225" formatted="false">"Nahrávky"</string>
+    <string name="ui_stream_ended_226" formatted="false">"Stream skončil"</string>
+    <string name="ui_ticket_rejected_trying_media3_for_th_227" formatted="false">"Lístek odmítnut. Zkouším přehrát přes Media3."</string>
+    <string name="ui_time_window_expired_228" formatted="false">"Časové okno vypršelo"</string>
+    <string name="ui_first_frame_229" formatted="false">"První snímek"</string>
+    <string name="ui_check_stream_access_230" formatted="false">" · Ověřte přístup ke streamu"</string>
+    <string name="ui_video_output_active_231" formatted="false">"Výstup videa aktivní"</string>
+    <string name="ui_libvlc_stream_unavailable_check_chan_232" formatted="false">"LibVLC · Stream není dostupný. Ověřte kanál, profil a oprávnění."</string>
+    <string name="ui_time_shifted_233" formatted="false">" · s posunem"</string>
+    <string name="ui_paused_234" formatted="false">"Pozastaveno"</string>
+    <string name="ui_duration_from_epg_235" formatted="false">"Délka podle EPG"</string>
+    <string name="ui_page_up_236" formatted="false">"O stránku výš"</string>
+    <string name="ui_page_down_237" formatted="false">"O stránku níž"</string>
+    <string name="ui_continue_238" formatted="false">"Pokračovat"</string>
+    <string name="ui_execute_239" formatted="false">"Provést"</string>
+    <string name="ui_exit_controls_240" formatted="false">"Zavřít ovládání"</string>
+    <string name="ui_controls_241" formatted="false">"Ovládání"</string>
+    <string name="ui_rewind_242" formatted="false">"Přetočit zpět"</string>
+    <string name="ui_fast_forward_243" formatted="false">"Přetočit vpřed"</string>
+    <string name="ui_compare_video_output_244" formatted="false">"Porovnat výstupy videa"</string>
+    <string name="ui_for_colour_problems_compare_android__245" formatted="false">"Při potížích s barvami porovnejte přímý výstup Android a hardwarové OpenGL ES. Softwarový režim více zatěžuje procesor."</string>
+    <string name="ui_live_tv_246" formatted="false">"Živé vysílání"</string>
+    <string name="ui_guide_247" formatted="false">"Program"</string>
+    <string name="ui_settings_248" formatted="false">"Nastavení"</string>
+    <string name="ui_open_249" formatted="false">"Otevřít"</string>
+    <string name="ui_now_and_next_250" formatted="false">"Televizní program (EPG)"</string>
+    <string name="ui_channel_schedule_251" formatted="false">"Program tohoto kanálu"</string>
+    <string name="ui_playback_252" formatted="false">"Přehrávání"</string>
+    <string name="ui_interface_253" formatted="false">"Rozhraní"</string>
+    <string name="ui_channels_bouquets_254" formatted="false">"Kanály a skupiny"</string>
+    <string name="ui_guide_catch_up_255" formatted="false">"Program a archiv"</string>
+    <string name="ui_recording_schedule_256" formatted="false">"Nastavení nahrávání"</string>
+    <string name="ui_remote_control_257" formatted="false">"Dálkové ovládání"</string>
+    <string name="ui_about_justvh_258" formatted="false">"O aplikaci JusTVH"</string>
+    <string name="ui_justvh_settings_259" formatted="false">"JusTVH   Nastavení"</string>
+    <string name="ui_output_changes_apply_to_the_next_str_260" formatted="false">"Změny výstupu se projeví při spuštění dalšího streamu"</string>
+    <string name="ui_start_over_in_live_tv_261" formatted="false">"Od začátku při živém vysílání"</string>
+    <string name="ui_no_bouquet_available_all_channels_re_262" formatted="false">"Nejsou dostupné skupiny. Všechny kanály zůstanou viditelné."</string>
+    <string name="ui_later_263" formatted="false">" později"</string>
+    <string name="ui_earlier_264" formatted="false">" dříve"</string>
+    <string name="ui_server_and_sign_in_265" formatted="false">"Server a přihlášení ·   "</string>
+    <string name="ui_streaming_profile_266" formatted="false">"Profil streamování ·   "</string>
+    <string name="ui_compare_video_output_media3_libvlc_267" formatted="false">"Porovnat výstupy videa"</string>
+    <string name="ui_libvlc_video_output_268" formatted="false">"LibVLC · Výstup videa"</string>
+    <string name="ui_libvlc_network_buffer_269" formatted="false">"LibVLC · Síťová vyrovnávací paměť"</string>
+    <string name="ui_libvlc_audio_output_270" formatted="false">"LibVLC · Výstup zvuku"</string>
+    <string name="ui_automatic_271" formatted="false">"Automaticky"</string>
+    <string name="ui_libvlc_audio_video_sync_272" formatted="false">"LibVLC · Zpoždění zvuku"</string>
+    <string name="ui_audio_language_273" formatted="false">"Jazyk zvuku"</string>
+    <string name="ui_subtitle_language_274" formatted="false">"Jazyk titulků"</string>
+    <string name="ui_subtitles_275" formatted="false">"Titulky"</string>
+    <string name="ui_show_start_time_and_player_276" formatted="false">"Zobrazit čas přepnutí a přehrávač"</string>
+    <string name="ui_restart_with_these_settings_277" formatted="false">"Spustit přehrávání s tímto nastavením"</string>
+    <string name="ui_language_278" formatted="false">"Jazyk"</string>
+    <string name="ui_colour_scheme_279" formatted="false">"Barevný motiv"</string>
+    <string name="ui_dark_280" formatted="false">"Tmavý"</string>
+    <string name="ui_light_281" formatted="false">"Světlý"</string>
+    <string name="ui_interface_transparency_282" formatted="false">"Průhlednost rozhraní"</string>
+    <string name="ui_animations_283" formatted="false">"Animace"</string>
+    <string name="ui_automatic_scrolling_284" formatted="false">"Automatický posun dlouhých textů"</string>
+    <string name="ui_start_scrolling_after_285" formatted="false">"Spustit posun po"</string>
+    <string name="ui_sec_286" formatted="false">" s"</string>
+    <string name="ui_scroll_speed_287" formatted="false">"Rychlost posunu"</string>
+    <string name="ui_slow_288" formatted="false">"Pomalá"</string>
+    <string name="ui_medium_289" formatted="false">"Střední"</string>
+    <string name="ui_fast_290" formatted="false">"Rychlá"</string>
+    <string name="ui_info_bar_291" formatted="false">"Skrýt informační lištu po"</string>
+    <string name="ui_fade_duration_292" formatted="false">"Doba prolínání"</string>
+    <string name="hide_menu_after" formatted="false">"Skrýt nabídku po"</string>
+    <string name="hide_epg_after" formatted="false">"Skrýt EPG po"</string>
+    <string name="ui_hide_channel_list_after_293" formatted="false">"Skrýt seznam kanálů po"</string>
+    <string name="ui_channel_logos_294" formatted="false">"Loga kanálů"</string>
+    <string name="ui_short_name_295" formatted="false">"Iniciály"</string>
+    <string name="ui_logo_background_296" formatted="false">"Pozadí loga"</string>
+    <string name="ui_clear_logo_cache_297" formatted="false">"Vymazat mezipaměť log"</string>
+    <string name="ui_logo_cache_cleared_298" formatted="false">"Mezipaměť log vymazána"</string>
+    <string name="all_channels" formatted="false">"Všechny kanály"</string>
+    <string name="ui_side_panel_like_tvos_300" formatted="false">"Vpravo"</string>
+    <string name="ui_visible_channels_301" formatted="false">"Kanálů na stránku"</string>
+    <string name="ui_show_channel_count_in_bouquet_302" formatted="false">"Zobrazit počet kanálů"</string>
+    <string name="ui_channel_numbers_303" formatted="false">"Čísla kanálů"</string>
+    <string name="ui_at_end_of_bouquet_304" formatted="false">"Na konci skupiny"</string>
+    <string name="ui_stay_in_bouquet_305" formatted="false">"Zůstat ve skupině"</string>
+    <string name="ui_switch_bouquet_306" formatted="false">"Změnit skupinu"</string>
+    <string name="ui_digit_entry_timeout_307" formatted="false">"Čekat na další číslice"</string>
+    <string name="ui_the_full_list_stays_available_withou_308" formatted="false">"TVHeadend nemá skupiny. Zůstane vidět celý seznam kanálů."</string>
+    <string name="ui_tvh_links_only_309" formatted="false">"Jen odkazy TVHeadend"</string>
+    <string name="ui_tvh_catch_up_310" formatted="false">"TVH + archiv"</string>
+    <string name="ui_individual_videos_only_311" formatted="false">"Jen jednotlivá videa"</string>
+    <string name="ui_the_configured_playback_action_resta_312" formatted="false">"Pořad spustíte od začátku tlačítkem přehrávání. Na konci popisu stiskněte ↓ a OK."</string>
+    <string name="ui_late_matches_appear_at_the_top_left__313" formatted="false">"Pozdější výsledky se zobrazí vlevo nahoře na čtyři sekundy."</string>
+    <string name="ui_search_sends_channel_title_and_any_e_314" formatted="false">"Hledání posílá službě MediathekViewWeb kanál, název pořadu a případně název dílu. „TVH + archiv“ může použít vysílání s časovým posunem."</string>
+    <string name="ui_refresh_guide_315" formatted="false">"Aktualizovat program každých"</string>
+    <string name="ui_days_316" formatted="false">" dní"</string>
+    <string name="ui_with_play_button_317" formatted="false">"Přehrát/Pauza"</string>
+    <string name="ui_no_play_button_red_318" formatted="false">"Červené tlačítko"</string>
+    <string name="ui_no_play_button_hold_right_319" formatted="false">"Podržet →"</string>
+    <string name="ui_last_channel_key_0_320" formatted="false">"Předchozí kanál tlačítkem 0"</string>
+    <string name="ui_last_channel_alternative_key_321" formatted="false">"Předchozí kanál bez číslic"</string>
+    <string name="ui_hold_down_322" formatted="false">"Podržet ↓"</string>
+    <string name="ui_press_up_or_down_to_change_channels__323" formatted="false">"Kanál přepnete pomocí ↑ a ↓. Je-li funkce zapnutá, podržte ↓ půl sekundy pro návrat na předchozí kanál."</string>
+    <string name="ui_press_red_or_hold_right_for_playback_324" formatted="false">"Tlačítko přehrávání spustí dostupný pořad od začátku nebo pozastaví přehrávání nahrávky. Při živém vysílání otevřete program pomocí →."</string>
+    <string name="ui_smart_home_events_325" formatted="false">"Upozornění chytré domácnosti"</string>
+    <string name="ui_maximum_display_time_326" formatted="false">"Maximální doba zobrazení"</string>
+    <string name="ui_display_327" formatted="false">"Obsah upozornění"</string>
+    <string name="ui_automatic_live_photo_text_328" formatted="false">"Video, fotka nebo text"</string>
+    <string name="ui_text_only_329" formatted="false">"Pouze text"</string>
+    <string name="ui_photo_text_330" formatted="false">"Fotka nebo text"</string>
+    <string name="ui_top_right_331" formatted="false">"Vpravo nahoře"</string>
+    <string name="ui_top_left_332" formatted="false">"Vlevo nahoře"</string>
+    <string name="ui_bottom_right_333" formatted="false">"Vpravo dole"</string>
+    <string name="ui_bottom_left_334" formatted="false">"Vlevo dole"</string>
+    <string name="ui_window_width_335" formatted="false">"Šířka okna"</string>
+    <string name="ui_camera_aspect_ratio_336" formatted="false">"Poměr stran kamery"</string>
+    <string name="ui_camera_audio_337" formatted="false">"Zvuk kamery"</string>
+    <string name="ui_http_post_event_port_8765_trusted_la_338" formatted="false">"HTTP POST /event · Port 8765 · Pouze v důvěryhodné místní síti"</string>
+    <string name="ui_access_token_339" formatted="false">"Přístupový token · "</string>
+    <string name="ui_characters_340" formatted="false">" znaků"</string>
+    <string name="ui_show_qr_code_341" formatted="false">"Zobrazit QR kód"</string>
+    <string name="ui_copy_token_342" formatted="false">"Kopírovat token"</string>
+    <string name="ui_generate_new_token_343" formatted="false">"Vytvořit nový token"</string>
+    <string name="ui_credits_and_project_information_344" formatted="false">"Projekt a autoři"</string>
+    <string name="ui_open_source_licences_345" formatted="false">"Licence otevřeného softwaru"</string>
+    <string name="ui_tvheadend_client_for_android_tv_and__346" formatted="false">"Klient TVHeadend pro Android TV a Google TV"</string>
+    <string name="ui_licence_inventory_unavailable_this_a_347" formatted="false">"Seznam licencí není dostupný. Tento APK není schválen k veřejnému šíření."</string>
+    <string name="programme_caption">"%1$s  ·  %2$s"</string>
+    <string name="about_project" formatted="false">"Klient TVHeadend pro Android TV a Google TV.\n\nNávrh, vývoj a testování zajišťuje projekt JusTVH.\n\nDěkujeme projektu TVHeadend, týmům VideoLAN a AndroidX, vývojářům otevřeného softwaru a komunitě testerů.\n\nJusTVH není oficiálním produktem těchto projektů.\n\nVerze pro testování. Úplná kontrola licencí a původu kódu stále probíhá."</string>
+    <string name="ui_start_over_is_only_available_for_the_349" formatted="false">"Od začátku lze přehrát jen aktuální pořad."</string>
+    <string name="ui_enable_in_settings_guide_catch_up_350" formatted="false">"Zapněte v Nastavení → Program a archiv."</string>
+    <string name="ui_still_checking_availability_351" formatted="false">"Ověřuje se dostupnost."</string>
+    <string name="ui_start_over_is_unavailable_for_this_p_352" formatted="false">"Tento pořad nelze přehrát od začátku."</string>
+    <string name="ui_check_credentials_and_permissions_353" formatted="false">" · Ověřte přihlašovací údaje a oprávnění"</string>
+    <string name="ui_check_server_path_354" formatted="false">" · Ověřte cestu k serveru"</string>
+    <string name="ui_tvheadend_response_too_large_narrow__355" formatted="false">"Příliš velká odpověď TVHeadend. Omezte výběr kanálů nebo rozsah EPG."</string>
+    <string name="ui_no_authorised_channels_found_356" formatted="false">"Žádné povolené kanály."</string>
+    <string name="ui_profiles_357" formatted="false">" prof."</string>
+    <string name="ui_profiles_unavailable_358" formatted="false">"Profily nejsou dostupné"</string>
+    <string name="ui_htsp_port_reachable_359" formatted="false">"   · Port HTSP dostupný"</string>
+    <string name="ui_htsp_port_unreachable_360" formatted="false">"   · Port HTSP nedostupný"</string>
+    <string name="ui_no_playback_ticket_check_streaming_p_361" formatted="false">"Chybí lístek k přehrávání. Ověřte práva ke streamování."</string>
+    <string name="ui_check_server_and_permissions_362" formatted="false">" · Ověřte server a oprávnění."</string>
+    <string name="ui_unexpected_server_response_363" formatted="false">"Neočekávaná odpověď serveru."</string>
+    <string name="ui_no_recording_ticket_check_dvr_and_st_364" formatted="false">"Chybí lístek k nahrávce. Ověřte práva k DVR a streamování."</string>
+    <string name="ui_programme_expired_or_already_schedul_365" formatted="false">"Pořad skončil nebo je již naplánovaný. Otevřete jej znovu."</string>
+    <string name="ui_programme_no_longer_available_366" formatted="false">"Pořad již není dostupný."</string>
+    <string name="ui_programme_changed_or_already_schedul_367" formatted="false">"Pořad se změnil nebo je už naplánovaný. Aktualizujte program."</string>
+    <string name="ui_timer_changed_already_started_or_no__368" formatted="false">"Časovač se změnil, již běží nebo není dostupný."</string>
+    <string name="ui_timer_still_present_please_check_369" formatted="false">"Časovač stále existuje. Ověřte ho."</string>
+    <string name="ui_schedule_removed_370" formatted="false">"Plán odstraněn"</string>
+    <string name="ui_timer_not_confirmed_check_recordings_371" formatted="false">"Časovač nepotvrzen. Zkontrolujte nahrávky."</string>
+    <string name="ui_timer_present_check_server_parameter_372" formatted="false">"Časovač existuje · Ověřte parametry serveru"</string>
+    <string name="ui_recording_scheduled_373" formatted="false">"Nahrávání naplánováno"</string>
+    <string name="ui_changes_saved_374" formatted="false">"Změny uloženy"</string>
+    <string name="ui_too_many_series_rules_check_tvheaden_375" formatted="false">"Příliš mnoho pravidel seriálů. Zkontrolujte TVHeadend."</string>
+    <string name="ui_invalid_title_or_programme_expired_376" formatted="false">"Neplatný název nebo pořad skončil."</string>
+    <string name="ui_series_rule_already_exists_check_the_377" formatted="false">"Pravidlo seriálu už existuje. Zkontrolujte seznam."</string>
+    <string name="ui_series_rule_not_confirmed_check_tvhe_378" formatted="false">"Pravidlo nepotvrzeno. Před dalším pokusem zkontrolujte TVHeadend."</string>
+    <string name="ui_rule_changed_or_no_longer_present_379" formatted="false">"Pravidlo se změnilo nebo již neexistuje."</string>
+    <string name="ui_change_not_confirmed_check_tvheadend_380" formatted="false">"Změna nepotvrzena. Zkontrolujte TVHeadend."</string>
+    <string name="ui_detailed_programme_info_381" formatted="false">"Podrobnosti pořadu"</string>
+    <string name="ui_hold_ok_382" formatted="false">"Podržet OK"</string>
+    <string name="ui_left_383" formatted="false">"Vlevo"</string>
+    <string name="ui_right_384" formatted="false">"Vpravo"</string>
+    <string name="ui_down_385" formatted="false">"Dolů"</string>
+    <string name="ui_red_386" formatted="false">"Červená"</string>
+    <string name="ui_hold_right_387" formatted="false">"Podržet →"</string>
+    <string name="ui_recording_388" formatted="false">"Nahrávání"</string>
+    <string name="ui_start_over_389" formatted="false">" · Od začátku"</string>
+    <string name="ui_stream_destination_not_allowed_390" formatted="false">"Nepovolená adresa streamu"</string>
+    <string name="ui_of_392" formatted="false">" z "</string>
+    <string name="ui_completed_recordings_393" formatted="false">"Dokončené nahrávky"</string>
+    <string name="ui_scheduled_recordings_394" formatted="false">"Plánované nahrávky"</string>
+    <string name="ui_active_recordings_395" formatted="false">"Probíhající nahrávání"</string>
+    <string name="ui_no_completed_recordings_396" formatted="false">"Žádné dokončené nahrávky"</string>
+    <string name="ui_no_scheduled_recordings_397" formatted="false">"Žádné plánované nahrávky"</string>
+    <string name="ui_no_active_recordings_398" formatted="false">"Nic se nenahrává"</string>
+    <string name="ui_android_direct_399" formatted="false">"Přímý výstup Android"</string>
+    <string name="ui_opengl_es_hardware_400" formatted="false">"OpenGL ES · Hardware"</string>
+    <string name="ui_opengl_es_software_401" formatted="false">"OpenGL ES · Software"</string>
+    <string name="ui_as_in_0_1_0_402" formatted="false">"Klasický (0.1.0)"</string>
+    <string name="ui_player_default_403" formatted="false">"Výchozí v přehrávači"</string>
+    <string name="ui_yadif_2_404" formatted="false">"Yadif 2×"</string>
+    <string name="ui_yadif_405" formatted="false">"Yadif"</string>
+    <string name="ui_bob_406" formatted="false">"Bob"</string>
+    <string name="ui_linear_407" formatted="false">"Lineární"</string>
+    <string name="ui_blend_408" formatted="false">"Prolnutí"</string>
+    <string name="ui_from_tvheadend_409" formatted="false">"Z TVHeadend"</string>
+    <string name="ui_sequential_from_1_410" formatted="false">"Postupně od 1"</string>
+    <string name="ui_hide_411" formatted="false">"Skrýt"</string>
+    <string name="ui_channel_stream_412" formatted="false">"Vysílání kanálu"</string>
+    <string name="ui_catch_up_413" formatted="false">"Archiv"</string>
+    <string name="ui_up_414" formatted="false">"Nahoru"</string>
+    <string name="edit_rule_title" formatted="false">"Změnit název pravidla"</string>
+    <string name="exact_title" formatted="false">"Přesný název pořadu"</string>
+    <string name="review_rule" formatted="false">"Zkontrolovat změny"</string>
+    <string name="save_rule" formatted="false">"Uložit změny"</string>
+    <string name="group_title" formatted="false">"Skupiny kanálů"</string>
+    <string name="group_short" formatted="false">"Skupiny"</string>
+    <string name="group_only" formatted="false">"Jen skupiny"</string>
+    <string name="group_all" formatted="false">"Včetně „Všechny kanály“"</string>
+    <string name="group_help" formatted="false">"Skupiny, například Oblíbené nebo Sport, pocházejí z TVHeadend. „Všechny kanály“ přidá úplný seznam."</string>
+    <string name="list_layout" formatted="false">"Rozložení seznamu kanálů"</string>
+    <string name="layout_centre" formatted="false">"S podrobnostmi pořadu"</string>
+    <string name="play_button" formatted="false">"Tlačítko přehrávání"</string>
+    <string name="guide_days" formatted="false">"Program na kanál"</string>
+    <string name="guide_span" formatted="false">"Rozsah programu"</string>
+    <string name="reuse_player" formatted="false">"Znovu použít přehrávač (test)"</string>
+    <string name="zap_help" formatted="false">"Jen při přepínání živých kanálů. Při potížích s obrazem či zvukem vypněte."</string>
+    <string name="sound_track" formatted="false">"Zvuková stopa"</string>
+    <string name="sound_description" formatted="false">"Audiopopis"</string>
+    <string name="sound_clean" formatted="false">"Čistá řeč"</string>
+    <string name="sound_hearing" formatted="false">"Pro nedoslýchavé"</string>
+    <string name="sound_original" formatted="false">"Původní zvuk"</string>
+    <string name="sound_dub" formatted="false">"Dabing"</string>
+    <string name="sound_commentary" formatted="false">"Komentář"</string>
+    <string name="sound_unavailable" formatted="false">"Žádná další zvuková stopa není k dispozici."</string>
+    <string name="sound_changed" formatted="false">"Zvuk nelze přepnout. Otevřete seznam znovu."</string>
+    <string name="sound_pause" formatted="false">"Pauza"</string>
+    <string name="sound_help" formatted="false">"Zvuk · Stiskněte žluté tlačítko nebo při živém vysílání podržte ←. U nahrávek stiskněte ↓ a vyberte „Zvuková stopa“."</string>
+    <string name="language_system" formatted="false">"Systém"</string>
+    <string name="label_details" formatted="false">"Podrobnosti"</string>
+    <string name="label_normal" formatted="false">"Normální"</string>
+    <string name="label_smart" formatted="false">"Chytrá domácnost"</string>
+    <string name="label_show" formatted="false">"Zábava"</string>
+    <string name="label_position" formatted="false">"Poloha"</string>
+    <string name="label_transparent" formatted="false">"Průhledné"</string>
+    <string name="label_player" formatted="false">"Přehrávač"</string>
+    <string name="label_passthrough" formatted="false">"Přímý výstup"</string>
+    <string name="label_deinterlace" formatted="false">"LibVLC · Odstranění prokládání"</string>
+    <string name="sound_yellow" formatted="false">"Žluté tlačítko"</string>
+    <string name="boot_start">Automatické spuštění při zapnutí</string>
+    <string name="boot_permission_missing">Povolte zobrazení nad ostatními aplikacemi a znovu zapněte automatické spuštění.</string>
+    <string name="boot_wait_network">Čekání na připojení k síti</string>
+    <string name="phone_open" formatted="false">"Nastavit telefonem · QR"</string>
+    <string name="phone_manual" formatted="false">"Nastavit ovladačem"</string>
+    <string name="phone_scan" formatted="false">"Naskenujte ve stejné domácí síti. Platí 10 minut. Certifikát s vlastním podpisem. Před zadáním údajů ověřte adresu a otisk."</string>
+    <string name="phone_network" formatted="false">"Použijte Wi-Fi či Ethernet s privátní IPv4."</string>
+    <string name="phone_review" formatted="false">"Před uložením zkontrolujte změny"</string>
+    <string name="phone_closed" formatted="false">"Relace skončila. Naskenujte nový kód."</string>
+    <string name="phone_invalid" formatted="false">"Zkontrolujte nastavení, soubor nebo heslo zálohy."</string>
+    <string name="phone_backup" formatted="false">"Zálohovat nastavení"</string>
+    <string name="phone_download" formatted="false">"Stáhnout JSON"</string>
+    <string name="phone_upload" formatted="false">"Importovat soubor JSON"</string>
+    <string name="phone_protect" formatted="false">"Heslo zálohy · alespoň 12 znaků"</string>
+    <string name="phone_secure" formatted="false">"Šifrovat a stáhnout"</string>
+    <string name="phone_help" formatted="false">"JSON obsahuje server a uživatelské jméno. Šifrovaná záloha obsahuje také zde zadané heslo TVH."</string>
+    <string name="phone_keep" formatted="false">"Ponechat heslo na TV"</string>
+    <string name="phone_send" formatted="false">"Odeslat do TV"</string>
+    <string name="phone_sent" formatted="false">"Zkontrolujte a potvrďte na TV."</string>
+    <string name="phone_loaded" formatted="false">"Soubor načten. Před odesláním do televizoru zkontrolujte nastavení."</string>
+    <string name="phone_retry" formatted="false">"Zkontrolujte chybu na TV, opravte a odešlete znovu."</string>
+    <string name="phone_finish" formatted="false">"Relace skončila. Zkontrolujte výsledek na TV."</string>
+    <string name="phone_again" formatted="false">"Zopakujte heslo zálohy"</string>
+    <string name="phone_need" formatted="false">"Pro šifrování znovu zadejte heslo TVH."</string>
+    <string name="zidoo_help">"Zidoo ovládá obraz, zvuk a dálkový ovladač. Zpět se vrátíte do JusTVH. Oznámení jen v JusTVH."</string>
+    <string name="zidoo_missing">"Přehrávač Zidoo není dostupný. Zkontrolujte firmware a galerii."</string>
+    <string name="z9x_hold_left">"Podržet vlevo"</string>
+    <string name="z9x_audio_help">"V živém vysílání podržte ← pro změnu zvuku. U nahrávek stiskněte ↓ a zvolte zvukovou stopu."</string>
+    <string name="z9x_delay">"Zpoždění zvuku"</string>
+    <string name="z9x_trim">"Korekce"</string>
+    <string name="start_retry">"Další pokus za"</string>
+    <string name="smart_action_confirm">Pro provedení stiskněte znovu OK</string>
+    <string name="smart_action_sending">Odesílání příkazu…</string>
+    <string name="smart_action_test">Test · příkaz nebyl proveden</string>
+    <string name="smart_action_uncertain">Bez odpovědi · neopakujte naslepo</string>
+    <string name="smart_action_rejected">Příkaz odmítnut nebo vypršel</string>
+    <string name="phone_unlock_import">Dešifrovat</string>
+    <string name="phone_cancel_import">Zrušit</string>
+    <string name="sound_unsupported" formatted="false">"Přehrávač nepodporuje"</string>
+    <string name="app_name">"JusTVH"</string>
+    <string name="live_time">"%1$s    ·    %2$s – %3$s"</string>
+    <string name="live_subtitle">"%1$s    ·    %2$s – %3$s    ·    %4$s"</string>
+    <string name="minutes_elapsed">"%1$d min uplynulo"</string>
+    <string name="minutes_left">"%1$d min zbývá"</string>
+    <string name="show_timing">"%1$s   ·   %2$s   ·   %3$d min"</string>
+    <string name="record_before">"Před začátkem %1$d min"</string>
+    <string name="record_after">"Po skončení %1$d min"</string>
+    <string name="record_since">"Od %1$d min"</string>
+    <string name="record_until">"Do %1$s"</string>
+    <string name="seconds_left">"%1$d s"</string>
+    <string name="action_failure">"%1$s (HTTP %2$d)"</string>
+    <string name="profile_setting">"Profil streamování ·    %1$s"</string>
+    <string name="player_setting">"Přehrávač    ·    %1$s"</string>
+    <string name="sync_status">"%1$s   ·   %2$s %3$d ms   ·   LibVLC %4$s"</string>
+    <string name="percentage">"%1$d %%"</string>
+    <string name="event_bind_failed" formatted="false">"Příjem událostí na portu 8765 se nepodařilo spustit."</string>
+    <string name="node_lan_required">Zadejte soukromou adresu IPv4.</string>
+    <string name="node_account_required">Zadejte uživatelské jméno bez dvojtečky a heslo.</string>
+    <string name="privacy_title" formatted="false">"Soukromí"</string>
+    <string name="privacy_text" formatted="false">"JusTVH ukládá nastavení, historii a pozice přehrávání do televizoru. Přihlašovací údaje jsou místně šifrovány. Váš server TVHeadend přijímá požadavky na kanály, pořady a nahrávky.\n\nVolitelné vyhledávání pořadů odesílá názvy kanálů a pořadů službě MediathekViewWeb. ARTE může dostávat dotazy na program. Poskytovatelé vidí IP adresu. Přehrávač Zidoo může obdržet název a přístupový lístek ke streamu.\n\nNastavení pomocí QR zobrazí server a uživatelské jméno v telefonu. HTTP přenáší data nešifrovaně včetně zpráv a tokenů chytré domácnosti. Používejte důvěryhodnou síť.\n\nVymažte data aplikace v televizoru. Exportované zálohy a data na serveru odstraňte samostatně. Bez reklamních a analytických SDK."</string>
+</resources>

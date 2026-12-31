@@ -1,0 +1,48 @@
+plugins { id 'com.android.application' version '8.10.1' }
+android {
+    namespace 'de.tvprobe'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'de.tvprobe.playerlab'
+        minSdk 26
+        targetSdk 36
+        versionCode 63
+        versionName '0.5.1'
+        ndk { abiFilters 'armeabi-v7a', 'arm64-v8a' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildFeatures { buildConfig true }
+    bundle { language { enableSplit = false } }
+    buildTypes {
+        release {
+            debuggable false
+            jniDebuggable false
+            minifyEnabled false
+        }
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    // Keep source lines for local crash reports, omit local-variable tables.
+    // The Android release remains non-debuggable.
+    options.debug = true
+    options.debugOptions.debugLevel = 'lines,source'
+}
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.5.1'
+    implementation "androidx.media3:media3-exoplayer-hls:1.5.1"
+    implementation 'androidx.media3:media3-datasource-okhttp:1.5.1'
+    implementation 'androidx.media3:media3-ui:1.5.1'
+    implementation 'org.videolan.android:libvlc-all:3.7.8'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'io.github.rburgst:okhttp-digest:3.1.1'
+}
+tasks.register('noticeInventory') {
+    doLast {
+        def output = rootProject.file('build/verify/notice-artifacts.tsv')
+        output.parentFile.mkdirs()
+        output.text = configurations.releaseRuntimeClasspath.resolvedConfiguration.resolvedArtifacts.collect {
+            "${it.moduleVersion.id}\t${it.file.absolutePath}"
+        }.sort().join('\n') + '\n'
+    }
+}
